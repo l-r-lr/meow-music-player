@@ -1,0 +1,767 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 3310,
+      "text": "作曲：Глухонемых Павел",
+      "words": [
+        {
+          "text": "作曲：Глухонемых Павел",
+          "startMs": 0,
+          "endMs": 3310
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Wait I'm coming back to you",
+      "startMs": 3310,
+      "endMs": 6340,
+      "words": [
+        {
+          "startMs": 3310,
+          "endMs": 3720,
+          "text": "Wait "
+        },
+        {
+          "startMs": 4190,
+          "endMs": 4640,
+          "text": "I'm "
+        },
+        {
+          "startMs": 4640,
+          "endMs": 4920,
+          "text": "coming "
+        },
+        {
+          "startMs": 5270,
+          "endMs": 5600,
+          "text": "back "
+        },
+        {
+          "startMs": 5910,
+          "endMs": 6200,
+          "text": "to "
+        },
+        {
+          "startMs": 6200,
+          "endMs": 6340,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "I don't know if I can waste",
+      "startMs": 7270,
+      "endMs": 9280,
+      "words": [
+        {
+          "startMs": 7270,
+          "endMs": 7600,
+          "text": "I "
+        },
+        {
+          "startMs": 7600,
+          "endMs": 7860,
+          "text": "don't "
+        },
+        {
+          "startMs": 7860,
+          "endMs": 8120,
+          "text": "know "
+        },
+        {
+          "startMs": 8350,
+          "endMs": 8680,
+          "text": "if "
+        },
+        {
+          "startMs": 8750,
+          "endMs": 8940,
+          "text": "I "
+        },
+        {
+          "startMs": 8940,
+          "endMs": 9150,
+          "text": "can "
+        },
+        {
+          "startMs": 9150,
+          "endMs": 9280,
+          "text": "waste"
+        }
+      ]
+    },
+    {
+      "text": "Destiny was afraid",
+      "startMs": 9480,
+      "endMs": 11050,
+      "words": [
+        {
+          "startMs": 9480,
+          "endMs": 10200,
+          "text": "Destiny "
+        },
+        {
+          "startMs": 10350,
+          "endMs": 10700,
+          "text": "was "
+        },
+        {
+          "startMs": 10700,
+          "endMs": 11050,
+          "text": "afraid"
+        }
+      ]
+    },
+    {
+      "text": "I'm running back to you",
+      "startMs": 11750,
+      "endMs": 13780,
+      "words": [
+        {
+          "startMs": 11750,
+          "endMs": 12140,
+          "text": "I'm "
+        },
+        {
+          "startMs": 12140,
+          "endMs": 12640,
+          "text": "running "
+        },
+        {
+          "startMs": 12750,
+          "endMs": 13080,
+          "text": "back "
+        },
+        {
+          "startMs": 13390,
+          "endMs": 13640,
+          "text": "to "
+        },
+        {
+          "startMs": 13640,
+          "endMs": 13780,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Hold on hold on",
+      "startMs": 15290,
+      "endMs": 20390,
+      "words": [
+        {
+          "startMs": 15290,
+          "endMs": 16380,
+          "text": "Hold "
+        },
+        {
+          "startMs": 16380,
+          "endMs": 18850,
+          "text": "on "
+        },
+        {
+          "startMs": 18850,
+          "endMs": 20260,
+          "text": "hold "
+        },
+        {
+          "startMs": 20260,
+          "endMs": 20390,
+          "text": "on"
+        }
+      ]
+    },
+    {
+      "text": "Hold on hold on",
+      "startMs": 22760,
+      "endMs": 28250,
+      "words": [
+        {
+          "startMs": 22760,
+          "endMs": 24110,
+          "text": "Hold "
+        },
+        {
+          "startMs": 24110,
+          "endMs": 26310,
+          "text": "on "
+        },
+        {
+          "startMs": 26310,
+          "endMs": 28060,
+          "text": "hold "
+        },
+        {
+          "startMs": 28060,
+          "endMs": 28250,
+          "text": "on"
+        }
+      ]
+    },
+    {
+      "text": "Hold on hold on",
+      "startMs": 44790,
+      "endMs": 50740,
+      "words": [
+        {
+          "startMs": 44790,
+          "endMs": 46180,
+          "text": "Hold "
+        },
+        {
+          "startMs": 46180,
+          "endMs": 48860,
+          "text": "on "
+        },
+        {
+          "startMs": 48860,
+          "endMs": 49150,
+          "text": "hold "
+        },
+        {
+          "startMs": 49150,
+          "endMs": 50740,
+          "text": "on"
+        }
+      ]
+    },
+    {
+      "text": "Hold on hold on",
+      "startMs": 52850,
+      "endMs": 58010,
+      "words": [
+        {
+          "startMs": 52850,
+          "endMs": 53600,
+          "text": "Hold "
+        },
+        {
+          "startMs": 53600,
+          "endMs": 56360,
+          "text": "on "
+        },
+        {
+          "startMs": 56360,
+          "endMs": 57860,
+          "text": "hold "
+        },
+        {
+          "startMs": 57860,
+          "endMs": 58010,
+          "text": "on"
+        }
+      ]
+    },
+    {
+      "text": "If I start to fade away",
+      "startMs": 74550,
+      "endMs": 76340,
+      "words": [
+        {
+          "startMs": 74550,
+          "endMs": 74860,
+          "text": "If "
+        },
+        {
+          "startMs": 74860,
+          "endMs": 75160,
+          "text": "I "
+        },
+        {
+          "startMs": 75160,
+          "endMs": 75480,
+          "text": "start "
+        },
+        {
+          "startMs": 75480,
+          "endMs": 75800,
+          "text": "to "
+        },
+        {
+          "startMs": 75800,
+          "endMs": 76190,
+          "text": "fade "
+        },
+        {
+          "startMs": 76190,
+          "endMs": 76340,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "Don't know what to say",
+      "startMs": 77070,
+      "endMs": 78250,
+      "words": [
+        {
+          "startMs": 77070,
+          "endMs": 77420,
+          "text": "Don't "
+        },
+        {
+          "startMs": 77420,
+          "endMs": 77640,
+          "text": "know "
+        },
+        {
+          "startMs": 77640,
+          "endMs": 77880,
+          "text": "what "
+        },
+        {
+          "startMs": 77880,
+          "endMs": 78110,
+          "text": "to "
+        },
+        {
+          "startMs": 78110,
+          "endMs": 78250,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "If I start to fade away",
+      "startMs": 78340,
+      "endMs": 79970,
+      "words": [
+        {
+          "startMs": 78340,
+          "endMs": 78600,
+          "text": "If "
+        },
+        {
+          "startMs": 78600,
+          "endMs": 78880,
+          "text": "I "
+        },
+        {
+          "startMs": 78910,
+          "endMs": 79220,
+          "text": "start "
+        },
+        {
+          "startMs": 79220,
+          "endMs": 79520,
+          "text": "to "
+        },
+        {
+          "startMs": 79520,
+          "endMs": 79830,
+          "text": "fade "
+        },
+        {
+          "startMs": 79830,
+          "endMs": 79970,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "Will we be okay",
+      "startMs": 80910,
+      "endMs": 81810,
+      "words": [
+        {
+          "startMs": 80910,
+          "endMs": 81200,
+          "text": "Will "
+        },
+        {
+          "startMs": 81200,
+          "endMs": 81440,
+          "text": "we "
+        },
+        {
+          "startMs": 81440,
+          "endMs": 81680,
+          "text": "be "
+        },
+        {
+          "startMs": 81680,
+          "endMs": 81810,
+          "text": "okay"
+        }
+      ]
+    },
+    {
+      "text": "If I start to fade away",
+      "startMs": 82070,
+      "endMs": 83880,
+      "words": [
+        {
+          "startMs": 82070,
+          "endMs": 82360,
+          "text": "If "
+        },
+        {
+          "startMs": 82360,
+          "endMs": 82640,
+          "text": "I "
+        },
+        {
+          "startMs": 82670,
+          "endMs": 83000,
+          "text": "start "
+        },
+        {
+          "startMs": 83000,
+          "endMs": 83320,
+          "text": "to "
+        },
+        {
+          "startMs": 83320,
+          "endMs": 83730,
+          "text": "fade "
+        },
+        {
+          "startMs": 83730,
+          "endMs": 83880,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "Don't know what to say",
+      "startMs": 84550,
+      "endMs": 85730,
+      "words": [
+        {
+          "startMs": 84550,
+          "endMs": 84940,
+          "text": "Don't "
+        },
+        {
+          "startMs": 84940,
+          "endMs": 85160,
+          "text": "know "
+        },
+        {
+          "startMs": 85160,
+          "endMs": 85400,
+          "text": "what "
+        },
+        {
+          "startMs": 85400,
+          "endMs": 85590,
+          "text": "to "
+        },
+        {
+          "startMs": 85590,
+          "endMs": 85730,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "If I start to fade away",
+      "startMs": 85860,
+      "endMs": 87530,
+      "words": [
+        {
+          "startMs": 85860,
+          "endMs": 86120,
+          "text": "If "
+        },
+        {
+          "startMs": 86120,
+          "endMs": 86400,
+          "text": "I "
+        },
+        {
+          "startMs": 86430,
+          "endMs": 86740,
+          "text": "start "
+        },
+        {
+          "startMs": 86740,
+          "endMs": 87040,
+          "text": "to "
+        },
+        {
+          "startMs": 87040,
+          "endMs": 87400,
+          "text": "fade "
+        },
+        {
+          "startMs": 87400,
+          "endMs": 87530,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "Will we be okay",
+      "startMs": 88430,
+      "endMs": 89440,
+      "words": [
+        {
+          "startMs": 88430,
+          "endMs": 88700,
+          "text": "Will "
+        },
+        {
+          "startMs": 88700,
+          "endMs": 88920,
+          "text": "we "
+        },
+        {
+          "startMs": 88920,
+          "endMs": 89160,
+          "text": "be "
+        },
+        {
+          "startMs": 89160,
+          "endMs": 89440,
+          "text": "okay"
+        }
+      ]
+    },
+    {
+      "text": "Hold oh hold on",
+      "startMs": 90150,
+      "endMs": 96410,
+      "words": [
+        {
+          "startMs": 90150,
+          "endMs": 90690,
+          "text": "Hold "
+        },
+        {
+          "startMs": 90690,
+          "endMs": 93860,
+          "text": "oh "
+        },
+        {
+          "startMs": 93860,
+          "endMs": 95310,
+          "text": "hold "
+        },
+        {
+          "startMs": 95310,
+          "endMs": 96410,
+          "text": "on"
+        }
+      ]
+    },
+    {
+      "text": "Hold on hold on",
+      "startMs": 97360,
+      "endMs": 103100,
+      "words": [
+        {
+          "startMs": 97360,
+          "endMs": 99380,
+          "text": "Hold "
+        },
+        {
+          "startMs": 99380,
+          "endMs": 101400,
+          "text": "on "
+        },
+        {
+          "startMs": 101400,
+          "endMs": 102940,
+          "text": "hold "
+        },
+        {
+          "startMs": 102940,
+          "endMs": 103100,
+          "text": "on"
+        }
+      ]
+    },
+    {
+      "text": "There's no time and space that you keep me awake",
+      "startMs": 120030,
+      "endMs": 123330,
+      "words": [
+        {
+          "startMs": 120030,
+          "endMs": 120340,
+          "text": "There's "
+        },
+        {
+          "startMs": 120340,
+          "endMs": 120520,
+          "text": "no "
+        },
+        {
+          "startMs": 120520,
+          "endMs": 120760,
+          "text": "time "
+        },
+        {
+          "startMs": 121070,
+          "endMs": 121360,
+          "text": "and "
+        },
+        {
+          "startMs": 121360,
+          "endMs": 121640,
+          "text": "space "
+        },
+        {
+          "startMs": 121910,
+          "endMs": 122180,
+          "text": "that "
+        },
+        {
+          "startMs": 122180,
+          "endMs": 122420,
+          "text": "you "
+        },
+        {
+          "startMs": 122420,
+          "endMs": 122720,
+          "text": "keep "
+        },
+        {
+          "startMs": 122830,
+          "endMs": 123190,
+          "text": "me "
+        },
+        {
+          "startMs": 123190,
+          "endMs": 123330,
+          "text": "awake"
+        }
+      ]
+    },
+    {
+      "text": "From coming back to you",
+      "startMs": 124270,
+      "endMs": 126370,
+      "words": [
+        {
+          "startMs": 124270,
+          "endMs": 124600,
+          "text": "From "
+        },
+        {
+          "startMs": 124600,
+          "endMs": 124920,
+          "text": "coming "
+        },
+        {
+          "startMs": 125270,
+          "endMs": 125600,
+          "text": "back "
+        },
+        {
+          "startMs": 125910,
+          "endMs": 126240,
+          "text": "to "
+        },
+        {
+          "startMs": 126240,
+          "endMs": 126370,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Not alive I can waste",
+      "startMs": 127550,
+      "endMs": 129170,
+      "words": [
+        {
+          "startMs": 127550,
+          "endMs": 127880,
+          "text": "Not "
+        },
+        {
+          "startMs": 127880,
+          "endMs": 128560,
+          "text": "alive "
+        },
+        {
+          "startMs": 128560,
+          "endMs": 128800,
+          "text": "I "
+        },
+        {
+          "startMs": 128800,
+          "endMs": 129040,
+          "text": "can "
+        },
+        {
+          "startMs": 129040,
+          "endMs": 129170,
+          "text": "waste"
+        }
+      ]
+    },
+    {
+      "text": "Destiny was afraid",
+      "startMs": 129440,
+      "endMs": 130820,
+      "words": [
+        {
+          "startMs": 129440,
+          "endMs": 130460,
+          "text": "Destiny "
+        },
+        {
+          "startMs": 130460,
+          "endMs": 130680,
+          "text": "was "
+        },
+        {
+          "startMs": 130680,
+          "endMs": 130820,
+          "text": "afraid"
+        }
+      ]
+    },
+    {
+      "text": "I'm running back to you",
+      "startMs": 131710,
+      "endMs": 133880,
+      "words": [
+        {
+          "startMs": 131710,
+          "endMs": 132140,
+          "text": "I'm "
+        },
+        {
+          "startMs": 132140,
+          "endMs": 132640,
+          "text": "running "
+        },
+        {
+          "startMs": 132750,
+          "endMs": 133080,
+          "text": "back "
+        },
+        {
+          "startMs": 133390,
+          "endMs": 133740,
+          "text": "to "
+        },
+        {
+          "startMs": 133740,
+          "endMs": 133880,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "startMs": 133880,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：TQ",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：TQ",
+          "startMs": 133880,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

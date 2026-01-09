@@ -1,0 +1,651 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 13810,
+      "text": "作曲：Dxrk ダーク",
+      "words": [
+        {
+          "text": "作曲：Dxrk ダーク",
+          "startMs": 0,
+          "endMs": 13810
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "I love Dxrk",
+      "startMs": 13810,
+      "endMs": 14690,
+      "words": [
+        {
+          "startMs": 13810,
+          "endMs": 14050,
+          "text": "I "
+        },
+        {
+          "startMs": 14050,
+          "endMs": 14310,
+          "text": "love "
+        },
+        {
+          "startMs": 14310,
+          "endMs": 14690,
+          "text": "Dxrk"
+        }
+      ]
+    },
+    {
+      "text": "Drop make them rythm on the beat",
+      "startMs": 29610,
+      "endMs": 31640,
+      "words": [
+        {
+          "startMs": 29610,
+          "endMs": 29850,
+          "text": "Drop "
+        },
+        {
+          "startMs": 30060,
+          "endMs": 30250,
+          "text": "make "
+        },
+        {
+          "startMs": 30250,
+          "endMs": 30470,
+          "text": "them "
+        },
+        {
+          "startMs": 30470,
+          "endMs": 30870,
+          "text": "rythm "
+        },
+        {
+          "startMs": 30870,
+          "endMs": 31110,
+          "text": "on "
+        },
+        {
+          "startMs": 31110,
+          "endMs": 31380,
+          "text": "the "
+        },
+        {
+          "startMs": 31380,
+          "endMs": 31640,
+          "text": "beat"
+        }
+      ]
+    },
+    {
+      "text": "Make a tracking on a crowd",
+      "startMs": 31860,
+      "endMs": 33570,
+      "words": [
+        {
+          "startMs": 31860,
+          "endMs": 32050,
+          "text": "Make "
+        },
+        {
+          "startMs": 32050,
+          "endMs": 32290,
+          "text": "a "
+        },
+        {
+          "startMs": 32290,
+          "endMs": 32700,
+          "text": "tracking "
+        },
+        {
+          "startMs": 32700,
+          "endMs": 32970,
+          "text": "on "
+        },
+        {
+          "startMs": 32970,
+          "endMs": 33220,
+          "text": "a "
+        },
+        {
+          "startMs": 33220,
+          "endMs": 33570,
+          "text": "crowd"
+        }
+      ]
+    },
+    {
+      "text": "Crowd watch me bump up body little down",
+      "startMs": 33710,
+      "endMs": 35820,
+      "words": [
+        {
+          "startMs": 33710,
+          "endMs": 34120,
+          "text": "Crowd "
+        },
+        {
+          "startMs": 34120,
+          "endMs": 34340,
+          "text": "watch "
+        },
+        {
+          "startMs": 34340,
+          "endMs": 34600,
+          "text": "me "
+        },
+        {
+          "startMs": 34600,
+          "endMs": 34830,
+          "text": "bump "
+        },
+        {
+          "startMs": 34830,
+          "endMs": 35050,
+          "text": "up "
+        },
+        {
+          "startMs": 35050,
+          "endMs": 35220,
+          "text": "body "
+        },
+        {
+          "startMs": 35220,
+          "endMs": 35520,
+          "text": "little "
+        },
+        {
+          "startMs": 35520,
+          "endMs": 35820,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "I was make a job make them rythm on the beat",
+      "startMs": 36070,
+      "endMs": 39010,
+      "words": [
+        {
+          "startMs": 36070,
+          "endMs": 36250,
+          "text": "I "
+        },
+        {
+          "startMs": 36250,
+          "endMs": 36470,
+          "text": "was "
+        },
+        {
+          "startMs": 36470,
+          "endMs": 36730,
+          "text": "make "
+        },
+        {
+          "startMs": 36730,
+          "endMs": 36950,
+          "text": "a "
+        },
+        {
+          "startMs": 36950,
+          "endMs": 37170,
+          "text": "job "
+        },
+        {
+          "startMs": 37380,
+          "endMs": 37580,
+          "text": "make "
+        },
+        {
+          "startMs": 37580,
+          "endMs": 37810,
+          "text": "them "
+        },
+        {
+          "startMs": 37810,
+          "endMs": 38220,
+          "text": "rythm "
+        },
+        {
+          "startMs": 38220,
+          "endMs": 38480,
+          "text": "on "
+        },
+        {
+          "startMs": 38480,
+          "endMs": 38740,
+          "text": "the "
+        },
+        {
+          "startMs": 38740,
+          "endMs": 39010,
+          "text": "beat"
+        }
+      ]
+    },
+    {
+      "text": "Make a tracking on a crowd",
+      "startMs": 39230,
+      "endMs": 40970,
+      "words": [
+        {
+          "startMs": 39230,
+          "endMs": 39440,
+          "text": "Make "
+        },
+        {
+          "startMs": 39440,
+          "endMs": 39670,
+          "text": "a "
+        },
+        {
+          "startMs": 39670,
+          "endMs": 40070,
+          "text": "tracking "
+        },
+        {
+          "startMs": 40070,
+          "endMs": 40340,
+          "text": "on "
+        },
+        {
+          "startMs": 40340,
+          "endMs": 40600,
+          "text": "a "
+        },
+        {
+          "startMs": 40600,
+          "endMs": 40970,
+          "text": "crowd"
+        }
+      ]
+    },
+    {
+      "text": "Crowd watch me bump up body little down",
+      "startMs": 41060,
+      "endMs": 43260,
+      "words": [
+        {
+          "startMs": 41060,
+          "endMs": 41480,
+          "text": "Crowd "
+        },
+        {
+          "startMs": 41480,
+          "endMs": 41730,
+          "text": "watch "
+        },
+        {
+          "startMs": 41730,
+          "endMs": 41930,
+          "text": "me "
+        },
+        {
+          "startMs": 41930,
+          "endMs": 42180,
+          "text": "bump "
+        },
+        {
+          "startMs": 42180,
+          "endMs": 42470,
+          "text": "up "
+        },
+        {
+          "startMs": 42470,
+          "endMs": 42640,
+          "text": "body "
+        },
+        {
+          "startMs": 42640,
+          "endMs": 42940,
+          "text": "little "
+        },
+        {
+          "startMs": 42940,
+          "endMs": 43260,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "I was make a",
+      "startMs": 43410,
+      "endMs": 44250,
+      "words": [
+        {
+          "startMs": 43410,
+          "endMs": 43620,
+          "text": "I "
+        },
+        {
+          "startMs": 43620,
+          "endMs": 43850,
+          "text": "was "
+        },
+        {
+          "startMs": 43850,
+          "endMs": 44060,
+          "text": "make "
+        },
+        {
+          "startMs": 44060,
+          "endMs": 44250,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "Drop make them rythm on the beat",
+      "startMs": 59120,
+      "endMs": 61240,
+      "words": [
+        {
+          "startMs": 59120,
+          "endMs": 59380,
+          "text": "Drop "
+        },
+        {
+          "startMs": 59570,
+          "endMs": 59800,
+          "text": "make "
+        },
+        {
+          "startMs": 59800,
+          "endMs": 60040,
+          "text": "them "
+        },
+        {
+          "startMs": 60040,
+          "endMs": 60460,
+          "text": "rythm "
+        },
+        {
+          "startMs": 60460,
+          "endMs": 60700,
+          "text": "on "
+        },
+        {
+          "startMs": 60700,
+          "endMs": 60960,
+          "text": "the "
+        },
+        {
+          "startMs": 60960,
+          "endMs": 61240,
+          "text": "beat"
+        }
+      ]
+    },
+    {
+      "text": "Make a tracking on a crowd",
+      "startMs": 61410,
+      "endMs": 63190,
+      "words": [
+        {
+          "startMs": 61410,
+          "endMs": 61630,
+          "text": "Make "
+        },
+        {
+          "startMs": 61630,
+          "endMs": 61890,
+          "text": "a "
+        },
+        {
+          "startMs": 61890,
+          "endMs": 62290,
+          "text": "tracking "
+        },
+        {
+          "startMs": 62290,
+          "endMs": 62550,
+          "text": "on "
+        },
+        {
+          "startMs": 62550,
+          "endMs": 62790,
+          "text": "a "
+        },
+        {
+          "startMs": 62790,
+          "endMs": 63190,
+          "text": "crowd"
+        }
+      ]
+    },
+    {
+      "text": "Crowd watch me bump up body little down",
+      "startMs": 63190,
+      "endMs": 65510,
+      "words": [
+        {
+          "startMs": 63190,
+          "endMs": 63690,
+          "text": "Crowd "
+        },
+        {
+          "startMs": 63690,
+          "endMs": 63920,
+          "text": "watch "
+        },
+        {
+          "startMs": 63920,
+          "endMs": 64170,
+          "text": "me "
+        },
+        {
+          "startMs": 64170,
+          "endMs": 64390,
+          "text": "bump "
+        },
+        {
+          "startMs": 64390,
+          "endMs": 64630,
+          "text": "up "
+        },
+        {
+          "startMs": 64630,
+          "endMs": 64850,
+          "text": "body "
+        },
+        {
+          "startMs": 64850,
+          "endMs": 65050,
+          "text": "little "
+        },
+        {
+          "startMs": 65050,
+          "endMs": 65510,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "I was make a job make them rythm on the beat",
+      "startMs": 65600,
+      "endMs": 68650,
+      "words": [
+        {
+          "startMs": 65600,
+          "endMs": 65830,
+          "text": "I "
+        },
+        {
+          "startMs": 65830,
+          "endMs": 66080,
+          "text": "was "
+        },
+        {
+          "startMs": 66080,
+          "endMs": 66310,
+          "text": "make "
+        },
+        {
+          "startMs": 66310,
+          "endMs": 66560,
+          "text": "a "
+        },
+        {
+          "startMs": 66560,
+          "endMs": 66750,
+          "text": "job "
+        },
+        {
+          "startMs": 66950,
+          "endMs": 67170,
+          "text": "make "
+        },
+        {
+          "startMs": 67170,
+          "endMs": 67420,
+          "text": "them "
+        },
+        {
+          "startMs": 67420,
+          "endMs": 67820,
+          "text": "rythm "
+        },
+        {
+          "startMs": 67820,
+          "endMs": 68110,
+          "text": "on "
+        },
+        {
+          "startMs": 68110,
+          "endMs": 68380,
+          "text": "the "
+        },
+        {
+          "startMs": 68380,
+          "endMs": 68650,
+          "text": "beat"
+        }
+      ]
+    },
+    {
+      "text": "Make a tracking on a crowd",
+      "startMs": 68810,
+      "endMs": 70600,
+      "words": [
+        {
+          "startMs": 68810,
+          "endMs": 69020,
+          "text": "Make "
+        },
+        {
+          "startMs": 69020,
+          "endMs": 69290,
+          "text": "a "
+        },
+        {
+          "startMs": 69290,
+          "endMs": 69710,
+          "text": "tracking "
+        },
+        {
+          "startMs": 69710,
+          "endMs": 69950,
+          "text": "on "
+        },
+        {
+          "startMs": 69950,
+          "endMs": 70200,
+          "text": "a "
+        },
+        {
+          "startMs": 70200,
+          "endMs": 70600,
+          "text": "crowd"
+        }
+      ]
+    },
+    {
+      "text": "Crowd watch me bump up body little down",
+      "startMs": 70600,
+      "endMs": 72820,
+      "words": [
+        {
+          "startMs": 70600,
+          "endMs": 71070,
+          "text": "Crowd "
+        },
+        {
+          "startMs": 71070,
+          "endMs": 71280,
+          "text": "watch "
+        },
+        {
+          "startMs": 71280,
+          "endMs": 71550,
+          "text": "me "
+        },
+        {
+          "startMs": 71550,
+          "endMs": 71770,
+          "text": "bump "
+        },
+        {
+          "startMs": 71770,
+          "endMs": 72040,
+          "text": "up "
+        },
+        {
+          "startMs": 72040,
+          "endMs": 72260,
+          "text": "body "
+        },
+        {
+          "startMs": 72260,
+          "endMs": 72500,
+          "text": "little "
+        },
+        {
+          "startMs": 72500,
+          "endMs": 72820,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "I was make a",
+      "startMs": 72990,
+      "endMs": 73870,
+      "words": [
+        {
+          "startMs": 72990,
+          "endMs": 73200,
+          "text": "I "
+        },
+        {
+          "startMs": 73200,
+          "endMs": 73450,
+          "text": "was "
+        },
+        {
+          "startMs": 73450,
+          "endMs": 73670,
+          "text": "make "
+        },
+        {
+          "startMs": 73670,
+          "endMs": 73870,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "startMs": 73870,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：青木花梗",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：青木花梗",
+          "startMs": 73870,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

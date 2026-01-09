@@ -1,0 +1,935 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 18243.5,
+      "text": "作曲：Adam Levine+Jesse Carmichael",
+      "words": [
+        {
+          "text": "作曲：Adam Levine+Jesse Carmichael",
+          "startMs": 0,
+          "endMs": 18243.5
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 18243.5,
+      "endMs": 36487,
+      "text": "作词：Adam Levine+Jesse Carmichael",
+      "words": [
+        {
+          "text": "作词：Adam Levine+Jesse Carmichael",
+          "startMs": 18243.5,
+          "endMs": 36487
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Sunday morning rain is falling",
+      "startMs": 36487,
+      "endMs": 42247,
+      "words": [
+        {
+          "startMs": 36487,
+          "endMs": 37038,
+          "text": "Sunday "
+        },
+        {
+          "startMs": 37038,
+          "endMs": 37486,
+          "text": "morning "
+        },
+        {
+          "startMs": 37486,
+          "endMs": 37669,
+          "text": "rain "
+        },
+        {
+          "startMs": 37669,
+          "endMs": 37822,
+          "text": "is "
+        },
+        {
+          "startMs": 37822,
+          "endMs": 39413,
+          "text": "falling"
+        }
+      ]
+    },
+    {
+      "text": "Steal some covers share some skin",
+      "startMs": 42247,
+      "endMs": 48035,
+      "words": [
+        {
+          "startMs": 42247,
+          "endMs": 42573,
+          "text": "Steal "
+        },
+        {
+          "startMs": 42573,
+          "endMs": 42763,
+          "text": "some "
+        },
+        {
+          "startMs": 42763,
+          "endMs": 43115,
+          "text": "covers "
+        },
+        {
+          "startMs": 43115,
+          "endMs": 43531,
+          "text": "share "
+        },
+        {
+          "startMs": 43531,
+          "endMs": 43820,
+          "text": "some "
+        },
+        {
+          "startMs": 43820,
+          "endMs": 45420,
+          "text": "skin"
+        }
+      ]
+    },
+    {
+      "text": "Clouds are shrouding us in moments unforgettable",
+      "startMs": 48035,
+      "endMs": 52875,
+      "words": [
+        {
+          "startMs": 48035,
+          "endMs": 48347,
+          "text": "Clouds "
+        },
+        {
+          "startMs": 48347,
+          "endMs": 48531,
+          "text": "are "
+        },
+        {
+          "startMs": 48531,
+          "endMs": 49083,
+          "text": "shrouding "
+        },
+        {
+          "startMs": 49083,
+          "endMs": 49267,
+          "text": "us "
+        },
+        {
+          "startMs": 49267,
+          "endMs": 49435,
+          "text": "in "
+        },
+        {
+          "startMs": 49435,
+          "endMs": 50091,
+          "text": "moments "
+        },
+        {
+          "startMs": 50091,
+          "endMs": 51506,
+          "text": "unforgettable"
+        }
+      ]
+    },
+    {
+      "text": "You twist to fit the mold that I am in",
+      "startMs": 52875,
+      "endMs": 58971,
+      "words": [
+        {
+          "startMs": 52875,
+          "endMs": 53091,
+          "text": "You "
+        },
+        {
+          "startMs": 53091,
+          "endMs": 53299,
+          "text": "twist "
+        },
+        {
+          "startMs": 53299,
+          "endMs": 53508,
+          "text": "to "
+        },
+        {
+          "startMs": 53508,
+          "endMs": 53701,
+          "text": "fit "
+        },
+        {
+          "startMs": 53701,
+          "endMs": 53892,
+          "text": "the "
+        },
+        {
+          "startMs": 53892,
+          "endMs": 54340,
+          "text": "mold "
+        },
+        {
+          "startMs": 54340,
+          "endMs": 54507,
+          "text": "that "
+        },
+        {
+          "startMs": 54507,
+          "endMs": 54740,
+          "text": "I "
+        },
+        {
+          "startMs": 54740,
+          "endMs": 54956,
+          "text": "am "
+        },
+        {
+          "startMs": 54956,
+          "endMs": 55613,
+          "text": "in"
+        }
+      ]
+    },
+    {
+      "text": "But things just get so crazy living life gets hard to do",
+      "startMs": 58971,
+      "endMs": 64426,
+      "words": [
+        {
+          "startMs": 58971,
+          "endMs": 59156,
+          "text": "But "
+        },
+        {
+          "startMs": 59156,
+          "endMs": 59571,
+          "text": "things "
+        },
+        {
+          "startMs": 59571,
+          "endMs": 59787,
+          "text": "just "
+        },
+        {
+          "startMs": 59787,
+          "endMs": 59987,
+          "text": "get "
+        },
+        {
+          "startMs": 59987,
+          "endMs": 60260,
+          "text": "so "
+        },
+        {
+          "startMs": 60260,
+          "endMs": 61051,
+          "text": "crazy "
+        },
+        {
+          "startMs": 61051,
+          "endMs": 61611,
+          "text": "living "
+        },
+        {
+          "startMs": 61611,
+          "endMs": 61971,
+          "text": "life "
+        },
+        {
+          "startMs": 61971,
+          "endMs": 62356,
+          "text": "gets "
+        },
+        {
+          "startMs": 62356,
+          "endMs": 62763,
+          "text": "hard "
+        },
+        {
+          "startMs": 62763,
+          "endMs": 62874,
+          "text": "to "
+        },
+        {
+          "startMs": 62874,
+          "endMs": 63562,
+          "text": "do"
+        }
+      ]
+    },
+    {
+      "text": "And I would gladly hit the road",
+      "startMs": 64426,
+      "endMs": 67066,
+      "words": [
+        {
+          "startMs": 64426,
+          "endMs": 64706,
+          "text": "And "
+        },
+        {
+          "startMs": 64706,
+          "endMs": 64906,
+          "text": "I "
+        },
+        {
+          "startMs": 64906,
+          "endMs": 65130,
+          "text": "would "
+        },
+        {
+          "startMs": 65130,
+          "endMs": 65850,
+          "text": "gladly "
+        },
+        {
+          "startMs": 65850,
+          "endMs": 66194,
+          "text": "hit "
+        },
+        {
+          "startMs": 66194,
+          "endMs": 66482,
+          "text": "the "
+        },
+        {
+          "startMs": 66482,
+          "endMs": 66842,
+          "text": "road"
+        }
+      ]
+    },
+    {
+      "text": "Get up and go if I knew",
+      "startMs": 67066,
+      "endMs": 70706,
+      "words": [
+        {
+          "startMs": 67066,
+          "endMs": 67298,
+          "text": "Get "
+        },
+        {
+          "startMs": 67298,
+          "endMs": 67602,
+          "text": "up "
+        },
+        {
+          "startMs": 67602,
+          "endMs": 67906,
+          "text": "and "
+        },
+        {
+          "startMs": 67906,
+          "endMs": 68330,
+          "text": "go "
+        },
+        {
+          "startMs": 68330,
+          "endMs": 68546,
+          "text": "if "
+        },
+        {
+          "startMs": 68546,
+          "endMs": 68834,
+          "text": "I "
+        },
+        {
+          "startMs": 68834,
+          "endMs": 69514,
+          "text": "knew"
+        }
+      ]
+    },
+    {
+      "text": "That someday it would lead me back to you",
+      "startMs": 70706,
+      "endMs": 76821,
+      "words": [
+        {
+          "startMs": 70706,
+          "endMs": 71010,
+          "text": "That "
+        },
+        {
+          "startMs": 71010,
+          "endMs": 72050,
+          "text": "someday "
+        },
+        {
+          "startMs": 72050,
+          "endMs": 72218,
+          "text": "it "
+        },
+        {
+          "startMs": 72218,
+          "endMs": 72275,
+          "text": "would "
+        },
+        {
+          "startMs": 72275,
+          "endMs": 72618,
+          "text": "lead "
+        },
+        {
+          "startMs": 72618,
+          "endMs": 72931,
+          "text": "me "
+        },
+        {
+          "startMs": 72931,
+          "endMs": 73339,
+          "text": "back "
+        },
+        {
+          "startMs": 73339,
+          "endMs": 73610,
+          "text": "to "
+        },
+        {
+          "startMs": 73610,
+          "endMs": 74290,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "That someday it would lead me on to you",
+      "startMs": 76821,
+      "endMs": 81925,
+      "words": [
+        {
+          "startMs": 76821,
+          "endMs": 77038,
+          "text": "That "
+        },
+        {
+          "startMs": 77038,
+          "endMs": 77725,
+          "text": "someday "
+        },
+        {
+          "startMs": 77725,
+          "endMs": 77964,
+          "text": "it "
+        },
+        {
+          "startMs": 77964,
+          "endMs": 78196,
+          "text": "would "
+        },
+        {
+          "startMs": 78196,
+          "endMs": 78404,
+          "text": "lead "
+        },
+        {
+          "startMs": 78404,
+          "endMs": 78628,
+          "text": "me "
+        },
+        {
+          "startMs": 78628,
+          "endMs": 78916,
+          "text": "on "
+        },
+        {
+          "startMs": 78916,
+          "endMs": 79252,
+          "text": "to "
+        },
+        {
+          "startMs": 79252,
+          "endMs": 80556,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "That maybe all I'll need",
+      "startMs": 81925,
+      "endMs": 87173,
+      "words": [
+        {
+          "startMs": 81925,
+          "endMs": 82149,
+          "text": "That "
+        },
+        {
+          "startMs": 82149,
+          "endMs": 82925,
+          "text": "maybe "
+        },
+        {
+          "startMs": 82925,
+          "endMs": 84309,
+          "text": "all "
+        },
+        {
+          "startMs": 84309,
+          "endMs": 85373,
+          "text": "I'll "
+        },
+        {
+          "startMs": 85373,
+          "endMs": 85973,
+          "text": "need"
+        }
+      ]
+    },
+    {
+      "text": "In darkness she is all I see",
+      "startMs": 87173,
+      "endMs": 93438,
+      "words": [
+        {
+          "startMs": 87173,
+          "endMs": 87366,
+          "text": "In "
+        },
+        {
+          "startMs": 87366,
+          "endMs": 88077,
+          "text": "darkness "
+        },
+        {
+          "startMs": 88077,
+          "endMs": 88422,
+          "text": "she "
+        },
+        {
+          "startMs": 88422,
+          "endMs": 88877,
+          "text": "is "
+        },
+        {
+          "startMs": 88877,
+          "endMs": 90405,
+          "text": "all "
+        },
+        {
+          "startMs": 90405,
+          "endMs": 91541,
+          "text": "I "
+        },
+        {
+          "startMs": 91541,
+          "endMs": 92253,
+          "text": "see"
+        }
+      ]
+    },
+    {
+      "text": "Come and rest your bones with me",
+      "startMs": 93438,
+      "endMs": 98749,
+      "words": [
+        {
+          "startMs": 93438,
+          "endMs": 93653,
+          "text": "Come "
+        },
+        {
+          "startMs": 93653,
+          "endMs": 93965,
+          "text": "and "
+        },
+        {
+          "startMs": 93965,
+          "endMs": 94222,
+          "text": "rest "
+        },
+        {
+          "startMs": 94222,
+          "endMs": 94526,
+          "text": "your "
+        },
+        {
+          "startMs": 94526,
+          "endMs": 96014,
+          "text": "bones "
+        },
+        {
+          "startMs": 96014,
+          "endMs": 96886,
+          "text": "with "
+        },
+        {
+          "startMs": 96886,
+          "endMs": 97438,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Driving slow on Sunday morning",
+      "startMs": 98749,
+      "endMs": 101989,
+      "words": [
+        {
+          "startMs": 98749,
+          "endMs": 98957,
+          "text": "Driving "
+        },
+        {
+          "startMs": 98957,
+          "endMs": 99173,
+          "text": "slow "
+        },
+        {
+          "startMs": 99173,
+          "endMs": 99357,
+          "text": "on "
+        },
+        {
+          "startMs": 99357,
+          "endMs": 99894,
+          "text": "Sunday "
+        },
+        {
+          "startMs": 99894,
+          "endMs": 100886,
+          "text": "morning"
+        }
+      ]
+    },
+    {
+      "text": "And I never want to leave",
+      "startMs": 101989,
+      "endMs": 113893,
+      "words": [
+        {
+          "startMs": 101989,
+          "endMs": 102036,
+          "text": "And "
+        },
+        {
+          "startMs": 102036,
+          "endMs": 102260,
+          "text": "I "
+        },
+        {
+          "startMs": 102260,
+          "endMs": 102613,
+          "text": "never "
+        },
+        {
+          "startMs": 102613,
+          "endMs": 102989,
+          "text": "want "
+        },
+        {
+          "startMs": 102989,
+          "endMs": 103277,
+          "text": "to "
+        },
+        {
+          "startMs": 103277,
+          "endMs": 103765,
+          "text": "leave"
+        }
+      ]
+    },
+    {
+      "text": "I never want to leave",
+      "startMs": 113893,
+      "endMs": 119661,
+      "words": [
+        {
+          "startMs": 113893,
+          "endMs": 114117,
+          "text": "I "
+        },
+        {
+          "startMs": 114117,
+          "endMs": 114829,
+          "text": "never "
+        },
+        {
+          "startMs": 114829,
+          "endMs": 115076,
+          "text": "want "
+        },
+        {
+          "startMs": 115076,
+          "endMs": 115333,
+          "text": "to "
+        },
+        {
+          "startMs": 115333,
+          "endMs": 116045,
+          "text": "leave"
+        }
+      ]
+    },
+    {
+      "text": "I never want to leave",
+      "startMs": 119661,
+      "endMs": 125757,
+      "words": [
+        {
+          "startMs": 119661,
+          "endMs": 119981,
+          "text": "I "
+        },
+        {
+          "startMs": 119981,
+          "endMs": 120437,
+          "text": "never "
+        },
+        {
+          "startMs": 120437,
+          "endMs": 120830,
+          "text": "want "
+        },
+        {
+          "startMs": 120830,
+          "endMs": 121062,
+          "text": "to "
+        },
+        {
+          "startMs": 121062,
+          "endMs": 122254,
+          "text": "leave"
+        }
+      ]
+    },
+    {
+      "text": "I never want to leave",
+      "startMs": 125757,
+      "endMs": 128285,
+      "words": [
+        {
+          "startMs": 125757,
+          "endMs": 125989,
+          "text": "I "
+        },
+        {
+          "startMs": 125989,
+          "endMs": 126653,
+          "text": "never "
+        },
+        {
+          "startMs": 126653,
+          "endMs": 126902,
+          "text": "want "
+        },
+        {
+          "startMs": 126902,
+          "endMs": 127118,
+          "text": "to "
+        },
+        {
+          "startMs": 127118,
+          "endMs": 127854,
+          "text": "leave"
+        }
+      ]
+    },
+    {
+      "text": "Been I know that maybe all I'll need",
+      "startMs": 128285,
+      "endMs": 134589,
+      "words": [
+        {
+          "startMs": 128285,
+          "endMs": 128597,
+          "text": "Been "
+        },
+        {
+          "startMs": 128597,
+          "endMs": 128821,
+          "text": "I "
+        },
+        {
+          "startMs": 128821,
+          "endMs": 129189,
+          "text": "know "
+        },
+        {
+          "startMs": 129189,
+          "endMs": 129533,
+          "text": "that "
+        },
+        {
+          "startMs": 129533,
+          "endMs": 130157,
+          "text": "maybe "
+        },
+        {
+          "startMs": 130157,
+          "endMs": 131429,
+          "text": "all "
+        },
+        {
+          "startMs": 131429,
+          "endMs": 132205,
+          "text": "I'll "
+        },
+        {
+          "startMs": 132205,
+          "endMs": 132693,
+          "text": "need"
+        }
+      ]
+    },
+    {
+      "text": "In darkness she is all I see",
+      "startMs": 134589,
+      "endMs": 140732,
+      "words": [
+        {
+          "startMs": 134589,
+          "endMs": 134797,
+          "text": "In "
+        },
+        {
+          "startMs": 134797,
+          "endMs": 135389,
+          "text": "darkness "
+        },
+        {
+          "startMs": 135389,
+          "endMs": 135630,
+          "text": "she "
+        },
+        {
+          "startMs": 135630,
+          "endMs": 136014,
+          "text": "is "
+        },
+        {
+          "startMs": 136014,
+          "endMs": 137534,
+          "text": "all "
+        },
+        {
+          "startMs": 137534,
+          "endMs": 138198,
+          "text": "I "
+        },
+        {
+          "startMs": 138198,
+          "endMs": 138774,
+          "text": "see"
+        }
+      ]
+    },
+    {
+      "text": "Come and rest your bones with me",
+      "startMs": 140732,
+      "endMs": 146029,
+      "words": [
+        {
+          "startMs": 140732,
+          "endMs": 140989,
+          "text": "Come "
+        },
+        {
+          "startMs": 140989,
+          "endMs": 141317,
+          "text": "and "
+        },
+        {
+          "startMs": 141317,
+          "endMs": 141581,
+          "text": "rest "
+        },
+        {
+          "startMs": 141581,
+          "endMs": 141876,
+          "text": "your "
+        },
+        {
+          "startMs": 141876,
+          "endMs": 143277,
+          "text": "bones "
+        },
+        {
+          "startMs": 143277,
+          "endMs": 144237,
+          "text": "with "
+        },
+        {
+          "startMs": 144237,
+          "endMs": 144741,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Driving slow on Sunday morning",
+      "startMs": 146029,
+      "endMs": 149501,
+      "words": [
+        {
+          "startMs": 146029,
+          "endMs": 146333,
+          "text": "Driving "
+        },
+        {
+          "startMs": 146333,
+          "endMs": 146678,
+          "text": "slow "
+        },
+        {
+          "startMs": 146678,
+          "endMs": 146854,
+          "text": "on "
+        },
+        {
+          "startMs": 146854,
+          "endMs": 147486,
+          "text": "Sunday "
+        },
+        {
+          "startMs": 147486,
+          "endMs": 148478,
+          "text": "morning"
+        }
+      ]
+    },
+    {
+      "text": "And I never want to leave",
+      "startMs": 149501,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 149501,
+          "endMs": 149562,
+          "text": "And "
+        },
+        {
+          "startMs": 149562,
+          "endMs": 149793,
+          "text": "I "
+        },
+        {
+          "startMs": 149793,
+          "endMs": 150233,
+          "text": "never "
+        },
+        {
+          "startMs": 150233,
+          "endMs": 150432,
+          "text": "want "
+        },
+        {
+          "startMs": 150432,
+          "endMs": 150600,
+          "text": "to "
+        },
+        {
+          "startMs": 150600,
+          "endMs": 151583,
+          "text": "leave"
+        }
+      ]
+    }
+  ]
+}

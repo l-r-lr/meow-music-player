@@ -1,0 +1,989 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 6960,
+      "text": "作曲：不知名",
+      "words": [
+        {
+          "text": "作曲：不知名",
+          "startMs": 0,
+          "endMs": 6960
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 6960,
+      "endMs": 13920,
+      "text": "作词：不知名",
+      "words": [
+        {
+          "text": "作词：不知名",
+          "startMs": 6960,
+          "endMs": 13920
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Late at night I'll chase your name in the air",
+      "startMs": 13920,
+      "endMs": 18820,
+      "words": [
+        {
+          "startMs": 13920,
+          "endMs": 14560,
+          "text": "Late "
+        },
+        {
+          "startMs": 14560,
+          "endMs": 14840,
+          "text": "at "
+        },
+        {
+          "startMs": 15000,
+          "endMs": 15400,
+          "text": "night "
+        },
+        {
+          "startMs": 15400,
+          "endMs": 15680,
+          "text": "I'll "
+        },
+        {
+          "startMs": 15680,
+          "endMs": 16080,
+          "text": "chase "
+        },
+        {
+          "startMs": 16080,
+          "endMs": 16560,
+          "text": "your "
+        },
+        {
+          "startMs": 16560,
+          "endMs": 16880,
+          "text": "name "
+        },
+        {
+          "startMs": 16880,
+          "endMs": 17240,
+          "text": "in "
+        },
+        {
+          "startMs": 17240,
+          "endMs": 17480,
+          "text": "the "
+        },
+        {
+          "startMs": 17480,
+          "endMs": 18820,
+          "text": "air"
+        }
+      ]
+    },
+    {
+      "text": "Whispers fade",
+      "startMs": 21160,
+      "endMs": 22480,
+      "words": [
+        {
+          "startMs": 21160,
+          "endMs": 22000,
+          "text": "Whispers "
+        },
+        {
+          "startMs": 22000,
+          "endMs": 22480,
+          "text": "fade"
+        }
+      ]
+    },
+    {
+      "text": "But I still feel you there",
+      "startMs": 22480,
+      "endMs": 26100,
+      "words": [
+        {
+          "startMs": 22480,
+          "endMs": 22760,
+          "text": "But "
+        },
+        {
+          "startMs": 22760,
+          "endMs": 23120,
+          "text": "I "
+        },
+        {
+          "startMs": 23240,
+          "endMs": 23640,
+          "text": "still "
+        },
+        {
+          "startMs": 23640,
+          "endMs": 24040,
+          "text": "feel "
+        },
+        {
+          "startMs": 24040,
+          "endMs": 24480,
+          "text": "you "
+        },
+        {
+          "startMs": 24480,
+          "endMs": 26100,
+          "text": "there"
+        }
+      ]
+    },
+    {
+      "text": "Every shadow looks like your face",
+      "startMs": 28680,
+      "endMs": 32780,
+      "words": [
+        {
+          "startMs": 28680,
+          "endMs": 28960,
+          "text": "Every "
+        },
+        {
+          "startMs": 29120,
+          "endMs": 29840,
+          "text": "shadow "
+        },
+        {
+          "startMs": 29840,
+          "endMs": 30480,
+          "text": "looks "
+        },
+        {
+          "startMs": 30480,
+          "endMs": 30840,
+          "text": "like "
+        },
+        {
+          "startMs": 30840,
+          "endMs": 31360,
+          "text": "your "
+        },
+        {
+          "startMs": 31360,
+          "endMs": 32780,
+          "text": "face"
+        }
+      ]
+    },
+    {
+      "text": "I keep running back to an empty place",
+      "startMs": 34120,
+      "endMs": 40020,
+      "words": [
+        {
+          "startMs": 34120,
+          "endMs": 34720,
+          "text": "I "
+        },
+        {
+          "startMs": 34720,
+          "endMs": 35280,
+          "text": "keep "
+        },
+        {
+          "startMs": 35280,
+          "endMs": 36120,
+          "text": "running "
+        },
+        {
+          "startMs": 36120,
+          "endMs": 36960,
+          "text": "back "
+        },
+        {
+          "startMs": 36960,
+          "endMs": 37400,
+          "text": "to "
+        },
+        {
+          "startMs": 37400,
+          "endMs": 37720,
+          "text": "an "
+        },
+        {
+          "startMs": 38120,
+          "endMs": 38480,
+          "text": "empty "
+        },
+        {
+          "startMs": 38640,
+          "endMs": 40020,
+          "text": "place"
+        }
+      ]
+    },
+    {
+      "text": "Time moves slow when I'm alone",
+      "startMs": 42120,
+      "endMs": 46780,
+      "words": [
+        {
+          "startMs": 42120,
+          "endMs": 43160,
+          "text": "Time "
+        },
+        {
+          "startMs": 43160,
+          "endMs": 44080,
+          "text": "moves "
+        },
+        {
+          "startMs": 44080,
+          "endMs": 44520,
+          "text": "slow "
+        },
+        {
+          "startMs": 44520,
+          "endMs": 44800,
+          "text": "when "
+        },
+        {
+          "startMs": 44800,
+          "endMs": 45240,
+          "text": "I'm "
+        },
+        {
+          "startMs": 45680,
+          "endMs": 46780,
+          "text": "alone"
+        }
+      ]
+    },
+    {
+      "text": "Your voice still lingers in my phone",
+      "startMs": 48760,
+      "endMs": 53740,
+      "words": [
+        {
+          "startMs": 48760,
+          "endMs": 49360,
+          "text": "Your "
+        },
+        {
+          "startMs": 49440,
+          "endMs": 50120,
+          "text": "voice "
+        },
+        {
+          "startMs": 50320,
+          "endMs": 51080,
+          "text": "still "
+        },
+        {
+          "startMs": 51080,
+          "endMs": 51840,
+          "text": "lingers "
+        },
+        {
+          "startMs": 51840,
+          "endMs": 52280,
+          "text": "in "
+        },
+        {
+          "startMs": 52280,
+          "endMs": 52640,
+          "text": "my "
+        },
+        {
+          "startMs": 52760,
+          "endMs": 53740,
+          "text": "phone"
+        }
+      ]
+    },
+    {
+      "text": "I miss you in the quiet rain",
+      "startMs": 54800,
+      "endMs": 57640,
+      "words": [
+        {
+          "startMs": 54800,
+          "endMs": 55120,
+          "text": "I "
+        },
+        {
+          "startMs": 55120,
+          "endMs": 55360,
+          "text": "miss "
+        },
+        {
+          "startMs": 55360,
+          "endMs": 55600,
+          "text": "you "
+        },
+        {
+          "startMs": 55600,
+          "endMs": 55960,
+          "text": "in "
+        },
+        {
+          "startMs": 55960,
+          "endMs": 56160,
+          "text": "the "
+        },
+        {
+          "startMs": 56240,
+          "endMs": 56960,
+          "text": "quiet "
+        },
+        {
+          "startMs": 56960,
+          "endMs": 57640,
+          "text": "rain"
+        }
+      ]
+    },
+    {
+      "text": "And every song I feel the same",
+      "startMs": 57640,
+      "endMs": 61660,
+      "words": [
+        {
+          "startMs": 57640,
+          "endMs": 58000,
+          "text": "And "
+        },
+        {
+          "startMs": 58440,
+          "endMs": 58880,
+          "text": "every "
+        },
+        {
+          "startMs": 58880,
+          "endMs": 59360,
+          "text": "song "
+        },
+        {
+          "startMs": 59360,
+          "endMs": 59760,
+          "text": "I "
+        },
+        {
+          "startMs": 59760,
+          "endMs": 60200,
+          "text": "feel "
+        },
+        {
+          "startMs": 60200,
+          "endMs": 60640,
+          "text": "the "
+        },
+        {
+          "startMs": 60640,
+          "endMs": 61660,
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "text": "Your ghost is dancing in my room",
+      "startMs": 61920,
+      "endMs": 64960,
+      "words": [
+        {
+          "startMs": 61920,
+          "endMs": 62120,
+          "text": "Your "
+        },
+        {
+          "startMs": 62200,
+          "endMs": 62400,
+          "text": "ghost "
+        },
+        {
+          "startMs": 62400,
+          "endMs": 62640,
+          "text": "is "
+        },
+        {
+          "startMs": 62640,
+          "endMs": 63280,
+          "text": "dancing "
+        },
+        {
+          "startMs": 63280,
+          "endMs": 63720,
+          "text": "in "
+        },
+        {
+          "startMs": 63720,
+          "endMs": 64200,
+          "text": "my "
+        },
+        {
+          "startMs": 64200,
+          "endMs": 64960,
+          "text": "room"
+        }
+      ]
+    },
+    {
+      "text": "Fading light a gentle wound",
+      "startMs": 64960,
+      "endMs": 69340,
+      "words": [
+        {
+          "startMs": 64960,
+          "endMs": 65840,
+          "text": "Fading "
+        },
+        {
+          "startMs": 65960,
+          "endMs": 66360,
+          "text": "light "
+        },
+        {
+          "startMs": 66360,
+          "endMs": 67040,
+          "text": "a "
+        },
+        {
+          "startMs": 67040,
+          "endMs": 68080,
+          "text": "gentle "
+        },
+        {
+          "startMs": 68400,
+          "endMs": 69340,
+          "text": "wound"
+        }
+      ]
+    },
+    {
+      "text": "A gentle wound",
+      "startMs": 74840,
+      "endMs": 78340,
+      "words": [
+        {
+          "startMs": 74840,
+          "endMs": 75760,
+          "text": "A "
+        },
+        {
+          "startMs": 75760,
+          "endMs": 76800,
+          "text": "gentle "
+        },
+        {
+          "startMs": 77760,
+          "endMs": 78340,
+          "text": "wound"
+        }
+      ]
+    },
+    {
+      "text": "All your words replay in my mind",
+      "startMs": 84480,
+      "endMs": 87600,
+      "words": [
+        {
+          "startMs": 84480,
+          "endMs": 84920,
+          "text": "All "
+        },
+        {
+          "startMs": 84920,
+          "endMs": 85360,
+          "text": "your "
+        },
+        {
+          "startMs": 85360,
+          "endMs": 85840,
+          "text": "words "
+        },
+        {
+          "startMs": 85840,
+          "endMs": 86400,
+          "text": "replay "
+        },
+        {
+          "startMs": 86400,
+          "endMs": 86640,
+          "text": "in "
+        },
+        {
+          "startMs": 86640,
+          "endMs": 87120,
+          "text": "my "
+        },
+        {
+          "startMs": 87120,
+          "endMs": 87600,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Like static waves I can't rewind",
+      "startMs": 87600,
+      "endMs": 91200,
+      "words": [
+        {
+          "startMs": 87600,
+          "endMs": 88120,
+          "text": "Like "
+        },
+        {
+          "startMs": 88160,
+          "endMs": 88880,
+          "text": "static "
+        },
+        {
+          "startMs": 88880,
+          "endMs": 89560,
+          "text": "waves "
+        },
+        {
+          "startMs": 89560,
+          "endMs": 89800,
+          "text": "I "
+        },
+        {
+          "startMs": 89800,
+          "endMs": 90280,
+          "text": "can't "
+        },
+        {
+          "startMs": 90280,
+          "endMs": 91200,
+          "text": "rewind"
+        }
+      ]
+    },
+    {
+      "text": "The silent screams it cuts so deep",
+      "startMs": 91200,
+      "endMs": 94640,
+      "words": [
+        {
+          "startMs": 91200,
+          "endMs": 91600,
+          "text": "The "
+        },
+        {
+          "startMs": 91600,
+          "endMs": 92320,
+          "text": "silent "
+        },
+        {
+          "startMs": 92400,
+          "endMs": 93120,
+          "text": "screams "
+        },
+        {
+          "startMs": 93120,
+          "endMs": 93320,
+          "text": "it "
+        },
+        {
+          "startMs": 93320,
+          "endMs": 93760,
+          "text": "cuts "
+        },
+        {
+          "startMs": 93760,
+          "endMs": 94240,
+          "text": "so "
+        },
+        {
+          "startMs": 94240,
+          "endMs": 94640,
+          "text": "deep"
+        }
+      ]
+    },
+    {
+      "text": "You're in my dreams but never to keep",
+      "startMs": 94640,
+      "endMs": 98700,
+      "words": [
+        {
+          "startMs": 94640,
+          "endMs": 95120,
+          "text": "You're "
+        },
+        {
+          "startMs": 95120,
+          "endMs": 95560,
+          "text": "in "
+        },
+        {
+          "startMs": 95560,
+          "endMs": 95920,
+          "text": "my "
+        },
+        {
+          "startMs": 96000,
+          "endMs": 96600,
+          "text": "dreams "
+        },
+        {
+          "startMs": 96600,
+          "endMs": 96880,
+          "text": "but "
+        },
+        {
+          "startMs": 97280,
+          "endMs": 97560,
+          "text": "never "
+        },
+        {
+          "startMs": 97560,
+          "endMs": 97760,
+          "text": "to "
+        },
+        {
+          "startMs": 97760,
+          "endMs": 98700,
+          "text": "keep"
+        }
+      ]
+    },
+    {
+      "text": "If I could turn the stars around",
+      "startMs": 99840,
+      "endMs": 103100,
+      "words": [
+        {
+          "startMs": 99840,
+          "endMs": 100160,
+          "text": "If "
+        },
+        {
+          "startMs": 100160,
+          "endMs": 100360,
+          "text": "I "
+        },
+        {
+          "startMs": 100400,
+          "endMs": 100600,
+          "text": "could "
+        },
+        {
+          "startMs": 100600,
+          "endMs": 100960,
+          "text": "turn "
+        },
+        {
+          "startMs": 100960,
+          "endMs": 101280,
+          "text": "the "
+        },
+        {
+          "startMs": 101280,
+          "endMs": 101760,
+          "text": "stars "
+        },
+        {
+          "startMs": 101760,
+          "endMs": 103100,
+          "text": "around"
+        }
+      ]
+    },
+    {
+      "text": "Would you hear my broken sound",
+      "startMs": 103760,
+      "endMs": 106660,
+      "words": [
+        {
+          "startMs": 103760,
+          "endMs": 103920,
+          "text": "Would "
+        },
+        {
+          "startMs": 103920,
+          "endMs": 104120,
+          "text": "you "
+        },
+        {
+          "startMs": 104120,
+          "endMs": 104400,
+          "text": "hear "
+        },
+        {
+          "startMs": 104400,
+          "endMs": 104760,
+          "text": "my "
+        },
+        {
+          "startMs": 104760,
+          "endMs": 105600,
+          "text": "broken "
+        },
+        {
+          "startMs": 105720,
+          "endMs": 106660,
+          "text": "sound"
+        }
+      ]
+    },
+    {
+      "text": "Or are you lost beyond the blue",
+      "startMs": 106920,
+      "endMs": 109800,
+      "words": [
+        {
+          "startMs": 106920,
+          "endMs": 107200,
+          "text": "Or "
+        },
+        {
+          "startMs": 107200,
+          "endMs": 107400,
+          "text": "are "
+        },
+        {
+          "startMs": 107400,
+          "endMs": 107640,
+          "text": "you "
+        },
+        {
+          "startMs": 107640,
+          "endMs": 108080,
+          "text": "lost "
+        },
+        {
+          "startMs": 108080,
+          "endMs": 108760,
+          "text": "beyond "
+        },
+        {
+          "startMs": 108760,
+          "endMs": 109240,
+          "text": "the "
+        },
+        {
+          "startMs": 109240,
+          "endMs": 109800,
+          "text": "blue"
+        }
+      ]
+    },
+    {
+      "text": "Just an echo I can hold on to",
+      "startMs": 109800,
+      "endMs": 113020,
+      "words": [
+        {
+          "startMs": 109800,
+          "endMs": 110080,
+          "text": "Just "
+        },
+        {
+          "startMs": 110080,
+          "endMs": 110480,
+          "text": "an "
+        },
+        {
+          "startMs": 110480,
+          "endMs": 110760,
+          "text": "echo "
+        },
+        {
+          "startMs": 110760,
+          "endMs": 110960,
+          "text": "I "
+        },
+        {
+          "startMs": 110960,
+          "endMs": 111240,
+          "text": "can "
+        },
+        {
+          "startMs": 111240,
+          "endMs": 111640,
+          "text": "hold "
+        },
+        {
+          "startMs": 111640,
+          "endMs": 112080,
+          "text": "on "
+        },
+        {
+          "startMs": 112080,
+          "endMs": 113020,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "I miss you I miss you still in the dark",
+      "startMs": 113280,
+      "endMs": 119000,
+      "words": [
+        {
+          "startMs": 113280,
+          "endMs": 113800,
+          "text": "I "
+        },
+        {
+          "startMs": 113800,
+          "endMs": 114200,
+          "text": "miss "
+        },
+        {
+          "startMs": 114200,
+          "endMs": 114920,
+          "text": "you "
+        },
+        {
+          "startMs": 114960,
+          "endMs": 115400,
+          "text": "I "
+        },
+        {
+          "startMs": 115400,
+          "endMs": 115760,
+          "text": "miss "
+        },
+        {
+          "startMs": 115760,
+          "endMs": 116160,
+          "text": "you "
+        },
+        {
+          "startMs": 116320,
+          "endMs": 116920,
+          "text": "still "
+        },
+        {
+          "startMs": 117160,
+          "endMs": 117680,
+          "text": "in "
+        },
+        {
+          "startMs": 117680,
+          "endMs": 118080,
+          "text": "the "
+        },
+        {
+          "startMs": 118080,
+          "endMs": 119000,
+          "text": "dark"
+        }
+      ]
+    },
+    {
+      "text": "Against my will you're everywhere",
+      "startMs": 119000,
+      "endMs": 122400,
+      "words": [
+        {
+          "startMs": 119000,
+          "endMs": 119440,
+          "text": "Against "
+        },
+        {
+          "startMs": 119440,
+          "endMs": 119840,
+          "text": "my "
+        },
+        {
+          "startMs": 119840,
+          "endMs": 120280,
+          "text": "will "
+        },
+        {
+          "startMs": 120280,
+          "endMs": 120960,
+          "text": "you're "
+        },
+        {
+          "startMs": 121280,
+          "endMs": 122400,
+          "text": "everywhere"
+        }
+      ]
+    },
+    {
+      "text": "Nowhere to forever gone",
+      "startMs": 122400,
+      "endMs": 126040,
+      "words": [
+        {
+          "startMs": 122400,
+          "endMs": 123440,
+          "text": "Nowhere "
+        },
+        {
+          "startMs": 123440,
+          "endMs": 124000,
+          "text": "to "
+        },
+        {
+          "startMs": 124240,
+          "endMs": 125320,
+          "text": "forever "
+        },
+        {
+          "startMs": 125320,
+          "endMs": 126040,
+          "text": "gone"
+        }
+      ]
+    },
+    {
+      "text": "But I miss you",
+      "startMs": 126040,
+      "endMs": 128460,
+      "words": [
+        {
+          "startMs": 126040,
+          "endMs": 126480,
+          "text": "But "
+        },
+        {
+          "startMs": 126480,
+          "endMs": 126880,
+          "text": "I "
+        },
+        {
+          "startMs": 126880,
+          "endMs": 127320,
+          "text": "miss "
+        },
+        {
+          "startMs": 127320,
+          "endMs": 128460,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Love",
+      "startMs": 129640,
+      "endMs": 130580,
+      "words": [
+        {
+          "startMs": 129640,
+          "endMs": 130580,
+          "text": "Love"
+        }
+      ]
+    },
+    {
+      "startMs": 130580,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：金色珍珠粉",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：金色珍珠粉",
+          "startMs": 130580,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

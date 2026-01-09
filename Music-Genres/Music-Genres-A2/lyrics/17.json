@@ -1,0 +1,626 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 940,
+      "text": "作曲：Natchi",
+      "words": [
+        {
+          "text": "作曲：Natchi",
+          "startMs": 0,
+          "endMs": 940
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 940,
+      "endMs": 1880,
+      "text": "作词：Natchi",
+      "words": [
+        {
+          "text": "作词：Natchi",
+          "startMs": 940,
+          "endMs": 1880
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 1880,
+      "endMs": 3799,
+      "words": [
+        {
+          "startMs": 1880,
+          "endMs": 2440,
+          "text": "Project "
+        },
+        {
+          "startMs": 2440,
+          "endMs": 2600,
+          "text": "back "
+        },
+        {
+          "startMs": 2600,
+          "endMs": 2920,
+          "text": "don't "
+        },
+        {
+          "startMs": 2920,
+          "endMs": 3160,
+          "text": "give "
+        },
+        {
+          "startMs": 3160,
+          "endMs": 3400,
+          "text": "a "
+        },
+        {
+          "startMs": 3400,
+          "endMs": 3799,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 3800,
+      "endMs": 5719,
+      "words": [
+        {
+          "startMs": 3800,
+          "endMs": 4360,
+          "text": "Project "
+        },
+        {
+          "startMs": 4360,
+          "endMs": 4560,
+          "text": "back "
+        },
+        {
+          "startMs": 4560,
+          "endMs": 4840,
+          "text": "don't "
+        },
+        {
+          "startMs": 4840,
+          "endMs": 5080,
+          "text": "give "
+        },
+        {
+          "startMs": 5080,
+          "endMs": 5320,
+          "text": "a "
+        },
+        {
+          "startMs": 5320,
+          "endMs": 5719,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 5720,
+      "endMs": 7679,
+      "words": [
+        {
+          "startMs": 5720,
+          "endMs": 6280,
+          "text": "Project "
+        },
+        {
+          "startMs": 6280,
+          "endMs": 6480,
+          "text": "back "
+        },
+        {
+          "startMs": 6480,
+          "endMs": 6760,
+          "text": "don't "
+        },
+        {
+          "startMs": 6760,
+          "endMs": 7440,
+          "text": "give "
+        },
+        {
+          "startMs": 7440,
+          "endMs": 7640,
+          "text": "a "
+        },
+        {
+          "startMs": 7640,
+          "endMs": 7679,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 7680,
+      "endMs": 9559,
+      "words": [
+        {
+          "startMs": 7680,
+          "endMs": 8200,
+          "text": "Project "
+        },
+        {
+          "startMs": 8200,
+          "endMs": 8360,
+          "text": "back "
+        },
+        {
+          "startMs": 8360,
+          "endMs": 8680,
+          "text": "don't "
+        },
+        {
+          "startMs": 8680,
+          "endMs": 8920,
+          "text": "give "
+        },
+        {
+          "startMs": 8920,
+          "endMs": 9160,
+          "text": "a "
+        },
+        {
+          "startMs": 9160,
+          "endMs": 9559,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 9560,
+      "endMs": 11479,
+      "words": [
+        {
+          "startMs": 9560,
+          "endMs": 10160,
+          "text": "Project "
+        },
+        {
+          "startMs": 10160,
+          "endMs": 10280,
+          "text": "back "
+        },
+        {
+          "startMs": 10280,
+          "endMs": 10600,
+          "text": "don't "
+        },
+        {
+          "startMs": 10600,
+          "endMs": 10840,
+          "text": "give "
+        },
+        {
+          "startMs": 10840,
+          "endMs": 11080,
+          "text": "a "
+        },
+        {
+          "startMs": 11080,
+          "endMs": 11479,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 11480,
+      "endMs": 13399,
+      "words": [
+        {
+          "startMs": 11480,
+          "endMs": 12080,
+          "text": "Project "
+        },
+        {
+          "startMs": 12080,
+          "endMs": 12240,
+          "text": "back "
+        },
+        {
+          "startMs": 12240,
+          "endMs": 12520,
+          "text": "don't "
+        },
+        {
+          "startMs": 12520,
+          "endMs": 12760,
+          "text": "give "
+        },
+        {
+          "startMs": 12760,
+          "endMs": 13000,
+          "text": "a "
+        },
+        {
+          "startMs": 13000,
+          "endMs": 13399,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a",
+      "startMs": 13400,
+      "endMs": 14919,
+      "words": [
+        {
+          "startMs": 13400,
+          "endMs": 14000,
+          "text": "Project "
+        },
+        {
+          "startMs": 14000,
+          "endMs": 14160,
+          "text": "back "
+        },
+        {
+          "startMs": 14160,
+          "endMs": 14440,
+          "text": "don't "
+        },
+        {
+          "startMs": 14440,
+          "endMs": 14680,
+          "text": "give "
+        },
+        {
+          "startMs": 14680,
+          "endMs": 14919,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "Give a Project back don't give a **",
+      "startMs": 14920,
+      "endMs": 17199,
+      "words": [
+        {
+          "startMs": 14920,
+          "endMs": 15080,
+          "text": "Give "
+        },
+        {
+          "startMs": 15080,
+          "endMs": 15280,
+          "text": "a "
+        },
+        {
+          "startMs": 15280,
+          "endMs": 15920,
+          "text": "Project "
+        },
+        {
+          "startMs": 15920,
+          "endMs": 16080,
+          "text": "back "
+        },
+        {
+          "startMs": 16080,
+          "endMs": 16400,
+          "text": "don't "
+        },
+        {
+          "startMs": 16400,
+          "endMs": 16600,
+          "text": "give "
+        },
+        {
+          "startMs": 16600,
+          "endMs": 16840,
+          "text": "a "
+        },
+        {
+          "startMs": 16840,
+          "endMs": 17199,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 17200,
+      "endMs": 18780,
+      "words": [
+        {
+          "startMs": 17200,
+          "endMs": 17840,
+          "text": "Project "
+        },
+        {
+          "startMs": 17840,
+          "endMs": 18040,
+          "text": "back "
+        },
+        {
+          "startMs": 18040,
+          "endMs": 18160,
+          "text": "don't "
+        },
+        {
+          "startMs": 18160,
+          "endMs": 18200,
+          "text": "give "
+        },
+        {
+          "startMs": 18200,
+          "endMs": 18240,
+          "text": "a "
+        },
+        {
+          "startMs": 18240,
+          "endMs": 18780,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project Project",
+      "startMs": 75880,
+      "endMs": 76799,
+      "words": [
+        {
+          "startMs": 75880,
+          "endMs": 76360,
+          "text": "Project "
+        },
+        {
+          "startMs": 76360,
+          "endMs": 76799,
+          "text": "Project"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 76800,
+      "endMs": 78719,
+      "words": [
+        {
+          "startMs": 76800,
+          "endMs": 77200,
+          "text": "Project "
+        },
+        {
+          "startMs": 77360,
+          "endMs": 77520,
+          "text": "back "
+        },
+        {
+          "startMs": 77560,
+          "endMs": 77800,
+          "text": "don't "
+        },
+        {
+          "startMs": 77840,
+          "endMs": 77960,
+          "text": "give "
+        },
+        {
+          "startMs": 78080,
+          "endMs": 78320,
+          "text": "a "
+        },
+        {
+          "startMs": 78360,
+          "endMs": 78719,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 78720,
+      "endMs": 80639,
+      "words": [
+        {
+          "startMs": 78720,
+          "endMs": 79280,
+          "text": "Project "
+        },
+        {
+          "startMs": 79280,
+          "endMs": 79400,
+          "text": "back "
+        },
+        {
+          "startMs": 79480,
+          "endMs": 79640,
+          "text": "don't "
+        },
+        {
+          "startMs": 79760,
+          "endMs": 79880,
+          "text": "give "
+        },
+        {
+          "startMs": 80040,
+          "endMs": 80240,
+          "text": "a "
+        },
+        {
+          "startMs": 80280,
+          "endMs": 80639,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 80640,
+      "endMs": 82559,
+      "words": [
+        {
+          "startMs": 80640,
+          "endMs": 81200,
+          "text": "Project "
+        },
+        {
+          "startMs": 81200,
+          "endMs": 81320,
+          "text": "back "
+        },
+        {
+          "startMs": 81400,
+          "endMs": 81640,
+          "text": "don't "
+        },
+        {
+          "startMs": 81680,
+          "endMs": 81800,
+          "text": "give "
+        },
+        {
+          "startMs": 81920,
+          "endMs": 82160,
+          "text": "a "
+        },
+        {
+          "startMs": 82200,
+          "endMs": 82559,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 82560,
+      "endMs": 84439,
+      "words": [
+        {
+          "startMs": 82560,
+          "endMs": 83120,
+          "text": "Project "
+        },
+        {
+          "startMs": 83160,
+          "endMs": 83240,
+          "text": "back "
+        },
+        {
+          "startMs": 83320,
+          "endMs": 83560,
+          "text": "don't "
+        },
+        {
+          "startMs": 83600,
+          "endMs": 83680,
+          "text": "give "
+        },
+        {
+          "startMs": 83880,
+          "endMs": 84080,
+          "text": "a "
+        },
+        {
+          "startMs": 84120,
+          "endMs": 84439,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a **",
+      "startMs": 84440,
+      "endMs": 86639,
+      "words": [
+        {
+          "startMs": 84440,
+          "endMs": 85040,
+          "text": "Project "
+        },
+        {
+          "startMs": 85080,
+          "endMs": 85200,
+          "text": "back "
+        },
+        {
+          "startMs": 85280,
+          "endMs": 85400,
+          "text": "don't "
+        },
+        {
+          "startMs": 85600,
+          "endMs": 85640,
+          "text": "give "
+        },
+        {
+          "startMs": 85960,
+          "endMs": 86000,
+          "text": "a "
+        },
+        {
+          "startMs": 86040,
+          "endMs": 86639,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Project back don't give a ** Project",
+      "startMs": 86640,
+      "endMs": 91060,
+      "words": [
+        {
+          "startMs": 86640,
+          "endMs": 86960,
+          "text": "Project "
+        },
+        {
+          "startMs": 87000,
+          "endMs": 87080,
+          "text": "back "
+        },
+        {
+          "startMs": 87160,
+          "endMs": 87320,
+          "text": "don't "
+        },
+        {
+          "startMs": 87440,
+          "endMs": 87480,
+          "text": "give "
+        },
+        {
+          "startMs": 87880,
+          "endMs": 87920,
+          "text": "a "
+        },
+        {
+          "startMs": 87960,
+          "endMs": 88160,
+          "text": "** "
+        },
+        {
+          "startMs": 88560,
+          "endMs": 91060,
+          "text": "Project"
+        }
+      ]
+    },
+    {
+      "startMs": 91060,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：小歪",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：小歪",
+          "startMs": 91060,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

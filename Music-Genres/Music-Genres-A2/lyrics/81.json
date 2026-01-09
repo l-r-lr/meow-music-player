@@ -1,0 +1,357 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Рома Нтика,Бондарь Михаил",
+      "words": [
+        {
+          "text": "作曲：Рома Нтика,Бондарь Михаил",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Overthink tomorrow when we're alright",
+      "startMs": 0,
+      "endMs": 3150,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 560,
+          "text": "Overthink "
+        },
+        {
+          "startMs": 560,
+          "endMs": 1000,
+          "text": "tomorrow "
+        },
+        {
+          "startMs": 1110,
+          "endMs": 1360,
+          "text": "when "
+        },
+        {
+          "startMs": 1360,
+          "endMs": 1600,
+          "text": "we're "
+        },
+        {
+          "startMs": 1600,
+          "endMs": 3150,
+          "text": "alright"
+        }
+      ]
+    },
+    {
+      "text": "That's when we forget just who we are",
+      "startMs": 3150,
+      "endMs": 6470,
+      "words": [
+        {
+          "startMs": 3150,
+          "endMs": 3440,
+          "text": "That's "
+        },
+        {
+          "startMs": 3440,
+          "endMs": 3620,
+          "text": "when "
+        },
+        {
+          "startMs": 3620,
+          "endMs": 3840,
+          "text": "we "
+        },
+        {
+          "startMs": 3840,
+          "endMs": 4240,
+          "text": "forget "
+        },
+        {
+          "startMs": 4240,
+          "endMs": 4460,
+          "text": "just "
+        },
+        {
+          "startMs": 4460,
+          "endMs": 4660,
+          "text": "who "
+        },
+        {
+          "startMs": 4660,
+          "endMs": 4880,
+          "text": "we "
+        },
+        {
+          "startMs": 4880,
+          "endMs": 6470,
+          "text": "are"
+        }
+      ]
+    },
+    {
+      "text": "Make us come together then it's alright",
+      "startMs": 6470,
+      "endMs": 9790,
+      "words": [
+        {
+          "startMs": 6470,
+          "endMs": 6720,
+          "text": "Make "
+        },
+        {
+          "startMs": 6720,
+          "endMs": 6940,
+          "text": "us "
+        },
+        {
+          "startMs": 6940,
+          "endMs": 7160,
+          "text": "come "
+        },
+        {
+          "startMs": 7160,
+          "endMs": 7400,
+          "text": "together "
+        },
+        {
+          "startMs": 7750,
+          "endMs": 8000,
+          "text": "then "
+        },
+        {
+          "startMs": 8000,
+          "endMs": 8300,
+          "text": "it's "
+        },
+        {
+          "startMs": 8300,
+          "endMs": 9790,
+          "text": "alright"
+        }
+      ]
+    },
+    {
+      "text": "That's when you remember who you are",
+      "startMs": 9790,
+      "endMs": 13640,
+      "words": [
+        {
+          "startMs": 9790,
+          "endMs": 10080,
+          "text": "That's "
+        },
+        {
+          "startMs": 10080,
+          "endMs": 10260,
+          "text": "when "
+        },
+        {
+          "startMs": 10260,
+          "endMs": 10460,
+          "text": "you "
+        },
+        {
+          "startMs": 10460,
+          "endMs": 10680,
+          "text": "remember "
+        },
+        {
+          "startMs": 11030,
+          "endMs": 11260,
+          "text": "who "
+        },
+        {
+          "startMs": 11260,
+          "endMs": 11480,
+          "text": "you "
+        },
+        {
+          "startMs": 11480,
+          "endMs": 13640,
+          "text": "are"
+        }
+      ]
+    },
+    {
+      "text": "Overthink tomorrow when we're alright",
+      "startMs": 46190,
+      "endMs": 49470,
+      "words": [
+        {
+          "startMs": 46190,
+          "endMs": 46880,
+          "text": "Overthink "
+        },
+        {
+          "startMs": 46880,
+          "endMs": 47360,
+          "text": "tomorrow "
+        },
+        {
+          "startMs": 47470,
+          "endMs": 47720,
+          "text": "when "
+        },
+        {
+          "startMs": 47720,
+          "endMs": 47960,
+          "text": "we're "
+        },
+        {
+          "startMs": 47960,
+          "endMs": 49470,
+          "text": "alright"
+        }
+      ]
+    },
+    {
+      "text": "That's when we forget just who we are",
+      "startMs": 49470,
+      "endMs": 52830,
+      "words": [
+        {
+          "startMs": 49470,
+          "endMs": 49760,
+          "text": "That's "
+        },
+        {
+          "startMs": 49760,
+          "endMs": 49940,
+          "text": "when "
+        },
+        {
+          "startMs": 49940,
+          "endMs": 50160,
+          "text": "we "
+        },
+        {
+          "startMs": 50160,
+          "endMs": 50600,
+          "text": "forget "
+        },
+        {
+          "startMs": 50600,
+          "endMs": 50820,
+          "text": "just "
+        },
+        {
+          "startMs": 50820,
+          "endMs": 51020,
+          "text": "who "
+        },
+        {
+          "startMs": 51020,
+          "endMs": 51240,
+          "text": "we "
+        },
+        {
+          "startMs": 51240,
+          "endMs": 52830,
+          "text": "are"
+        }
+      ]
+    },
+    {
+      "text": "Make us come together and it's alright",
+      "startMs": 52830,
+      "endMs": 56110,
+      "words": [
+        {
+          "startMs": 52830,
+          "endMs": 53080,
+          "text": "Make "
+        },
+        {
+          "startMs": 53080,
+          "endMs": 53280,
+          "text": "us "
+        },
+        {
+          "startMs": 53280,
+          "endMs": 53480,
+          "text": "come "
+        },
+        {
+          "startMs": 53510,
+          "endMs": 53760,
+          "text": "together "
+        },
+        {
+          "startMs": 54070,
+          "endMs": 54320,
+          "text": "and "
+        },
+        {
+          "startMs": 54320,
+          "endMs": 54660,
+          "text": "it's "
+        },
+        {
+          "startMs": 54660,
+          "endMs": 56110,
+          "text": "alright"
+        }
+      ]
+    },
+    {
+      "text": "That's when you remember who you are",
+      "startMs": 56110,
+      "endMs": 60040,
+      "words": [
+        {
+          "startMs": 56110,
+          "endMs": 56400,
+          "text": "That's "
+        },
+        {
+          "startMs": 56400,
+          "endMs": 56580,
+          "text": "when "
+        },
+        {
+          "startMs": 56580,
+          "endMs": 56800,
+          "text": "you "
+        },
+        {
+          "startMs": 56800,
+          "endMs": 57040,
+          "text": "remember "
+        },
+        {
+          "startMs": 57390,
+          "endMs": 57620,
+          "text": "who "
+        },
+        {
+          "startMs": 57620,
+          "endMs": 57840,
+          "text": "you "
+        },
+        {
+          "startMs": 57840,
+          "endMs": 60040,
+          "text": "are"
+        }
+      ]
+    },
+    {
+      "startMs": 60040,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：关你什么柿",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：关你什么柿",
+          "startMs": 60040,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

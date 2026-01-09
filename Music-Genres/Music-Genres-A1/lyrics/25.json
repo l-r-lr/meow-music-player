@@ -1,0 +1,2371 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 95,
+      "text": "作曲：Yosuke Miyazaki",
+      "words": [
+        {
+          "text": "作曲：Yosuke Miyazaki",
+          "startMs": 0,
+          "endMs": 95
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 95,
+      "endMs": 190,
+      "text": "作词：Ch.Ci.P",
+      "words": [
+        {
+          "text": "作词：Ch.Ci.P",
+          "startMs": 95,
+          "endMs": 190
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Oh my god that I won't always stop this fear",
+      "startMs": 190,
+      "endMs": 3380,
+      "words": [
+        {
+          "startMs": 190,
+          "endMs": 490,
+          "text": "Oh "
+        },
+        {
+          "startMs": 1020,
+          "endMs": 1290,
+          "text": "my "
+        },
+        {
+          "startMs": 1290,
+          "endMs": 1560,
+          "text": "god "
+        },
+        {
+          "startMs": 1560,
+          "endMs": 1760,
+          "text": "that "
+        },
+        {
+          "startMs": 1760,
+          "endMs": 1950,
+          "text": "I "
+        },
+        {
+          "startMs": 1950,
+          "endMs": 2250,
+          "text": "won't "
+        },
+        {
+          "startMs": 2380,
+          "endMs": 2630,
+          "text": "always "
+        },
+        {
+          "startMs": 2630,
+          "endMs": 2850,
+          "text": "stop "
+        },
+        {
+          "startMs": 2860,
+          "endMs": 3110,
+          "text": "this "
+        },
+        {
+          "startMs": 3110,
+          "endMs": 3380,
+          "text": "fear"
+        }
+      ]
+    },
+    {
+      "text": "I won't reach you yet me I have made to share",
+      "startMs": 3380,
+      "endMs": 6580,
+      "words": [
+        {
+          "startMs": 3380,
+          "endMs": 3630,
+          "text": "I "
+        },
+        {
+          "startMs": 3630,
+          "endMs": 3930,
+          "text": "won't "
+        },
+        {
+          "startMs": 3930,
+          "endMs": 4120,
+          "text": "reach "
+        },
+        {
+          "startMs": 4120,
+          "endMs": 4330,
+          "text": "you "
+        },
+        {
+          "startMs": 4330,
+          "endMs": 4440,
+          "text": "yet "
+        },
+        {
+          "startMs": 4440,
+          "endMs": 4650,
+          "text": "me "
+        },
+        {
+          "startMs": 4700,
+          "endMs": 4860,
+          "text": "I "
+        },
+        {
+          "startMs": 4860,
+          "endMs": 5010,
+          "text": "have "
+        },
+        {
+          "startMs": 5220,
+          "endMs": 5490,
+          "text": "made "
+        },
+        {
+          "startMs": 5580,
+          "endMs": 5830,
+          "text": "to "
+        },
+        {
+          "startMs": 5830,
+          "endMs": 6580,
+          "text": "share"
+        }
+      ]
+    },
+    {
+      "text": "Reality suits my life",
+      "startMs": 6580,
+      "endMs": 7800,
+      "words": [
+        {
+          "startMs": 6580,
+          "endMs": 6930,
+          "text": "Reality "
+        },
+        {
+          "startMs": 7060,
+          "endMs": 7480,
+          "text": "suits "
+        },
+        {
+          "startMs": 7480,
+          "endMs": 7690,
+          "text": "my "
+        },
+        {
+          "startMs": 7690,
+          "endMs": 7800,
+          "text": "life"
+        }
+      ]
+    },
+    {
+      "text": "Here is time to end",
+      "startMs": 7800,
+      "endMs": 9620,
+      "words": [
+        {
+          "startMs": 7800,
+          "endMs": 7960,
+          "text": "Here "
+        },
+        {
+          "startMs": 7960,
+          "endMs": 8160,
+          "text": "is "
+        },
+        {
+          "startMs": 8160,
+          "endMs": 8410,
+          "text": "time "
+        },
+        {
+          "startMs": 8460,
+          "endMs": 8730,
+          "text": "to "
+        },
+        {
+          "startMs": 8860,
+          "endMs": 9620,
+          "text": "end"
+        }
+      ]
+    },
+    {
+      "text": "The time to watch over the earth and move in the air",
+      "startMs": 9620,
+      "endMs": 14450,
+      "words": [
+        {
+          "startMs": 9620,
+          "endMs": 9840,
+          "text": "The "
+        },
+        {
+          "startMs": 9840,
+          "endMs": 10000,
+          "text": "time "
+        },
+        {
+          "startMs": 10000,
+          "endMs": 10160,
+          "text": "to "
+        },
+        {
+          "startMs": 10160,
+          "endMs": 10370,
+          "text": "watch "
+        },
+        {
+          "startMs": 10460,
+          "endMs": 10680,
+          "text": "over "
+        },
+        {
+          "startMs": 10680,
+          "endMs": 10890,
+          "text": "the "
+        },
+        {
+          "startMs": 10890,
+          "endMs": 11130,
+          "text": "earth "
+        },
+        {
+          "startMs": 11140,
+          "endMs": 11410,
+          "text": "and "
+        },
+        {
+          "startMs": 11420,
+          "endMs": 11770,
+          "text": "move "
+        },
+        {
+          "startMs": 11820,
+          "endMs": 12040,
+          "text": "in "
+        },
+        {
+          "startMs": 12040,
+          "endMs": 12250,
+          "text": "the "
+        },
+        {
+          "startMs": 12250,
+          "endMs": 14450,
+          "text": "air"
+        }
+      ]
+    },
+    {
+      "text": "I know my life enchanting me",
+      "startMs": 15220,
+      "endMs": 19770,
+      "words": [
+        {
+          "startMs": 15220,
+          "endMs": 15490,
+          "text": "I "
+        },
+        {
+          "startMs": 15500,
+          "endMs": 15760,
+          "text": "know "
+        },
+        {
+          "startMs": 15760,
+          "endMs": 15900,
+          "text": "my "
+        },
+        {
+          "startMs": 15900,
+          "endMs": 16050,
+          "text": "life "
+        },
+        {
+          "startMs": 16420,
+          "endMs": 17370,
+          "text": "enchanting "
+        },
+        {
+          "startMs": 17500,
+          "endMs": 19770,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "If I lay early",
+      "startMs": 20580,
+      "endMs": 22660,
+      "words": [
+        {
+          "startMs": 20580,
+          "endMs": 20850,
+          "text": "If "
+        },
+        {
+          "startMs": 20900,
+          "endMs": 21170,
+          "text": "I "
+        },
+        {
+          "startMs": 21420,
+          "endMs": 22010,
+          "text": "lay "
+        },
+        {
+          "startMs": 22060,
+          "endMs": 22660,
+          "text": "early"
+        }
+      ]
+    },
+    {
+      "text": "I used to fall right from my heart",
+      "startMs": 22660,
+      "endMs": 24960,
+      "words": [
+        {
+          "startMs": 22660,
+          "endMs": 22930,
+          "text": "I "
+        },
+        {
+          "startMs": 22930,
+          "endMs": 23210,
+          "text": "used "
+        },
+        {
+          "startMs": 23260,
+          "endMs": 23530,
+          "text": "to "
+        },
+        {
+          "startMs": 23530,
+          "endMs": 23730,
+          "text": "fall "
+        },
+        {
+          "startMs": 23740,
+          "endMs": 24010,
+          "text": "right "
+        },
+        {
+          "startMs": 24100,
+          "endMs": 24340,
+          "text": "from "
+        },
+        {
+          "startMs": 24340,
+          "endMs": 24570,
+          "text": "my "
+        },
+        {
+          "startMs": 24580,
+          "endMs": 24960,
+          "text": "heart"
+        }
+      ]
+    },
+    {
+      "text": "To a girl I feel we're falling to something more",
+      "startMs": 24960,
+      "endMs": 27940,
+      "words": [
+        {
+          "startMs": 24960,
+          "endMs": 25160,
+          "text": "To "
+        },
+        {
+          "startMs": 25160,
+          "endMs": 25370,
+          "text": "a "
+        },
+        {
+          "startMs": 25370,
+          "endMs": 25520,
+          "text": "girl "
+        },
+        {
+          "startMs": 25520,
+          "endMs": 25680,
+          "text": "I "
+        },
+        {
+          "startMs": 25680,
+          "endMs": 25890,
+          "text": "feel "
+        },
+        {
+          "startMs": 25940,
+          "endMs": 26260,
+          "text": "we're "
+        },
+        {
+          "startMs": 26260,
+          "endMs": 26770,
+          "text": "falling "
+        },
+        {
+          "startMs": 26780,
+          "endMs": 27000,
+          "text": "to "
+        },
+        {
+          "startMs": 27000,
+          "endMs": 27210,
+          "text": "something "
+        },
+        {
+          "startMs": 27460,
+          "endMs": 27940,
+          "text": "more"
+        }
+      ]
+    },
+    {
+      "text": "Tell me your mind falling apart",
+      "startMs": 27940,
+      "endMs": 31020,
+      "words": [
+        {
+          "startMs": 27940,
+          "endMs": 28290,
+          "text": "Tell "
+        },
+        {
+          "startMs": 28340,
+          "endMs": 28610,
+          "text": "me "
+        },
+        {
+          "startMs": 28660,
+          "endMs": 28930,
+          "text": "your "
+        },
+        {
+          "startMs": 28940,
+          "endMs": 29330,
+          "text": "mind "
+        },
+        {
+          "startMs": 29330,
+          "endMs": 29930,
+          "text": "falling "
+        },
+        {
+          "startMs": 30060,
+          "endMs": 31020,
+          "text": "apart"
+        }
+      ]
+    },
+    {
+      "text": "I won't stop the only thing",
+      "startMs": 31020,
+      "endMs": 33540,
+      "words": [
+        {
+          "startMs": 31020,
+          "endMs": 31250,
+          "text": "I "
+        },
+        {
+          "startMs": 31250,
+          "endMs": 31420,
+          "text": "won't "
+        },
+        {
+          "startMs": 31420,
+          "endMs": 31560,
+          "text": "stop "
+        },
+        {
+          "startMs": 31560,
+          "endMs": 31760,
+          "text": "the "
+        },
+        {
+          "startMs": 31760,
+          "endMs": 32010,
+          "text": "only "
+        },
+        {
+          "startMs": 32340,
+          "endMs": 33540,
+          "text": "thing"
+        }
+      ]
+    },
+    {
+      "text": "Don't you look around in pieces",
+      "startMs": 33540,
+      "endMs": 36420,
+      "words": [
+        {
+          "startMs": 33540,
+          "endMs": 34100,
+          "text": "Don't "
+        },
+        {
+          "startMs": 34100,
+          "endMs": 34330,
+          "text": "you "
+        },
+        {
+          "startMs": 34700,
+          "endMs": 34940,
+          "text": "look "
+        },
+        {
+          "startMs": 34940,
+          "endMs": 35170,
+          "text": "around "
+        },
+        {
+          "startMs": 35460,
+          "endMs": 35730,
+          "text": "in "
+        },
+        {
+          "startMs": 35730,
+          "endMs": 36420,
+          "text": "pieces"
+        }
+      ]
+    },
+    {
+      "text": "Someone have been afraid to lose",
+      "startMs": 36420,
+      "endMs": 38780,
+      "words": [
+        {
+          "startMs": 36420,
+          "endMs": 36980,
+          "text": "Someone "
+        },
+        {
+          "startMs": 36980,
+          "endMs": 37210,
+          "text": "have "
+        },
+        {
+          "startMs": 37300,
+          "endMs": 37570,
+          "text": "been "
+        },
+        {
+          "startMs": 37620,
+          "endMs": 38090,
+          "text": "afraid "
+        },
+        {
+          "startMs": 38100,
+          "endMs": 38370,
+          "text": "to "
+        },
+        {
+          "startMs": 38370,
+          "endMs": 38780,
+          "text": "lose"
+        }
+      ]
+    },
+    {
+      "text": "Tell me am I losing myself",
+      "startMs": 38780,
+      "endMs": 41620,
+      "words": [
+        {
+          "startMs": 38780,
+          "endMs": 39090,
+          "text": "Tell "
+        },
+        {
+          "startMs": 39100,
+          "endMs": 39370,
+          "text": "me "
+        },
+        {
+          "startMs": 39740,
+          "endMs": 39900,
+          "text": "am "
+        },
+        {
+          "startMs": 39900,
+          "endMs": 40050,
+          "text": "I "
+        },
+        {
+          "startMs": 40050,
+          "endMs": 40730,
+          "text": "losing "
+        },
+        {
+          "startMs": 40820,
+          "endMs": 41620,
+          "text": "myself"
+        }
+      ]
+    },
+    {
+      "text": "All I know is to be a demon",
+      "startMs": 41620,
+      "endMs": 47340,
+      "words": [
+        {
+          "startMs": 41620,
+          "endMs": 41840,
+          "text": "All "
+        },
+        {
+          "startMs": 41840,
+          "endMs": 42020,
+          "text": "I "
+        },
+        {
+          "startMs": 42020,
+          "endMs": 42200,
+          "text": "know "
+        },
+        {
+          "startMs": 42200,
+          "endMs": 42380,
+          "text": "is "
+        },
+        {
+          "startMs": 42380,
+          "endMs": 42610,
+          "text": "to "
+        },
+        {
+          "startMs": 42620,
+          "endMs": 42860,
+          "text": "be "
+        },
+        {
+          "startMs": 42860,
+          "endMs": 43090,
+          "text": "a "
+        },
+        {
+          "startMs": 43090,
+          "endMs": 47340,
+          "text": "demon"
+        }
+      ]
+    },
+    {
+      "text": "It was like a faceless call",
+      "startMs": 47340,
+      "endMs": 51300,
+      "words": [
+        {
+          "startMs": 47340,
+          "endMs": 47580,
+          "text": "It "
+        },
+        {
+          "startMs": 47580,
+          "endMs": 47810,
+          "text": "was "
+        },
+        {
+          "startMs": 47940,
+          "endMs": 48210,
+          "text": "like "
+        },
+        {
+          "startMs": 48220,
+          "endMs": 48470,
+          "text": "a "
+        },
+        {
+          "startMs": 48470,
+          "endMs": 49570,
+          "text": "faceless "
+        },
+        {
+          "startMs": 50860,
+          "endMs": 51300,
+          "text": "call"
+        }
+      ]
+    },
+    {
+      "text": "Staring down with an angel of light so dark",
+      "startMs": 51300,
+      "endMs": 56500,
+      "words": [
+        {
+          "startMs": 51300,
+          "endMs": 53210,
+          "text": "Staring "
+        },
+        {
+          "startMs": 53260,
+          "endMs": 53500,
+          "text": "down "
+        },
+        {
+          "startMs": 53500,
+          "endMs": 53680,
+          "text": "with "
+        },
+        {
+          "startMs": 53680,
+          "endMs": 53890,
+          "text": "an "
+        },
+        {
+          "startMs": 53890,
+          "endMs": 54180,
+          "text": "angel "
+        },
+        {
+          "startMs": 54180,
+          "endMs": 54340,
+          "text": "of "
+        },
+        {
+          "startMs": 54340,
+          "endMs": 54530,
+          "text": "light "
+        },
+        {
+          "startMs": 54580,
+          "endMs": 54850,
+          "text": "so "
+        },
+        {
+          "startMs": 55940,
+          "endMs": 56500,
+          "text": "dark"
+        }
+      ]
+    },
+    {
+      "text": "Now I stand standing by my fears",
+      "startMs": 56500,
+      "endMs": 58340,
+      "words": [
+        {
+          "startMs": 56500,
+          "endMs": 56770,
+          "text": "Now "
+        },
+        {
+          "startMs": 56940,
+          "endMs": 57100,
+          "text": "I "
+        },
+        {
+          "startMs": 57100,
+          "endMs": 57190,
+          "text": "stand "
+        },
+        {
+          "startMs": 57190,
+          "endMs": 57680,
+          "text": "standing "
+        },
+        {
+          "startMs": 57680,
+          "endMs": 57840,
+          "text": "by "
+        },
+        {
+          "startMs": 57840,
+          "endMs": 58050,
+          "text": "my "
+        },
+        {
+          "startMs": 58050,
+          "endMs": 58340,
+          "text": "fears"
+        }
+      ]
+    },
+    {
+      "text": "And then away I changed",
+      "startMs": 58340,
+      "endMs": 60180,
+      "words": [
+        {
+          "startMs": 58340,
+          "endMs": 58610,
+          "text": "And "
+        },
+        {
+          "startMs": 58700,
+          "endMs": 58970,
+          "text": "then "
+        },
+        {
+          "startMs": 58980,
+          "endMs": 59240,
+          "text": "away "
+        },
+        {
+          "startMs": 59240,
+          "endMs": 59490,
+          "text": "I "
+        },
+        {
+          "startMs": 59660,
+          "endMs": 60180,
+          "text": "changed"
+        }
+      ]
+    },
+    {
+      "text": "Now it's the time to bring me the clear of the blue",
+      "startMs": 60180,
+      "endMs": 63220,
+      "words": [
+        {
+          "startMs": 60180,
+          "endMs": 60450,
+          "text": "Now "
+        },
+        {
+          "startMs": 60450,
+          "endMs": 60560,
+          "text": "it's "
+        },
+        {
+          "startMs": 60560,
+          "endMs": 60720,
+          "text": "the "
+        },
+        {
+          "startMs": 60720,
+          "endMs": 60930,
+          "text": "time "
+        },
+        {
+          "startMs": 61020,
+          "endMs": 61270,
+          "text": "to "
+        },
+        {
+          "startMs": 61270,
+          "endMs": 61490,
+          "text": "bring "
+        },
+        {
+          "startMs": 61540,
+          "endMs": 61810,
+          "text": "me "
+        },
+        {
+          "startMs": 61860,
+          "endMs": 62110,
+          "text": "the "
+        },
+        {
+          "startMs": 62110,
+          "endMs": 62330,
+          "text": "clear "
+        },
+        {
+          "startMs": 62380,
+          "endMs": 62600,
+          "text": "of "
+        },
+        {
+          "startMs": 62600,
+          "endMs": 62810,
+          "text": "the "
+        },
+        {
+          "startMs": 62820,
+          "endMs": 63220,
+          "text": "blue"
+        }
+      ]
+    },
+    {
+      "text": "And I will find the place",
+      "startMs": 63220,
+      "endMs": 65420,
+      "words": [
+        {
+          "startMs": 63220,
+          "endMs": 63490,
+          "text": "And "
+        },
+        {
+          "startMs": 63580,
+          "endMs": 63850,
+          "text": "I "
+        },
+        {
+          "startMs": 64060,
+          "endMs": 64280,
+          "text": "will "
+        },
+        {
+          "startMs": 64280,
+          "endMs": 64440,
+          "text": "find "
+        },
+        {
+          "startMs": 64440,
+          "endMs": 64650,
+          "text": "the "
+        },
+        {
+          "startMs": 64650,
+          "endMs": 65420,
+          "text": "place"
+        }
+      ]
+    },
+    {
+      "text": "And I laugh and avoid all my selfish fear",
+      "startMs": 65420,
+      "endMs": 68100,
+      "words": [
+        {
+          "startMs": 65420,
+          "endMs": 65690,
+          "text": "And "
+        },
+        {
+          "startMs": 65740,
+          "endMs": 65990,
+          "text": "I "
+        },
+        {
+          "startMs": 65990,
+          "endMs": 66210,
+          "text": "laugh "
+        },
+        {
+          "startMs": 66260,
+          "endMs": 66530,
+          "text": "and "
+        },
+        {
+          "startMs": 66530,
+          "endMs": 66890,
+          "text": "avoid "
+        },
+        {
+          "startMs": 66940,
+          "endMs": 67160,
+          "text": "all "
+        },
+        {
+          "startMs": 67160,
+          "endMs": 67350,
+          "text": "my "
+        },
+        {
+          "startMs": 67350,
+          "endMs": 67820,
+          "text": "selfish "
+        },
+        {
+          "startMs": 67820,
+          "endMs": 68100,
+          "text": "fear"
+        }
+      ]
+    },
+    {
+      "text": "I will reach out for me as I am left to share",
+      "startMs": 68100,
+      "endMs": 71420,
+      "words": [
+        {
+          "startMs": 68100,
+          "endMs": 68320,
+          "text": "I "
+        },
+        {
+          "startMs": 68320,
+          "endMs": 68530,
+          "text": "will "
+        },
+        {
+          "startMs": 68530,
+          "endMs": 68720,
+          "text": "reach "
+        },
+        {
+          "startMs": 68720,
+          "endMs": 68930,
+          "text": "out "
+        },
+        {
+          "startMs": 68940,
+          "endMs": 69160,
+          "text": "for "
+        },
+        {
+          "startMs": 69160,
+          "endMs": 69370,
+          "text": "me "
+        },
+        {
+          "startMs": 69420,
+          "endMs": 69580,
+          "text": "as "
+        },
+        {
+          "startMs": 69580,
+          "endMs": 69680,
+          "text": "I "
+        },
+        {
+          "startMs": 69680,
+          "endMs": 69890,
+          "text": "am "
+        },
+        {
+          "startMs": 69980,
+          "endMs": 70250,
+          "text": "left "
+        },
+        {
+          "startMs": 70300,
+          "endMs": 70570,
+          "text": "to "
+        },
+        {
+          "startMs": 70570,
+          "endMs": 71420,
+          "text": "share"
+        }
+      ]
+    },
+    {
+      "text": "Please betray thee by filling me and give this empathy",
+      "startMs": 71420,
+      "endMs": 75240,
+      "words": [
+        {
+          "startMs": 71420,
+          "endMs": 71930,
+          "text": "Please "
+        },
+        {
+          "startMs": 71930,
+          "endMs": 72530,
+          "text": "betray "
+        },
+        {
+          "startMs": 72530,
+          "endMs": 72720,
+          "text": "thee "
+        },
+        {
+          "startMs": 72720,
+          "endMs": 72930,
+          "text": "by "
+        },
+        {
+          "startMs": 72930,
+          "endMs": 73490,
+          "text": "filling "
+        },
+        {
+          "startMs": 73500,
+          "endMs": 73770,
+          "text": "me "
+        },
+        {
+          "startMs": 73860,
+          "endMs": 74130,
+          "text": "and "
+        },
+        {
+          "startMs": 74340,
+          "endMs": 74560,
+          "text": "give "
+        },
+        {
+          "startMs": 74560,
+          "endMs": 74770,
+          "text": "this "
+        },
+        {
+          "startMs": 74770,
+          "endMs": 75240,
+          "text": "empathy"
+        }
+      ]
+    },
+    {
+      "text": "A young heart no one knows how bright and uncertain",
+      "startMs": 75240,
+      "endMs": 78860,
+      "words": [
+        {
+          "startMs": 75240,
+          "endMs": 75450,
+          "text": "A "
+        },
+        {
+          "startMs": 75450,
+          "endMs": 75620,
+          "text": "young "
+        },
+        {
+          "startMs": 75620,
+          "endMs": 75890,
+          "text": "heart "
+        },
+        {
+          "startMs": 76220,
+          "endMs": 76490,
+          "text": "no "
+        },
+        {
+          "startMs": 76540,
+          "endMs": 76810,
+          "text": "one "
+        },
+        {
+          "startMs": 76810,
+          "endMs": 77010,
+          "text": "knows "
+        },
+        {
+          "startMs": 77020,
+          "endMs": 77270,
+          "text": "how "
+        },
+        {
+          "startMs": 77270,
+          "endMs": 77490,
+          "text": "bright "
+        },
+        {
+          "startMs": 77580,
+          "endMs": 77850,
+          "text": "and "
+        },
+        {
+          "startMs": 77850,
+          "endMs": 78860,
+          "text": "uncertain"
+        }
+      ]
+    },
+    {
+      "text": "But your smile",
+      "startMs": 78860,
+      "endMs": 79740,
+      "words": [
+        {
+          "startMs": 78860,
+          "endMs": 79020,
+          "text": "But "
+        },
+        {
+          "startMs": 79020,
+          "endMs": 79170,
+          "text": "your "
+        },
+        {
+          "startMs": 79260,
+          "endMs": 79740,
+          "text": "smile"
+        }
+      ]
+    },
+    {
+      "text": "As my wrong chance I have inside reality",
+      "startMs": 79740,
+      "endMs": 82580,
+      "words": [
+        {
+          "startMs": 79740,
+          "endMs": 79960,
+          "text": "As "
+        },
+        {
+          "startMs": 79960,
+          "endMs": 80150,
+          "text": "my "
+        },
+        {
+          "startMs": 80150,
+          "endMs": 80370,
+          "text": "wrong "
+        },
+        {
+          "startMs": 80380,
+          "endMs": 80760,
+          "text": "chance "
+        },
+        {
+          "startMs": 80760,
+          "endMs": 80900,
+          "text": "I "
+        },
+        {
+          "startMs": 80900,
+          "endMs": 81050,
+          "text": "have "
+        },
+        {
+          "startMs": 81100,
+          "endMs": 81490,
+          "text": "inside "
+        },
+        {
+          "startMs": 81740,
+          "endMs": 82580,
+          "text": "reality"
+        }
+      ]
+    },
+    {
+      "text": "Is just my own fear is put to end",
+      "startMs": 82580,
+      "endMs": 85100,
+      "words": [
+        {
+          "startMs": 82580,
+          "endMs": 82740,
+          "text": "Is "
+        },
+        {
+          "startMs": 82740,
+          "endMs": 82890,
+          "text": "just "
+        },
+        {
+          "startMs": 82940,
+          "endMs": 83160,
+          "text": "my "
+        },
+        {
+          "startMs": 83160,
+          "endMs": 83350,
+          "text": "own "
+        },
+        {
+          "startMs": 83350,
+          "endMs": 83480,
+          "text": "fear "
+        },
+        {
+          "startMs": 83480,
+          "endMs": 83660,
+          "text": "is "
+        },
+        {
+          "startMs": 83660,
+          "endMs": 83890,
+          "text": "put "
+        },
+        {
+          "startMs": 83940,
+          "endMs": 84210,
+          "text": "to "
+        },
+        {
+          "startMs": 84380,
+          "endMs": 85100,
+          "text": "end"
+        }
+      ]
+    },
+    {
+      "text": "Don't tell me watch out for me and always be the end",
+      "startMs": 85100,
+      "endMs": 89930,
+      "words": [
+        {
+          "startMs": 85100,
+          "endMs": 85380,
+          "text": "Don't "
+        },
+        {
+          "startMs": 85380,
+          "endMs": 85520,
+          "text": "tell "
+        },
+        {
+          "startMs": 85520,
+          "endMs": 85680,
+          "text": "me "
+        },
+        {
+          "startMs": 85680,
+          "endMs": 85860,
+          "text": "watch "
+        },
+        {
+          "startMs": 85860,
+          "endMs": 86020,
+          "text": "out "
+        },
+        {
+          "startMs": 86020,
+          "endMs": 86180,
+          "text": "for "
+        },
+        {
+          "startMs": 86180,
+          "endMs": 86380,
+          "text": "me "
+        },
+        {
+          "startMs": 86380,
+          "endMs": 86610,
+          "text": "and "
+        },
+        {
+          "startMs": 87020,
+          "endMs": 87290,
+          "text": "always "
+        },
+        {
+          "startMs": 87300,
+          "endMs": 87540,
+          "text": "be "
+        },
+        {
+          "startMs": 87540,
+          "endMs": 87770,
+          "text": "the "
+        },
+        {
+          "startMs": 87770,
+          "endMs": 89930,
+          "text": "end"
+        }
+      ]
+    },
+    {
+      "text": "You're gonna be my the light of day I'm thinking",
+      "startMs": 94660,
+      "endMs": 100380,
+      "words": [
+        {
+          "startMs": 94660,
+          "endMs": 95800,
+          "text": "You're "
+        },
+        {
+          "startMs": 95800,
+          "endMs": 96010,
+          "text": "gonna "
+        },
+        {
+          "startMs": 96260,
+          "endMs": 96530,
+          "text": "be "
+        },
+        {
+          "startMs": 96620,
+          "endMs": 96890,
+          "text": "my "
+        },
+        {
+          "startMs": 96940,
+          "endMs": 97140,
+          "text": "the "
+        },
+        {
+          "startMs": 97140,
+          "endMs": 97330,
+          "text": "light "
+        },
+        {
+          "startMs": 97460,
+          "endMs": 97730,
+          "text": "of "
+        },
+        {
+          "startMs": 97740,
+          "endMs": 98010,
+          "text": "day "
+        },
+        {
+          "startMs": 98100,
+          "endMs": 98530,
+          "text": "I'm "
+        },
+        {
+          "startMs": 98530,
+          "endMs": 100380,
+          "text": "thinking"
+        }
+      ]
+    },
+    {
+      "text": "Of my dream be blue",
+      "startMs": 100380,
+      "endMs": 106410,
+      "words": [
+        {
+          "startMs": 100380,
+          "endMs": 100610,
+          "text": "Of "
+        },
+        {
+          "startMs": 101860,
+          "endMs": 102130,
+          "text": "my "
+        },
+        {
+          "startMs": 102420,
+          "endMs": 102850,
+          "text": "dream "
+        },
+        {
+          "startMs": 103660,
+          "endMs": 103930,
+          "text": "be "
+        },
+        {
+          "startMs": 105100,
+          "endMs": 106410,
+          "text": "blue"
+        }
+      ]
+    },
+    {
+      "text": "I'm wearing pieces of",
+      "startMs": 106410,
+      "endMs": 113620,
+      "words": [
+        {
+          "startMs": 106410,
+          "endMs": 106730,
+          "text": "I'm "
+        },
+        {
+          "startMs": 109180,
+          "endMs": 110330,
+          "text": "wearing "
+        },
+        {
+          "startMs": 110740,
+          "endMs": 111410,
+          "text": "pieces "
+        },
+        {
+          "startMs": 112260,
+          "endMs": 113620,
+          "text": "of"
+        }
+      ]
+    },
+    {
+      "text": "My world",
+      "startMs": 113620,
+      "endMs": 119610,
+      "words": [
+        {
+          "startMs": 113620,
+          "endMs": 113890,
+          "text": "My "
+        },
+        {
+          "startMs": 117340,
+          "endMs": 119610,
+          "text": "world"
+        }
+      ]
+    },
+    {
+      "text": "It must be like a faceless call",
+      "startMs": 120140,
+      "endMs": 123020,
+      "words": [
+        {
+          "startMs": 120140,
+          "endMs": 120410,
+          "text": "It "
+        },
+        {
+          "startMs": 120410,
+          "endMs": 120560,
+          "text": "must "
+        },
+        {
+          "startMs": 120560,
+          "endMs": 120720,
+          "text": "be "
+        },
+        {
+          "startMs": 120720,
+          "endMs": 120930,
+          "text": "like "
+        },
+        {
+          "startMs": 121020,
+          "endMs": 121270,
+          "text": "a "
+        },
+        {
+          "startMs": 121270,
+          "endMs": 122010,
+          "text": "faceless "
+        },
+        {
+          "startMs": 122020,
+          "endMs": 123020,
+          "text": "call"
+        }
+      ]
+    },
+    {
+      "text": "Or are you going back to me",
+      "startMs": 123020,
+      "endMs": 125540,
+      "words": [
+        {
+          "startMs": 123020,
+          "endMs": 123290,
+          "text": "Or "
+        },
+        {
+          "startMs": 123540,
+          "endMs": 123720,
+          "text": "are "
+        },
+        {
+          "startMs": 123720,
+          "endMs": 123800,
+          "text": "you "
+        },
+        {
+          "startMs": 123800,
+          "endMs": 123970,
+          "text": "going "
+        },
+        {
+          "startMs": 124260,
+          "endMs": 124530,
+          "text": "back "
+        },
+        {
+          "startMs": 124580,
+          "endMs": 124850,
+          "text": "to "
+        },
+        {
+          "startMs": 125060,
+          "endMs": 125540,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Shutting down with an endless war",
+      "startMs": 125540,
+      "endMs": 128420,
+      "words": [
+        {
+          "startMs": 125540,
+          "endMs": 126050,
+          "text": "Shutting "
+        },
+        {
+          "startMs": 126060,
+          "endMs": 126300,
+          "text": "down "
+        },
+        {
+          "startMs": 126300,
+          "endMs": 126480,
+          "text": "with "
+        },
+        {
+          "startMs": 126480,
+          "endMs": 126690,
+          "text": "an "
+        },
+        {
+          "startMs": 126690,
+          "endMs": 127500,
+          "text": "endless "
+        },
+        {
+          "startMs": 127500,
+          "endMs": 128420,
+          "text": "war"
+        }
+      ]
+    },
+    {
+      "text": "Cause fearing myself the meaning of grace",
+      "startMs": 128420,
+      "endMs": 131180,
+      "words": [
+        {
+          "startMs": 128420,
+          "endMs": 128810,
+          "text": "Cause "
+        },
+        {
+          "startMs": 128810,
+          "endMs": 129370,
+          "text": "fearing "
+        },
+        {
+          "startMs": 129370,
+          "endMs": 129880,
+          "text": "myself "
+        },
+        {
+          "startMs": 129880,
+          "endMs": 130090,
+          "text": "the "
+        },
+        {
+          "startMs": 130300,
+          "endMs": 130680,
+          "text": "meaning "
+        },
+        {
+          "startMs": 130680,
+          "endMs": 130890,
+          "text": "of "
+        },
+        {
+          "startMs": 130890,
+          "endMs": 131180,
+          "text": "grace"
+        }
+      ]
+    },
+    {
+      "text": "All this semensition",
+      "startMs": 131180,
+      "endMs": 132980,
+      "words": [
+        {
+          "startMs": 131180,
+          "endMs": 131450,
+          "text": "All "
+        },
+        {
+          "startMs": 131500,
+          "endMs": 131770,
+          "text": "this "
+        },
+        {
+          "startMs": 131780,
+          "endMs": 132980,
+          "text": "semensition"
+        }
+      ]
+    },
+    {
+      "text": "It's time to finding my strength to eat me",
+      "startMs": 132980,
+      "endMs": 135660,
+      "words": [
+        {
+          "startMs": 132980,
+          "endMs": 133200,
+          "text": "It's "
+        },
+        {
+          "startMs": 133200,
+          "endMs": 133380,
+          "text": "time "
+        },
+        {
+          "startMs": 133380,
+          "endMs": 133610,
+          "text": "to "
+        },
+        {
+          "startMs": 133610,
+          "endMs": 134080,
+          "text": "finding "
+        },
+        {
+          "startMs": 134080,
+          "endMs": 134290,
+          "text": "my "
+        },
+        {
+          "startMs": 134290,
+          "endMs": 134680,
+          "text": "strength "
+        },
+        {
+          "startMs": 134680,
+          "endMs": 134930,
+          "text": "to "
+        },
+        {
+          "startMs": 134930,
+          "endMs": 135130,
+          "text": "eat "
+        },
+        {
+          "startMs": 135260,
+          "endMs": 135660,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Till the night I'm creeping away",
+      "startMs": 135660,
+      "endMs": 139540,
+      "words": [
+        {
+          "startMs": 135660,
+          "endMs": 135970,
+          "text": "Till "
+        },
+        {
+          "startMs": 136020,
+          "endMs": 136270,
+          "text": "the "
+        },
+        {
+          "startMs": 136270,
+          "endMs": 136530,
+          "text": "night "
+        },
+        {
+          "startMs": 138380,
+          "endMs": 138740,
+          "text": "I'm "
+        },
+        {
+          "startMs": 138740,
+          "endMs": 139330,
+          "text": "creeping "
+        },
+        {
+          "startMs": 139330,
+          "endMs": 139540,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "In another consequence",
+      "startMs": 139540,
+      "endMs": 140940,
+      "words": [
+        {
+          "startMs": 139540,
+          "endMs": 139780,
+          "text": "In "
+        },
+        {
+          "startMs": 139780,
+          "endMs": 140010,
+          "text": "another "
+        },
+        {
+          "startMs": 140060,
+          "endMs": 140940,
+          "text": "consequence"
+        }
+      ]
+    },
+    {
+      "text": "People hiding my head",
+      "startMs": 140940,
+      "endMs": 142500,
+      "words": [
+        {
+          "startMs": 140940,
+          "endMs": 141210,
+          "text": "People "
+        },
+        {
+          "startMs": 141420,
+          "endMs": 142020,
+          "text": "hiding "
+        },
+        {
+          "startMs": 142020,
+          "endMs": 142250,
+          "text": "my "
+        },
+        {
+          "startMs": 142250,
+          "endMs": 142500,
+          "text": "head"
+        }
+      ]
+    },
+    {
+      "text": "Floating along to make myself stand",
+      "startMs": 142500,
+      "endMs": 144980,
+      "words": [
+        {
+          "startMs": 142500,
+          "endMs": 143090,
+          "text": "Floating "
+        },
+        {
+          "startMs": 143100,
+          "endMs": 143570,
+          "text": "along "
+        },
+        {
+          "startMs": 143780,
+          "endMs": 144000,
+          "text": "to "
+        },
+        {
+          "startMs": 144000,
+          "endMs": 144210,
+          "text": "make "
+        },
+        {
+          "startMs": 144210,
+          "endMs": 144610,
+          "text": "myself "
+        },
+        {
+          "startMs": 144620,
+          "endMs": 144980,
+          "text": "stand"
+        }
+      ]
+    },
+    {
+      "text": "And I do not care amongst her",
+      "startMs": 144980,
+      "endMs": 147140,
+      "words": [
+        {
+          "startMs": 144980,
+          "endMs": 145200,
+          "text": "And "
+        },
+        {
+          "startMs": 145200,
+          "endMs": 145360,
+          "text": "I "
+        },
+        {
+          "startMs": 145360,
+          "endMs": 145520,
+          "text": "do "
+        },
+        {
+          "startMs": 145520,
+          "endMs": 145730,
+          "text": "not "
+        },
+        {
+          "startMs": 145730,
+          "endMs": 145930,
+          "text": "care "
+        },
+        {
+          "startMs": 146060,
+          "endMs": 146780,
+          "text": "amongst "
+        },
+        {
+          "startMs": 146780,
+          "endMs": 147140,
+          "text": "her"
+        }
+      ]
+    },
+    {
+      "text": "I keep stacking up in a maze full of confidence",
+      "startMs": 147140,
+      "endMs": 150340,
+      "words": [
+        {
+          "startMs": 147140,
+          "endMs": 147360,
+          "text": "I "
+        },
+        {
+          "startMs": 147360,
+          "endMs": 147550,
+          "text": "keep "
+        },
+        {
+          "startMs": 147550,
+          "endMs": 147880,
+          "text": "stacking "
+        },
+        {
+          "startMs": 147880,
+          "endMs": 148040,
+          "text": "up "
+        },
+        {
+          "startMs": 148040,
+          "endMs": 148200,
+          "text": "in "
+        },
+        {
+          "startMs": 148200,
+          "endMs": 148410,
+          "text": "a "
+        },
+        {
+          "startMs": 148410,
+          "endMs": 149040,
+          "text": "maze "
+        },
+        {
+          "startMs": 149040,
+          "endMs": 149250,
+          "text": "full "
+        },
+        {
+          "startMs": 149300,
+          "endMs": 149570,
+          "text": "of "
+        },
+        {
+          "startMs": 149570,
+          "endMs": 150340,
+          "text": "confidence"
+        }
+      ]
+    },
+    {
+      "text": "My fears in place",
+      "startMs": 150340,
+      "endMs": 151700,
+      "words": [
+        {
+          "startMs": 150340,
+          "endMs": 150570,
+          "text": "My "
+        },
+        {
+          "startMs": 150570,
+          "endMs": 150810,
+          "text": "fears "
+        },
+        {
+          "startMs": 150860,
+          "endMs": 151130,
+          "text": "in "
+        },
+        {
+          "startMs": 151140,
+          "endMs": 151700,
+          "text": "place"
+        }
+      ]
+    },
+    {
+      "text": "A bit of magic defines my embrace",
+      "startMs": 151700,
+      "endMs": 154580,
+      "words": [
+        {
+          "startMs": 151700,
+          "endMs": 151920,
+          "text": "A "
+        },
+        {
+          "startMs": 151920,
+          "endMs": 152080,
+          "text": "bit "
+        },
+        {
+          "startMs": 152080,
+          "endMs": 152270,
+          "text": "of "
+        },
+        {
+          "startMs": 152270,
+          "endMs": 152930,
+          "text": "magic "
+        },
+        {
+          "startMs": 153020,
+          "endMs": 153530,
+          "text": "defines "
+        },
+        {
+          "startMs": 153540,
+          "endMs": 153810,
+          "text": "my "
+        },
+        {
+          "startMs": 153860,
+          "endMs": 154580,
+          "text": "embrace"
+        }
+      ]
+    },
+    {
+      "text": "There was a childhood dream",
+      "startMs": 154580,
+      "endMs": 155960,
+      "words": [
+        {
+          "startMs": 154580,
+          "endMs": 154800,
+          "text": "There "
+        },
+        {
+          "startMs": 154800,
+          "endMs": 154960,
+          "text": "was "
+        },
+        {
+          "startMs": 154960,
+          "endMs": 155150,
+          "text": "a "
+        },
+        {
+          "startMs": 155150,
+          "endMs": 155690,
+          "text": "childhood "
+        },
+        {
+          "startMs": 155690,
+          "endMs": 155960,
+          "text": "dream"
+        }
+      ]
+    },
+    {
+      "text": "There was a story to face",
+      "startMs": 155960,
+      "endMs": 158220,
+      "words": [
+        {
+          "startMs": 155960,
+          "endMs": 156120,
+          "text": "There "
+        },
+        {
+          "startMs": 156120,
+          "endMs": 156280,
+          "text": "was "
+        },
+        {
+          "startMs": 156280,
+          "endMs": 156470,
+          "text": "a "
+        },
+        {
+          "startMs": 156470,
+          "endMs": 157050,
+          "text": "story "
+        },
+        {
+          "startMs": 157060,
+          "endMs": 157330,
+          "text": "to "
+        },
+        {
+          "startMs": 157380,
+          "endMs": 158220,
+          "text": "face"
+        }
+      ]
+    },
+    {
+      "text": "Maybe I live apart than a human race",
+      "startMs": 158220,
+      "endMs": 162650,
+      "words": [
+        {
+          "startMs": 158220,
+          "endMs": 158380,
+          "text": "Maybe "
+        },
+        {
+          "startMs": 158380,
+          "endMs": 158530,
+          "text": "I "
+        },
+        {
+          "startMs": 158530,
+          "endMs": 158700,
+          "text": "live "
+        },
+        {
+          "startMs": 158700,
+          "endMs": 159090,
+          "text": "apart "
+        },
+        {
+          "startMs": 159140,
+          "endMs": 159410,
+          "text": "than "
+        },
+        {
+          "startMs": 159500,
+          "endMs": 159770,
+          "text": "a "
+        },
+        {
+          "startMs": 159780,
+          "endMs": 160090,
+          "text": "human "
+        },
+        {
+          "startMs": 160260,
+          "endMs": 162650,
+          "text": "race"
+        }
+      ]
+    },
+    {
+      "text": "The night of this atmosphere",
+      "startMs": 176300,
+      "endMs": 178660,
+      "words": [
+        {
+          "startMs": 176300,
+          "endMs": 176570,
+          "text": "The "
+        },
+        {
+          "startMs": 176570,
+          "endMs": 177250,
+          "text": "night "
+        },
+        {
+          "startMs": 177500,
+          "endMs": 177700,
+          "text": "of "
+        },
+        {
+          "startMs": 177700,
+          "endMs": 177830,
+          "text": "this "
+        },
+        {
+          "startMs": 177830,
+          "endMs": 178660,
+          "text": "atmosphere"
+        }
+      ]
+    },
+    {
+      "text": "A warm creature left me in the darkness to share",
+      "startMs": 178660,
+      "endMs": 181700,
+      "words": [
+        {
+          "startMs": 178660,
+          "endMs": 178910,
+          "text": "A "
+        },
+        {
+          "startMs": 178910,
+          "endMs": 179130,
+          "text": "warm "
+        },
+        {
+          "startMs": 179130,
+          "endMs": 179540,
+          "text": "creature "
+        },
+        {
+          "startMs": 179540,
+          "endMs": 179700,
+          "text": "left "
+        },
+        {
+          "startMs": 179700,
+          "endMs": 179780,
+          "text": "me "
+        },
+        {
+          "startMs": 179780,
+          "endMs": 179900,
+          "text": "in "
+        },
+        {
+          "startMs": 179900,
+          "endMs": 180110,
+          "text": "the "
+        },
+        {
+          "startMs": 180110,
+          "endMs": 180610,
+          "text": "darkness "
+        },
+        {
+          "startMs": 180860,
+          "endMs": 181110,
+          "text": "to "
+        },
+        {
+          "startMs": 181110,
+          "endMs": 181700,
+          "text": "share"
+        }
+      ]
+    },
+    {
+      "text": "Seeking a twisted greedy of fearing me",
+      "startMs": 181700,
+      "endMs": 184580,
+      "words": [
+        {
+          "startMs": 181700,
+          "endMs": 181920,
+          "text": "Seeking "
+        },
+        {
+          "startMs": 181920,
+          "endMs": 182130,
+          "text": "a "
+        },
+        {
+          "startMs": 182130,
+          "endMs": 182690,
+          "text": "twisted "
+        },
+        {
+          "startMs": 182690,
+          "endMs": 183280,
+          "text": "greedy "
+        },
+        {
+          "startMs": 183280,
+          "endMs": 183470,
+          "text": "of "
+        },
+        {
+          "startMs": 183470,
+          "endMs": 184050,
+          "text": "fearing "
+        },
+        {
+          "startMs": 184060,
+          "endMs": 184580,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "And is this the enemy of my",
+      "startMs": 184580,
+      "endMs": 186180,
+      "words": [
+        {
+          "startMs": 184580,
+          "endMs": 184850,
+          "text": "And "
+        },
+        {
+          "startMs": 184900,
+          "endMs": 185120,
+          "text": "is "
+        },
+        {
+          "startMs": 185120,
+          "endMs": 185280,
+          "text": "this "
+        },
+        {
+          "startMs": 185280,
+          "endMs": 185430,
+          "text": "the "
+        },
+        {
+          "startMs": 185430,
+          "endMs": 185800,
+          "text": "enemy "
+        },
+        {
+          "startMs": 185800,
+          "endMs": 186010,
+          "text": "of "
+        },
+        {
+          "startMs": 186010,
+          "endMs": 186180,
+          "text": "my"
+        }
+      ]
+    },
+    {
+      "text": "Heart",
+      "startMs": 186180,
+      "endMs": 186940,
+      "words": [
+        {
+          "startMs": 186180,
+          "endMs": 186940,
+          "text": "Heart"
+        }
+      ]
+    },
+    {
+      "text": "You are the only one",
+      "startMs": 186940,
+      "endMs": 195930,
+      "words": [
+        {
+          "startMs": 186940,
+          "endMs": 187160,
+          "text": "You "
+        },
+        {
+          "startMs": 187160,
+          "endMs": 187370,
+          "text": "are "
+        },
+        {
+          "startMs": 187580,
+          "endMs": 187850,
+          "text": "the "
+        },
+        {
+          "startMs": 192500,
+          "endMs": 192770,
+          "text": "only "
+        },
+        {
+          "startMs": 193660,
+          "endMs": 195930,
+          "text": "one"
+        }
+      ]
+    },
+    {
+      "startMs": 195930,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：Y·",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：Y·",
+          "startMs": 195930,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

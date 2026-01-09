@@ -1,0 +1,701 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 11085,
+      "text": "作曲：Temachii",
+      "words": [
+        {
+          "text": "作曲：Temachii",
+          "startMs": 0,
+          "endMs": 11085
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 11085,
+      "endMs": 22170,
+      "text": "作词：Mia Rasmussen",
+      "words": [
+        {
+          "text": "作词：Mia Rasmussen",
+          "startMs": 11085,
+          "endMs": 22170
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Oh little lamb",
+      "startMs": 22170,
+      "endMs": 69360,
+      "words": [
+        {
+          "startMs": 22170,
+          "endMs": 22910,
+          "text": "Oh "
+        },
+        {
+          "startMs": 67630,
+          "endMs": 68200,
+          "text": "little "
+        },
+        {
+          "startMs": 68630,
+          "endMs": 69360,
+          "text": "lamb"
+        }
+      ]
+    },
+    {
+      "text": "Breathing",
+      "startMs": 70110,
+      "endMs": 72400,
+      "words": [
+        {
+          "startMs": 70110,
+          "endMs": 72400,
+          "text": "Breathing"
+        }
+      ]
+    },
+    {
+      "text": "Wide eyed",
+      "startMs": 75830,
+      "endMs": 77320,
+      "words": [
+        {
+          "startMs": 75830,
+          "endMs": 76560,
+          "text": "Wide "
+        },
+        {
+          "startMs": 76590,
+          "endMs": 77320,
+          "text": "eyed"
+        }
+      ]
+    },
+    {
+      "text": "Staring",
+      "startMs": 77350,
+      "endMs": 79440,
+      "words": [
+        {
+          "startMs": 77350,
+          "endMs": 79440,
+          "text": "Staring"
+        }
+      ]
+    },
+    {
+      "text": "I wish I could see",
+      "startMs": 93350,
+      "endMs": 98200,
+      "words": [
+        {
+          "startMs": 93350,
+          "endMs": 93920,
+          "text": "I "
+        },
+        {
+          "startMs": 93990,
+          "endMs": 94720,
+          "text": "wish "
+        },
+        {
+          "startMs": 94830,
+          "endMs": 95400,
+          "text": "I "
+        },
+        {
+          "startMs": 96150,
+          "endMs": 96720,
+          "text": "could "
+        },
+        {
+          "startMs": 97630,
+          "endMs": 98200,
+          "text": "see"
+        }
+      ]
+    },
+    {
+      "text": "The things you did",
+      "startMs": 104510,
+      "endMs": 106960,
+      "words": [
+        {
+          "startMs": 104510,
+          "endMs": 104960,
+          "text": "The "
+        },
+        {
+          "startMs": 104960,
+          "endMs": 105400,
+          "text": "things "
+        },
+        {
+          "startMs": 105630,
+          "endMs": 106200,
+          "text": "you "
+        },
+        {
+          "startMs": 106390,
+          "endMs": 106960,
+          "text": "did"
+        }
+      ]
+    },
+    {
+      "text": "To me",
+      "startMs": 107710,
+      "endMs": 109720,
+      "words": [
+        {
+          "startMs": 107710,
+          "endMs": 108280,
+          "text": "To "
+        },
+        {
+          "startMs": 109150,
+          "endMs": 109720,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Oh little things",
+      "startMs": 113190,
+      "endMs": 115480,
+      "words": [
+        {
+          "startMs": 113190,
+          "endMs": 113660,
+          "text": "Oh "
+        },
+        {
+          "startMs": 113660,
+          "endMs": 114120,
+          "text": "little "
+        },
+        {
+          "startMs": 114910,
+          "endMs": 115480,
+          "text": "things"
+        }
+      ]
+    },
+    {
+      "text": "Head on a stake",
+      "startMs": 122350,
+      "endMs": 124360,
+      "words": [
+        {
+          "startMs": 122350,
+          "endMs": 122960,
+          "text": "Head "
+        },
+        {
+          "startMs": 123030,
+          "endMs": 123340,
+          "text": "on "
+        },
+        {
+          "startMs": 123340,
+          "endMs": 123640,
+          "text": "a "
+        },
+        {
+          "startMs": 123640,
+          "endMs": 124360,
+          "text": "stake"
+        }
+      ]
+    },
+    {
+      "text": "burning in the early morning",
+      "startMs": 125030,
+      "endMs": 131840,
+      "words": [
+        {
+          "startMs": 125030,
+          "endMs": 128180,
+          "text": "burning "
+        },
+        {
+          "startMs": 128180,
+          "endMs": 128640,
+          "text": "in "
+        },
+        {
+          "startMs": 128830,
+          "endMs": 129400,
+          "text": "the "
+        },
+        {
+          "startMs": 129400,
+          "endMs": 130120,
+          "text": "early "
+        },
+        {
+          "startMs": 130990,
+          "endMs": 131840,
+          "text": "morning"
+        }
+      ]
+    },
+    {
+      "text": "Lul me to sleep",
+      "startMs": 136710,
+      "endMs": 139960,
+      "words": [
+        {
+          "startMs": 136710,
+          "endMs": 137360,
+          "text": "Lul "
+        },
+        {
+          "startMs": 137390,
+          "endMs": 137940,
+          "text": "me "
+        },
+        {
+          "startMs": 137940,
+          "endMs": 138450,
+          "text": "to "
+        },
+        {
+          "startMs": 138450,
+          "endMs": 139960,
+          "text": "sleep"
+        }
+      ]
+    },
+    {
+      "text": "Hold me",
+      "startMs": 142470,
+      "endMs": 145800,
+      "words": [
+        {
+          "startMs": 142470,
+          "endMs": 143080,
+          "text": "Hold "
+        },
+        {
+          "startMs": 145230,
+          "endMs": 145800,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "To sleep",
+      "startMs": 146750,
+      "endMs": 150880,
+      "words": [
+        {
+          "startMs": 146750,
+          "endMs": 147320,
+          "text": "To "
+        },
+        {
+          "startMs": 150190,
+          "endMs": 150880,
+          "text": "sleep"
+        }
+      ]
+    },
+    {
+      "text": "Hold me",
+      "startMs": 154190,
+      "endMs": 156800,
+      "words": [
+        {
+          "startMs": 154190,
+          "endMs": 154800,
+          "text": "Hold "
+        },
+        {
+          "startMs": 156230,
+          "endMs": 156800,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Lul me to sleep",
+      "startMs": 159750,
+      "endMs": 162800,
+      "words": [
+        {
+          "startMs": 159750,
+          "endMs": 160440,
+          "text": "Lul "
+        },
+        {
+          "startMs": 160510,
+          "endMs": 161060,
+          "text": "me "
+        },
+        {
+          "startMs": 161060,
+          "endMs": 161600,
+          "text": "to "
+        },
+        {
+          "startMs": 161790,
+          "endMs": 162800,
+          "text": "sleep"
+        }
+      ]
+    },
+    {
+      "text": "Hold me",
+      "startMs": 165390,
+      "endMs": 167640,
+      "words": [
+        {
+          "startMs": 165390,
+          "endMs": 166200,
+          "text": "Hold "
+        },
+        {
+          "startMs": 167070,
+          "endMs": 167640,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "To sleep",
+      "startMs": 169910,
+      "endMs": 172360,
+      "words": [
+        {
+          "startMs": 169910,
+          "endMs": 170480,
+          "text": "To "
+        },
+        {
+          "startMs": 171270,
+          "endMs": 172360,
+          "text": "sleep"
+        }
+      ]
+    },
+    {
+      "text": "Oh little lamb",
+      "startMs": 179710,
+      "endMs": 187880,
+      "words": [
+        {
+          "startMs": 179710,
+          "endMs": 180280,
+          "text": "Oh "
+        },
+        {
+          "startMs": 186190,
+          "endMs": 186760,
+          "text": "little "
+        },
+        {
+          "startMs": 187230,
+          "endMs": 187880,
+          "text": "lamb"
+        }
+      ]
+    },
+    {
+      "text": "Sleeping",
+      "startMs": 188670,
+      "endMs": 190800,
+      "words": [
+        {
+          "startMs": 188670,
+          "endMs": 190800,
+          "text": "Sleeping"
+        }
+      ]
+    },
+    {
+      "text": "Oh won't you come",
+      "startMs": 196990,
+      "endMs": 199360,
+      "words": [
+        {
+          "startMs": 196990,
+          "endMs": 197560,
+          "text": "Oh "
+        },
+        {
+          "startMs": 197560,
+          "endMs": 198180,
+          "text": "won't "
+        },
+        {
+          "startMs": 198180,
+          "endMs": 198720,
+          "text": "you "
+        },
+        {
+          "startMs": 198790,
+          "endMs": 199360,
+          "text": "come"
+        }
+      ]
+    },
+    {
+      "text": "Touch me",
+      "startMs": 199910,
+      "endMs": 202320,
+      "words": [
+        {
+          "startMs": 199910,
+          "endMs": 200960,
+          "text": "Touch "
+        },
+        {
+          "startMs": 201750,
+          "endMs": 202320,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "I stare a while",
+      "startMs": 205670,
+      "endMs": 208160,
+      "words": [
+        {
+          "startMs": 205670,
+          "endMs": 206240,
+          "text": "I "
+        },
+        {
+          "startMs": 206240,
+          "endMs": 206720,
+          "text": "stare "
+        },
+        {
+          "startMs": 206830,
+          "endMs": 207400,
+          "text": "a "
+        },
+        {
+          "startMs": 207590,
+          "endMs": 208160,
+          "text": "while"
+        }
+      ]
+    },
+    {
+      "text": "Stay for a while",
+      "startMs": 214270,
+      "endMs": 216760,
+      "words": [
+        {
+          "startMs": 214270,
+          "endMs": 214840,
+          "text": "Stay "
+        },
+        {
+          "startMs": 214840,
+          "endMs": 215280,
+          "text": "for "
+        },
+        {
+          "startMs": 215510,
+          "endMs": 216080,
+          "text": "a "
+        },
+        {
+          "startMs": 216190,
+          "endMs": 216760,
+          "text": "while"
+        }
+      ]
+    },
+    {
+      "text": "Til the early morning",
+      "startMs": 220510,
+      "endMs": 224480,
+      "words": [
+        {
+          "startMs": 220510,
+          "endMs": 221160,
+          "text": "Til "
+        },
+        {
+          "startMs": 221310,
+          "endMs": 221880,
+          "text": "the "
+        },
+        {
+          "startMs": 221910,
+          "endMs": 222640,
+          "text": "early "
+        },
+        {
+          "startMs": 223350,
+          "endMs": 224480,
+          "text": "morning"
+        }
+      ]
+    },
+    {
+      "text": "Lul me to sleep",
+      "startMs": 229190,
+      "endMs": 232240,
+      "words": [
+        {
+          "startMs": 229190,
+          "endMs": 229800,
+          "text": "Lul "
+        },
+        {
+          "startMs": 229870,
+          "endMs": 230440,
+          "text": "me "
+        },
+        {
+          "startMs": 230440,
+          "endMs": 230910,
+          "text": "to "
+        },
+        {
+          "startMs": 230910,
+          "endMs": 232240,
+          "text": "sleep"
+        }
+      ]
+    },
+    {
+      "text": "Hold me",
+      "startMs": 234990,
+      "endMs": 238320,
+      "words": [
+        {
+          "startMs": 234990,
+          "endMs": 235600,
+          "text": "Hold "
+        },
+        {
+          "startMs": 237750,
+          "endMs": 238320,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "To sleep",
+      "startMs": 239870,
+      "endMs": 242200,
+      "words": [
+        {
+          "startMs": 239870,
+          "endMs": 240440,
+          "text": "To "
+        },
+        {
+          "startMs": 240630,
+          "endMs": 242200,
+          "text": "sleep"
+        }
+      ]
+    },
+    {
+      "text": "Hold me",
+      "startMs": 246510,
+      "endMs": 248880,
+      "words": [
+        {
+          "startMs": 246510,
+          "endMs": 247320,
+          "text": "Hold "
+        },
+        {
+          "startMs": 248310,
+          "endMs": 248880,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Lul me to sleep",
+      "startMs": 252350,
+      "endMs": 255240,
+      "words": [
+        {
+          "startMs": 252350,
+          "endMs": 252960,
+          "text": "Lul "
+        },
+        {
+          "startMs": 253030,
+          "endMs": 253600,
+          "text": "me "
+        },
+        {
+          "startMs": 253790,
+          "endMs": 254360,
+          "text": "to "
+        },
+        {
+          "startMs": 254360,
+          "endMs": 255240,
+          "text": "sleep"
+        }
+      ]
+    },
+    {
+      "text": "Hold me",
+      "startMs": 258030,
+      "endMs": 260160,
+      "words": [
+        {
+          "startMs": 258030,
+          "endMs": 258720,
+          "text": "Hold "
+        },
+        {
+          "startMs": 259590,
+          "endMs": 260160,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "To sleep",
+      "startMs": 262470,
+      "endMs": 266800,
+      "words": [
+        {
+          "startMs": 262470,
+          "endMs": 263040,
+          "text": "To "
+        },
+        {
+          "startMs": 263790,
+          "endMs": 266800,
+          "text": "sleep"
+        }
+      ]
+    },
+    {
+      "startMs": 266800,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：突突了你",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：突突了你",
+          "startMs": 266800,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

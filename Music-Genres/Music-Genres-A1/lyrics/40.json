@@ -1,0 +1,1194 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 2520,
+      "text": "作曲：N2UtheHartlocker",
+      "words": [
+        {
+          "text": "作曲：N2UtheHartlocker",
+          "startMs": 0,
+          "endMs": 2520
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 2520,
+      "endMs": 5040,
+      "text": "作词：N2UtheHartlocker",
+      "words": [
+        {
+          "text": "作词：N2UtheHartlocker",
+          "startMs": 2520,
+          "endMs": 5040
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Everybody show your big mouth in the circle night",
+      "startMs": 5040,
+      "endMs": 8220,
+      "words": [
+        {
+          "startMs": 5040,
+          "endMs": 5600,
+          "text": "Everybody "
+        },
+        {
+          "startMs": 5600,
+          "endMs": 5760,
+          "text": "show "
+        },
+        {
+          "startMs": 5760,
+          "endMs": 5960,
+          "text": "your "
+        },
+        {
+          "startMs": 5960,
+          "endMs": 6280,
+          "text": "big "
+        },
+        {
+          "startMs": 6440,
+          "endMs": 6480,
+          "text": "mouth "
+        },
+        {
+          "startMs": 6600,
+          "endMs": 6800,
+          "text": "in "
+        },
+        {
+          "startMs": 6800,
+          "endMs": 6960,
+          "text": "the "
+        },
+        {
+          "startMs": 6960,
+          "endMs": 7280,
+          "text": "circle "
+        },
+        {
+          "startMs": 7400,
+          "endMs": 8220,
+          "text": "night"
+        }
+      ]
+    },
+    {
+      "text": "Don't break",
+      "startMs": 13760,
+      "endMs": 22060,
+      "words": [
+        {
+          "startMs": 13760,
+          "endMs": 20800,
+          "text": "Don't "
+        },
+        {
+          "startMs": 21520,
+          "endMs": 22060,
+          "text": "break"
+        }
+      ]
+    },
+    {
+      "text": "On the",
+      "startMs": 26960,
+      "endMs": 27760,
+      "words": [
+        {
+          "startMs": 26960,
+          "endMs": 27040,
+          "text": "On "
+        },
+        {
+          "startMs": 27040,
+          "endMs": 27760,
+          "text": "the"
+        }
+      ]
+    },
+    {
+      "text": "Block",
+      "startMs": 33600,
+      "endMs": 34400,
+      "words": [
+        {
+          "startMs": 33600,
+          "endMs": 34400,
+          "text": "Block"
+        }
+      ]
+    },
+    {
+      "text": "I'm",
+      "startMs": 38040,
+      "endMs": 38840,
+      "words": [
+        {
+          "startMs": 38040,
+          "endMs": 38840,
+          "text": "I'm"
+        }
+      ]
+    },
+    {
+      "text": "Gonna",
+      "startMs": 49600,
+      "endMs": 50400,
+      "words": [
+        {
+          "startMs": 49600,
+          "endMs": 50400,
+          "text": "Gonna"
+        }
+      ]
+    },
+    {
+      "text": "That's all I need to get on the floor",
+      "startMs": 54320,
+      "endMs": 57400,
+      "words": [
+        {
+          "startMs": 54320,
+          "endMs": 54680,
+          "text": "That's "
+        },
+        {
+          "startMs": 54680,
+          "endMs": 54840,
+          "text": "all "
+        },
+        {
+          "startMs": 54840,
+          "endMs": 55040,
+          "text": "I "
+        },
+        {
+          "startMs": 55040,
+          "endMs": 55240,
+          "text": "need "
+        },
+        {
+          "startMs": 55240,
+          "endMs": 55400,
+          "text": "to "
+        },
+        {
+          "startMs": 55400,
+          "endMs": 55520,
+          "text": "get "
+        },
+        {
+          "startMs": 55600,
+          "endMs": 55640,
+          "text": "on "
+        },
+        {
+          "startMs": 57080,
+          "endMs": 57160,
+          "text": "the "
+        },
+        {
+          "startMs": 57360,
+          "endMs": 57400,
+          "text": "floor"
+        }
+      ]
+    },
+    {
+      "text": "Don't understand and you know you want it fast",
+      "startMs": 57400,
+      "endMs": 59960,
+      "words": [
+        {
+          "startMs": 57400,
+          "endMs": 57840,
+          "text": "Don't "
+        },
+        {
+          "startMs": 58040,
+          "endMs": 58440,
+          "text": "understand "
+        },
+        {
+          "startMs": 58480,
+          "endMs": 58720,
+          "text": "and "
+        },
+        {
+          "startMs": 58720,
+          "endMs": 58880,
+          "text": "you "
+        },
+        {
+          "startMs": 58880,
+          "endMs": 59080,
+          "text": "know "
+        },
+        {
+          "startMs": 59080,
+          "endMs": 59240,
+          "text": "you "
+        },
+        {
+          "startMs": 59240,
+          "endMs": 59440,
+          "text": "want "
+        },
+        {
+          "startMs": 59440,
+          "endMs": 59640,
+          "text": "it "
+        },
+        {
+          "startMs": 59880,
+          "endMs": 59960,
+          "text": "fast"
+        }
+      ]
+    },
+    {
+      "text": "Everybody break your thought everybody show your back",
+      "startMs": 59960,
+      "endMs": 62800,
+      "words": [
+        {
+          "startMs": 59960,
+          "endMs": 60640,
+          "text": "Everybody "
+        },
+        {
+          "startMs": 60720,
+          "endMs": 60840,
+          "text": "break "
+        },
+        {
+          "startMs": 60840,
+          "endMs": 61040,
+          "text": "your "
+        },
+        {
+          "startMs": 61040,
+          "endMs": 61200,
+          "text": "thought "
+        },
+        {
+          "startMs": 61320,
+          "endMs": 62080,
+          "text": "everybody "
+        },
+        {
+          "startMs": 62080,
+          "endMs": 62240,
+          "text": "show "
+        },
+        {
+          "startMs": 62240,
+          "endMs": 62440,
+          "text": "your "
+        },
+        {
+          "startMs": 62440,
+          "endMs": 62800,
+          "text": "back"
+        }
+      ]
+    },
+    {
+      "text": "Lost in the circle man busting up into the strike",
+      "startMs": 62800,
+      "endMs": 65600,
+      "words": [
+        {
+          "startMs": 62800,
+          "endMs": 63160,
+          "text": "Lost "
+        },
+        {
+          "startMs": 63160,
+          "endMs": 63280,
+          "text": "in "
+        },
+        {
+          "startMs": 63280,
+          "endMs": 63440,
+          "text": "the "
+        },
+        {
+          "startMs": 63440,
+          "endMs": 63840,
+          "text": "circle "
+        },
+        {
+          "startMs": 63840,
+          "endMs": 64200,
+          "text": "man "
+        },
+        {
+          "startMs": 64200,
+          "endMs": 64520,
+          "text": "busting "
+        },
+        {
+          "startMs": 64520,
+          "endMs": 64920,
+          "text": "up "
+        },
+        {
+          "startMs": 64920,
+          "endMs": 65080,
+          "text": "into "
+        },
+        {
+          "startMs": 65080,
+          "endMs": 65200,
+          "text": "the "
+        },
+        {
+          "startMs": 65240,
+          "endMs": 65600,
+          "text": "strike"
+        }
+      ]
+    },
+    {
+      "text": "Project patty juicy j a ** with the flow",
+      "startMs": 65600,
+      "endMs": 68340,
+      "words": [
+        {
+          "startMs": 65600,
+          "endMs": 65880,
+          "text": "Project "
+        },
+        {
+          "startMs": 66000,
+          "endMs": 66240,
+          "text": "patty "
+        },
+        {
+          "startMs": 66360,
+          "endMs": 66560,
+          "text": "juicy "
+        },
+        {
+          "startMs": 66600,
+          "endMs": 66840,
+          "text": "j "
+        },
+        {
+          "startMs": 66840,
+          "endMs": 67040,
+          "text": "a "
+        },
+        {
+          "startMs": 67200,
+          "endMs": 67360,
+          "text": "** "
+        },
+        {
+          "startMs": 67360,
+          "endMs": 67520,
+          "text": "with "
+        },
+        {
+          "startMs": 67520,
+          "endMs": 67720,
+          "text": "the "
+        },
+        {
+          "startMs": 67760,
+          "endMs": 68340,
+          "text": "flow"
+        }
+      ]
+    },
+    {
+      "text": "Live in the booth run away",
+      "startMs": 68480,
+      "endMs": 70160,
+      "words": [
+        {
+          "startMs": 68480,
+          "endMs": 68760,
+          "text": "Live "
+        },
+        {
+          "startMs": 68760,
+          "endMs": 68960,
+          "text": "in "
+        },
+        {
+          "startMs": 68960,
+          "endMs": 69160,
+          "text": "the "
+        },
+        {
+          "startMs": 69160,
+          "endMs": 69440,
+          "text": "booth "
+        },
+        {
+          "startMs": 69440,
+          "endMs": 69840,
+          "text": "run "
+        },
+        {
+          "startMs": 69840,
+          "endMs": 70160,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "I done planted planting seeds in the motherfucking bank",
+      "startMs": 70160,
+      "endMs": 73200,
+      "words": [
+        {
+          "startMs": 70160,
+          "endMs": 70360,
+          "text": "I "
+        },
+        {
+          "startMs": 70360,
+          "endMs": 70840,
+          "text": "done "
+        },
+        {
+          "startMs": 70840,
+          "endMs": 70920,
+          "text": "planted "
+        },
+        {
+          "startMs": 70920,
+          "endMs": 71280,
+          "text": "planting "
+        },
+        {
+          "startMs": 71280,
+          "endMs": 71600,
+          "text": "seeds "
+        },
+        {
+          "startMs": 71600,
+          "endMs": 71800,
+          "text": "in "
+        },
+        {
+          "startMs": 71800,
+          "endMs": 71960,
+          "text": "the "
+        },
+        {
+          "startMs": 71960,
+          "endMs": 72680,
+          "text": "motherfucking "
+        },
+        {
+          "startMs": 72680,
+          "endMs": 73200,
+          "text": "bank"
+        }
+      ]
+    },
+    {
+      "text": "Hypnotized is the ** bet you don't wanna hate",
+      "startMs": 73200,
+      "endMs": 75760,
+      "words": [
+        {
+          "startMs": 73200,
+          "endMs": 73680,
+          "text": "Hypnotized "
+        },
+        {
+          "startMs": 73680,
+          "endMs": 73920,
+          "text": "is "
+        },
+        {
+          "startMs": 73920,
+          "endMs": 74120,
+          "text": "the "
+        },
+        {
+          "startMs": 74280,
+          "endMs": 74440,
+          "text": "** "
+        },
+        {
+          "startMs": 74440,
+          "endMs": 74600,
+          "text": "bet "
+        },
+        {
+          "startMs": 74600,
+          "endMs": 74800,
+          "text": "you "
+        },
+        {
+          "startMs": 74800,
+          "endMs": 75160,
+          "text": "don't "
+        },
+        {
+          "startMs": 75320,
+          "endMs": 75520,
+          "text": "wanna "
+        },
+        {
+          "startMs": 75520,
+          "endMs": 75760,
+          "text": "hate"
+        }
+      ]
+    },
+    {
+      "text": "I done seen **s make it I done seen **s spray",
+      "startMs": 75760,
+      "endMs": 78600,
+      "words": [
+        {
+          "startMs": 75760,
+          "endMs": 76000,
+          "text": "I "
+        },
+        {
+          "startMs": 76000,
+          "endMs": 76240,
+          "text": "done "
+        },
+        {
+          "startMs": 76240,
+          "endMs": 76520,
+          "text": "seen "
+        },
+        {
+          "startMs": 76720,
+          "endMs": 76920,
+          "text": "**s "
+        },
+        {
+          "startMs": 76920,
+          "endMs": 77080,
+          "text": "make "
+        },
+        {
+          "startMs": 77080,
+          "endMs": 77240,
+          "text": "it "
+        },
+        {
+          "startMs": 77240,
+          "endMs": 77440,
+          "text": "I "
+        },
+        {
+          "startMs": 77440,
+          "endMs": 77640,
+          "text": "done "
+        },
+        {
+          "startMs": 77640,
+          "endMs": 77960,
+          "text": "seen "
+        },
+        {
+          "startMs": 78120,
+          "endMs": 78240,
+          "text": "**s "
+        },
+        {
+          "startMs": 78360,
+          "endMs": 78600,
+          "text": "spray"
+        }
+      ]
+    },
+    {
+      "text": "Brothers hold the same box till its turn to grey",
+      "startMs": 78600,
+      "endMs": 81520,
+      "words": [
+        {
+          "startMs": 78600,
+          "endMs": 79040,
+          "text": "Brothers "
+        },
+        {
+          "startMs": 79040,
+          "endMs": 79200,
+          "text": "hold "
+        },
+        {
+          "startMs": 79200,
+          "endMs": 79400,
+          "text": "the "
+        },
+        {
+          "startMs": 79400,
+          "endMs": 79720,
+          "text": "same "
+        },
+        {
+          "startMs": 79720,
+          "endMs": 80000,
+          "text": "box "
+        },
+        {
+          "startMs": 80000,
+          "endMs": 80240,
+          "text": "till "
+        },
+        {
+          "startMs": 80240,
+          "endMs": 80480,
+          "text": "its "
+        },
+        {
+          "startMs": 80480,
+          "endMs": 80960,
+          "text": "turn "
+        },
+        {
+          "startMs": 80960,
+          "endMs": 81160,
+          "text": "to "
+        },
+        {
+          "startMs": 81160,
+          "endMs": 81520,
+          "text": "grey"
+        }
+      ]
+    },
+    {
+      "text": "Still all about the hustle watch it pop away",
+      "startMs": 81520,
+      "endMs": 84360,
+      "words": [
+        {
+          "startMs": 81520,
+          "endMs": 81880,
+          "text": "Still "
+        },
+        {
+          "startMs": 81880,
+          "endMs": 82040,
+          "text": "all "
+        },
+        {
+          "startMs": 82240,
+          "endMs": 82360,
+          "text": "about "
+        },
+        {
+          "startMs": 82360,
+          "endMs": 82560,
+          "text": "the "
+        },
+        {
+          "startMs": 82560,
+          "endMs": 82840,
+          "text": "hustle "
+        },
+        {
+          "startMs": 82920,
+          "endMs": 83080,
+          "text": "watch "
+        },
+        {
+          "startMs": 83080,
+          "endMs": 83280,
+          "text": "it "
+        },
+        {
+          "startMs": 83280,
+          "endMs": 83680,
+          "text": "pop "
+        },
+        {
+          "startMs": 83840,
+          "endMs": 84360,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "Throw a lesson in the box swallow watch the way",
+      "startMs": 84360,
+      "endMs": 87000,
+      "words": [
+        {
+          "startMs": 84360,
+          "endMs": 84520,
+          "text": "Throw "
+        },
+        {
+          "startMs": 84520,
+          "endMs": 84680,
+          "text": "a "
+        },
+        {
+          "startMs": 84680,
+          "endMs": 84920,
+          "text": "lesson "
+        },
+        {
+          "startMs": 84920,
+          "endMs": 85200,
+          "text": "in "
+        },
+        {
+          "startMs": 85200,
+          "endMs": 85400,
+          "text": "the "
+        },
+        {
+          "startMs": 85400,
+          "endMs": 85680,
+          "text": "box "
+        },
+        {
+          "startMs": 85680,
+          "endMs": 86040,
+          "text": "swallow "
+        },
+        {
+          "startMs": 86120,
+          "endMs": 86440,
+          "text": "watch "
+        },
+        {
+          "startMs": 86440,
+          "endMs": 86840,
+          "text": "the "
+        },
+        {
+          "startMs": 86840,
+          "endMs": 87000,
+          "text": "way"
+        }
+      ]
+    },
+    {
+      "text": "Back to the same spot cause this won't ever play",
+      "startMs": 87000,
+      "endMs": 91140,
+      "words": [
+        {
+          "startMs": 87000,
+          "endMs": 87520,
+          "text": "Back "
+        },
+        {
+          "startMs": 87520,
+          "endMs": 87640,
+          "text": "to "
+        },
+        {
+          "startMs": 87640,
+          "endMs": 87880,
+          "text": "the "
+        },
+        {
+          "startMs": 87880,
+          "endMs": 88200,
+          "text": "same "
+        },
+        {
+          "startMs": 88200,
+          "endMs": 88480,
+          "text": "spot "
+        },
+        {
+          "startMs": 88720,
+          "endMs": 88800,
+          "text": "cause "
+        },
+        {
+          "startMs": 88840,
+          "endMs": 89280,
+          "text": "this "
+        },
+        {
+          "startMs": 89280,
+          "endMs": 89640,
+          "text": "won't "
+        },
+        {
+          "startMs": 89640,
+          "endMs": 89960,
+          "text": "ever "
+        },
+        {
+          "startMs": 90320,
+          "endMs": 91140,
+          "text": "play"
+        }
+      ]
+    },
+    {
+      "text": "I'm about to get the money",
+      "startMs": 94800,
+      "endMs": 98380,
+      "words": [
+        {
+          "startMs": 94800,
+          "endMs": 95520,
+          "text": "I'm "
+        },
+        {
+          "startMs": 96040,
+          "endMs": 96080,
+          "text": "about "
+        },
+        {
+          "startMs": 96080,
+          "endMs": 96120,
+          "text": "to "
+        },
+        {
+          "startMs": 97120,
+          "endMs": 97160,
+          "text": "get "
+        },
+        {
+          "startMs": 97160,
+          "endMs": 97360,
+          "text": "the "
+        },
+        {
+          "startMs": 97840,
+          "endMs": 98380,
+          "text": "money"
+        }
+      ]
+    },
+    {
+      "text": "I'm about to dance I'm about to dance",
+      "startMs": 102360,
+      "endMs": 103520,
+      "words": [
+        {
+          "startMs": 102360,
+          "endMs": 102600,
+          "text": "I'm "
+        },
+        {
+          "startMs": 102760,
+          "endMs": 102800,
+          "text": "about "
+        },
+        {
+          "startMs": 102880,
+          "endMs": 102920,
+          "text": "to "
+        },
+        {
+          "startMs": 103040,
+          "endMs": 103080,
+          "text": "dance "
+        },
+        {
+          "startMs": 103080,
+          "endMs": 103200,
+          "text": "I'm "
+        },
+        {
+          "startMs": 103240,
+          "endMs": 103280,
+          "text": "about "
+        },
+        {
+          "startMs": 103280,
+          "endMs": 103320,
+          "text": "to "
+        },
+        {
+          "startMs": 103480,
+          "endMs": 103520,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance I'm gonna dance",
+      "startMs": 103520,
+      "endMs": 104520,
+      "words": [
+        {
+          "startMs": 103520,
+          "endMs": 103680,
+          "text": "I'm "
+        },
+        {
+          "startMs": 103720,
+          "endMs": 103760,
+          "text": "gonna "
+        },
+        {
+          "startMs": 103840,
+          "endMs": 103880,
+          "text": "dance "
+        },
+        {
+          "startMs": 103920,
+          "endMs": 104040,
+          "text": "I'm "
+        },
+        {
+          "startMs": 104320,
+          "endMs": 104360,
+          "text": "gonna "
+        },
+        {
+          "startMs": 104480,
+          "endMs": 104520,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance I'm gonna dance",
+      "startMs": 104520,
+      "endMs": 106040,
+      "words": [
+        {
+          "startMs": 104520,
+          "endMs": 104720,
+          "text": "I'm "
+        },
+        {
+          "startMs": 104760,
+          "endMs": 104800,
+          "text": "gonna "
+        },
+        {
+          "startMs": 104880,
+          "endMs": 104920,
+          "text": "dance "
+        },
+        {
+          "startMs": 105000,
+          "endMs": 105680,
+          "text": "I'm "
+        },
+        {
+          "startMs": 105720,
+          "endMs": 105760,
+          "text": "gonna "
+        },
+        {
+          "startMs": 106000,
+          "endMs": 106040,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance I'm gonna dance",
+      "startMs": 106040,
+      "endMs": 107040,
+      "words": [
+        {
+          "startMs": 106040,
+          "endMs": 106160,
+          "text": "I'm "
+        },
+        {
+          "startMs": 106440,
+          "endMs": 106480,
+          "text": "gonna "
+        },
+        {
+          "startMs": 106600,
+          "endMs": 106680,
+          "text": "dance "
+        },
+        {
+          "startMs": 106680,
+          "endMs": 106800,
+          "text": "I'm "
+        },
+        {
+          "startMs": 106840,
+          "endMs": 106880,
+          "text": "gonna "
+        },
+        {
+          "startMs": 107000,
+          "endMs": 107040,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance",
+      "startMs": 107040,
+      "endMs": 108040,
+      "words": [
+        {
+          "startMs": 107040,
+          "endMs": 107240,
+          "text": "I'm "
+        },
+        {
+          "startMs": 107520,
+          "endMs": 107560,
+          "text": "gonna "
+        },
+        {
+          "startMs": 107720,
+          "endMs": 108040,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance",
+      "startMs": 108040,
+      "endMs": 109000,
+      "words": [
+        {
+          "startMs": 108040,
+          "endMs": 108320,
+          "text": "I'm "
+        },
+        {
+          "startMs": 108520,
+          "endMs": 108560,
+          "text": "gonna "
+        },
+        {
+          "startMs": 108880,
+          "endMs": 109000,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance",
+      "startMs": 109000,
+      "endMs": 109560,
+      "words": [
+        {
+          "startMs": 109000,
+          "endMs": 109360,
+          "text": "I'm "
+        },
+        {
+          "startMs": 109440,
+          "endMs": 109480,
+          "text": "gonna "
+        },
+        {
+          "startMs": 109520,
+          "endMs": 109560,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance",
+      "startMs": 109560,
+      "endMs": 110700,
+      "words": [
+        {
+          "startMs": 109560,
+          "endMs": 109720,
+          "text": "I'm "
+        },
+        {
+          "startMs": 109920,
+          "endMs": 109960,
+          "text": "gonna "
+        },
+        {
+          "startMs": 110160,
+          "endMs": 110700,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance",
+      "startMs": 110920,
+      "endMs": 111600,
+      "words": [
+        {
+          "startMs": 110920,
+          "endMs": 111160,
+          "text": "I'm "
+        },
+        {
+          "startMs": 111360,
+          "endMs": 111400,
+          "text": "gonna "
+        },
+        {
+          "startMs": 111560,
+          "endMs": 111600,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna dance I'm gonna dance",
+      "startMs": 111600,
+      "endMs": 113580,
+      "words": [
+        {
+          "startMs": 111600,
+          "endMs": 111760,
+          "text": "I'm "
+        },
+        {
+          "startMs": 112040,
+          "endMs": 112080,
+          "text": "gonna "
+        },
+        {
+          "startMs": 112280,
+          "endMs": 112320,
+          "text": "dance "
+        },
+        {
+          "startMs": 112360,
+          "endMs": 112800,
+          "text": "I'm "
+        },
+        {
+          "startMs": 112840,
+          "endMs": 112880,
+          "text": "gonna "
+        },
+        {
+          "startMs": 113040,
+          "endMs": 113580,
+          "text": "dance"
+        }
+      ]
+    },
+    {
+      "startMs": 113580,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：111",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：111",
+          "startMs": 113580,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Клинкевич Михаил Сергеевич, Заитов Али Арсенович",
+      "words": [
+        {
+          "text": "作曲：Клинкевич Михаил Сергеевич, Заитов Али Арсенович",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Help me I am so lonely",
+      "startMs": 0,
+      "endMs": 5360,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 440,
+          "text": "Help "
+        },
+        {
+          "startMs": 640,
+          "endMs": 1030,
+          "text": "me "
+        },
+        {
+          "startMs": 2000,
+          "endMs": 2390,
+          "text": "I "
+        },
+        {
+          "startMs": 2440,
+          "endMs": 2830,
+          "text": "am "
+        },
+        {
+          "startMs": 2840,
+          "endMs": 3230,
+          "text": "so "
+        },
+        {
+          "startMs": 3280,
+          "endMs": 5360,
+          "text": "lonely"
+        }
+      ]
+    },
+    {
+      "text": "I'm falling down",
+      "startMs": 5360,
+      "endMs": 8720,
+      "words": [
+        {
+          "startMs": 5360,
+          "endMs": 6060,
+          "text": "I'm "
+        },
+        {
+          "startMs": 6060,
+          "endMs": 6750,
+          "text": "falling "
+        },
+        {
+          "startMs": 6760,
+          "endMs": 8720,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "When you're not around",
+      "startMs": 8720,
+      "endMs": 12270,
+      "words": [
+        {
+          "startMs": 8720,
+          "endMs": 9100,
+          "text": "When "
+        },
+        {
+          "startMs": 9100,
+          "endMs": 9460,
+          "text": "you're "
+        },
+        {
+          "startMs": 9460,
+          "endMs": 9790,
+          "text": "not "
+        },
+        {
+          "startMs": 9880,
+          "endMs": 12270,
+          "text": "around"
+        }
+      ]
+    },
+    {
+      "text": "Help me I am so lonely",
+      "startMs": 13880,
+      "endMs": 19400,
+      "words": [
+        {
+          "startMs": 13880,
+          "endMs": 14270,
+          "text": "Help "
+        },
+        {
+          "startMs": 14600,
+          "endMs": 14990,
+          "text": "me "
+        },
+        {
+          "startMs": 15960,
+          "endMs": 16350,
+          "text": "I "
+        },
+        {
+          "startMs": 16400,
+          "endMs": 16790,
+          "text": "am "
+        },
+        {
+          "startMs": 16800,
+          "endMs": 17190,
+          "text": "so "
+        },
+        {
+          "startMs": 17240,
+          "endMs": 19400,
+          "text": "lonely"
+        }
+      ]
+    },
+    {
+      "text": "I'm falling down",
+      "startMs": 19400,
+      "endMs": 22680,
+      "words": [
+        {
+          "startMs": 19400,
+          "endMs": 20020,
+          "text": "I'm "
+        },
+        {
+          "startMs": 20020,
+          "endMs": 20710,
+          "text": "falling "
+        },
+        {
+          "startMs": 20720,
+          "endMs": 22680,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "When you're not around",
+      "startMs": 22680,
+      "endMs": 26230,
+      "words": [
+        {
+          "startMs": 22680,
+          "endMs": 23060,
+          "text": "When "
+        },
+        {
+          "startMs": 23060,
+          "endMs": 23400,
+          "text": "you're "
+        },
+        {
+          "startMs": 23400,
+          "endMs": 23750,
+          "text": "not "
+        },
+        {
+          "startMs": 23840,
+          "endMs": 26230,
+          "text": "around"
+        }
+      ]
+    },
+    {
+      "text": "Help me I am so lonely",
+      "startMs": 41680,
+      "endMs": 47320,
+      "words": [
+        {
+          "startMs": 41680,
+          "endMs": 42070,
+          "text": "Help "
+        },
+        {
+          "startMs": 42520,
+          "endMs": 42910,
+          "text": "me "
+        },
+        {
+          "startMs": 43840,
+          "endMs": 44230,
+          "text": "I "
+        },
+        {
+          "startMs": 44320,
+          "endMs": 44710,
+          "text": "am "
+        },
+        {
+          "startMs": 44760,
+          "endMs": 45150,
+          "text": "so "
+        },
+        {
+          "startMs": 45150,
+          "endMs": 47320,
+          "text": "lonely"
+        }
+      ]
+    },
+    {
+      "text": "I'm falling down",
+      "startMs": 47320,
+      "endMs": 50600,
+      "words": [
+        {
+          "startMs": 47320,
+          "endMs": 47900,
+          "text": "I'm "
+        },
+        {
+          "startMs": 47900,
+          "endMs": 48630,
+          "text": "falling "
+        },
+        {
+          "startMs": 48630,
+          "endMs": 50600,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "But you're not around",
+      "startMs": 50600,
+      "endMs": 54150,
+      "words": [
+        {
+          "startMs": 50600,
+          "endMs": 50980,
+          "text": "But "
+        },
+        {
+          "startMs": 50980,
+          "endMs": 51320,
+          "text": "you're "
+        },
+        {
+          "startMs": 51320,
+          "endMs": 51670,
+          "text": "not "
+        },
+        {
+          "startMs": 51760,
+          "endMs": 54150,
+          "text": "around"
+        }
+      ]
+    },
+    {
+      "text": "Help me I am so lonely",
+      "startMs": 55640,
+      "endMs": 61280,
+      "words": [
+        {
+          "startMs": 55640,
+          "endMs": 56030,
+          "text": "Help "
+        },
+        {
+          "startMs": 56480,
+          "endMs": 56870,
+          "text": "me "
+        },
+        {
+          "startMs": 57840,
+          "endMs": 58230,
+          "text": "I "
+        },
+        {
+          "startMs": 58240,
+          "endMs": 58630,
+          "text": "am "
+        },
+        {
+          "startMs": 58640,
+          "endMs": 59030,
+          "text": "so "
+        },
+        {
+          "startMs": 59080,
+          "endMs": 61280,
+          "text": "lonely"
+        }
+      ]
+    },
+    {
+      "text": "I'm falling down",
+      "startMs": 61280,
+      "endMs": 64560,
+      "words": [
+        {
+          "startMs": 61280,
+          "endMs": 61900,
+          "text": "I'm "
+        },
+        {
+          "startMs": 61900,
+          "endMs": 62590,
+          "text": "falling "
+        },
+        {
+          "startMs": 62600,
+          "endMs": 64560,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "When you're not around",
+      "startMs": 64560,
+      "endMs": 68070,
+      "words": [
+        {
+          "startMs": 64560,
+          "endMs": 64940,
+          "text": "When "
+        },
+        {
+          "startMs": 64940,
+          "endMs": 65260,
+          "text": "you're "
+        },
+        {
+          "startMs": 65260,
+          "endMs": 65630,
+          "text": "not "
+        },
+        {
+          "startMs": 65680,
+          "endMs": 68070,
+          "text": "around"
+        }
+      ]
+    },
+    {
+      "text": "Help help",
+      "startMs": 81920,
+      "endMs": 86030,
+      "words": [
+        {
+          "startMs": 81920,
+          "endMs": 82310,
+          "text": "Help "
+        },
+        {
+          "startMs": 83640,
+          "endMs": 86030,
+          "text": "help"
+        }
+      ]
+    },
+    {
+      "text": "Oh",
+      "startMs": 86680,
+      "endMs": 88000,
+      "words": [
+        {
+          "startMs": 86680,
+          "endMs": 88000,
+          "text": "Oh"
+        }
+      ]
+    },
+    {
+      "text": "Tell me how long",
+      "startMs": 88000,
+      "endMs": 95550,
+      "words": [
+        {
+          "startMs": 88000,
+          "endMs": 90030,
+          "text": "Tell "
+        },
+        {
+          "startMs": 90080,
+          "endMs": 90470,
+          "text": "me "
+        },
+        {
+          "startMs": 90600,
+          "endMs": 90990,
+          "text": "how "
+        },
+        {
+          "startMs": 93160,
+          "endMs": 95550,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "startMs": 95550,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：山崎、青木",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：山崎、青木",
+          "startMs": 95550,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

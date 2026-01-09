@@ -1,0 +1,1075 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Myla Rosenfeld,Simon Nathan Rosenfeld,Yazid Richi",
+      "words": [
+        {
+          "text": "作曲：Myla Rosenfeld,Simon Nathan Rosenfeld,Yazid Richi",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Ah ah ah ah ah ah ah ah",
+      "startMs": 0,
+      "endMs": 12320,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 980,
+          "text": "Ah "
+        },
+        {
+          "startMs": 980,
+          "endMs": 2490,
+          "text": "ah "
+        },
+        {
+          "startMs": 2490,
+          "endMs": 4200,
+          "text": "ah "
+        },
+        {
+          "startMs": 4200,
+          "endMs": 6540,
+          "text": "ah "
+        },
+        {
+          "startMs": 6540,
+          "endMs": 7550,
+          "text": "ah "
+        },
+        {
+          "startMs": 7550,
+          "endMs": 9070,
+          "text": "ah "
+        },
+        {
+          "startMs": 9070,
+          "endMs": 10640,
+          "text": "ah "
+        },
+        {
+          "startMs": 10640,
+          "endMs": 12320,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "Broke my self-esteem",
+      "startMs": 12660,
+      "endMs": 17380,
+      "words": [
+        {
+          "startMs": 12660,
+          "endMs": 13130,
+          "text": "Broke "
+        },
+        {
+          "startMs": 13580,
+          "endMs": 13930,
+          "text": "my "
+        },
+        {
+          "startMs": 14260,
+          "endMs": 17380,
+          "text": "self-esteem"
+        }
+      ]
+    },
+    {
+      "text": "To let you back in",
+      "startMs": 17380,
+      "endMs": 19260,
+      "words": [
+        {
+          "startMs": 17380,
+          "endMs": 17640,
+          "text": "To "
+        },
+        {
+          "startMs": 17640,
+          "endMs": 17840,
+          "text": "let "
+        },
+        {
+          "startMs": 17840,
+          "endMs": 18080,
+          "text": "you "
+        },
+        {
+          "startMs": 18080,
+          "endMs": 18370,
+          "text": "back "
+        },
+        {
+          "startMs": 18460,
+          "endMs": 19260,
+          "text": "in"
+        }
+      ]
+    },
+    {
+      "text": "Put myself in pieces",
+      "startMs": 19260,
+      "endMs": 23860,
+      "words": [
+        {
+          "startMs": 19260,
+          "endMs": 19610,
+          "text": "Put "
+        },
+        {
+          "startMs": 20060,
+          "endMs": 21250,
+          "text": "myself "
+        },
+        {
+          "startMs": 21700,
+          "endMs": 22050,
+          "text": "in "
+        },
+        {
+          "startMs": 22500,
+          "endMs": 23860,
+          "text": "pieces"
+        }
+      ]
+    },
+    {
+      "text": "Could you imagine",
+      "startMs": 23860,
+      "endMs": 25700,
+      "words": [
+        {
+          "startMs": 23860,
+          "endMs": 24140,
+          "text": "Could "
+        },
+        {
+          "startMs": 24140,
+          "endMs": 24410,
+          "text": "you "
+        },
+        {
+          "startMs": 24410,
+          "endMs": 25700,
+          "text": "imagine"
+        }
+      ]
+    },
+    {
+      "text": "How could you just leave me",
+      "startMs": 25700,
+      "endMs": 28900,
+      "words": [
+        {
+          "startMs": 25700,
+          "endMs": 26050,
+          "text": "How "
+        },
+        {
+          "startMs": 26060,
+          "endMs": 26410,
+          "text": "could "
+        },
+        {
+          "startMs": 26540,
+          "endMs": 26890,
+          "text": "you "
+        },
+        {
+          "startMs": 26900,
+          "endMs": 27250,
+          "text": "just "
+        },
+        {
+          "startMs": 27340,
+          "endMs": 27690,
+          "text": "leave "
+        },
+        {
+          "startMs": 28140,
+          "endMs": 28900,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Leave me with our memories",
+      "startMs": 28900,
+      "endMs": 32180,
+      "words": [
+        {
+          "startMs": 28900,
+          "endMs": 29250,
+          "text": "Leave "
+        },
+        {
+          "startMs": 29300,
+          "endMs": 29650,
+          "text": "me "
+        },
+        {
+          "startMs": 29820,
+          "endMs": 30160,
+          "text": "with "
+        },
+        {
+          "startMs": 30160,
+          "endMs": 30490,
+          "text": "our "
+        },
+        {
+          "startMs": 30500,
+          "endMs": 32180,
+          "text": "memories"
+        }
+      ]
+    },
+    {
+      "text": "I can't help but wonder why",
+      "startMs": 32180,
+      "endMs": 37580,
+      "words": [
+        {
+          "startMs": 32180,
+          "endMs": 32530,
+          "text": "I "
+        },
+        {
+          "startMs": 32540,
+          "endMs": 33000,
+          "text": "can't "
+        },
+        {
+          "startMs": 33000,
+          "endMs": 33330,
+          "text": "help "
+        },
+        {
+          "startMs": 33420,
+          "endMs": 33770,
+          "text": "but "
+        },
+        {
+          "startMs": 33770,
+          "endMs": 34410,
+          "text": "wonder "
+        },
+        {
+          "startMs": 35340,
+          "endMs": 37580,
+          "text": "why"
+        }
+      ]
+    },
+    {
+      "text": "You broke my heart ah ah ah",
+      "startMs": 37580,
+      "endMs": 44100,
+      "words": [
+        {
+          "startMs": 37580,
+          "endMs": 37910,
+          "text": "You "
+        },
+        {
+          "startMs": 37910,
+          "endMs": 38210,
+          "text": "broke "
+        },
+        {
+          "startMs": 38260,
+          "endMs": 38610,
+          "text": "my "
+        },
+        {
+          "startMs": 38610,
+          "endMs": 39680,
+          "text": "heart "
+        },
+        {
+          "startMs": 39680,
+          "endMs": 41270,
+          "text": "ah "
+        },
+        {
+          "startMs": 41270,
+          "endMs": 43000,
+          "text": "ah "
+        },
+        {
+          "startMs": 43000,
+          "endMs": 44100,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "You broke my heart ah ah ah",
+      "startMs": 44100,
+      "endMs": 51540,
+      "words": [
+        {
+          "startMs": 44100,
+          "endMs": 44410,
+          "text": "You "
+        },
+        {
+          "startMs": 44410,
+          "endMs": 44730,
+          "text": "broke "
+        },
+        {
+          "startMs": 44740,
+          "endMs": 45090,
+          "text": "my "
+        },
+        {
+          "startMs": 45090,
+          "endMs": 46090,
+          "text": "heart "
+        },
+        {
+          "startMs": 46090,
+          "endMs": 47860,
+          "text": "ah "
+        },
+        {
+          "startMs": 47860,
+          "endMs": 49480,
+          "text": "ah "
+        },
+        {
+          "startMs": 49480,
+          "endMs": 51540,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "Used to be your favorite bad bxxxh",
+      "startMs": 51540,
+      "endMs": 54850,
+      "words": [
+        {
+          "startMs": 51540,
+          "endMs": 51930,
+          "text": "Used "
+        },
+        {
+          "startMs": 51940,
+          "endMs": 52220,
+          "text": "to "
+        },
+        {
+          "startMs": 52220,
+          "endMs": 52490,
+          "text": "be "
+        },
+        {
+          "startMs": 53300,
+          "endMs": 53630,
+          "text": "your "
+        },
+        {
+          "startMs": 53630,
+          "endMs": 54010,
+          "text": "favorite "
+        },
+        {
+          "startMs": 54010,
+          "endMs": 54340,
+          "text": "bad "
+        },
+        {
+          "startMs": 54340,
+          "endMs": 54850,
+          "text": "bxxxh"
+        }
+      ]
+    },
+    {
+      "text": "Used to feel your hands on my skin",
+      "startMs": 54850,
+      "endMs": 58060,
+      "words": [
+        {
+          "startMs": 54850,
+          "endMs": 55200,
+          "text": "Used "
+        },
+        {
+          "startMs": 55200,
+          "endMs": 55480,
+          "text": "to "
+        },
+        {
+          "startMs": 55480,
+          "endMs": 55770,
+          "text": "feel "
+        },
+        {
+          "startMs": 56620,
+          "endMs": 56950,
+          "text": "your "
+        },
+        {
+          "startMs": 56950,
+          "endMs": 57100,
+          "text": "hands "
+        },
+        {
+          "startMs": 57100,
+          "endMs": 57320,
+          "text": "on "
+        },
+        {
+          "startMs": 57320,
+          "endMs": 57610,
+          "text": "my "
+        },
+        {
+          "startMs": 57610,
+          "endMs": 58060,
+          "text": "skin"
+        }
+      ]
+    },
+    {
+      "text": "Used to need your body on mine",
+      "startMs": 58060,
+      "endMs": 61420,
+      "words": [
+        {
+          "startMs": 58060,
+          "endMs": 58440,
+          "text": "Used "
+        },
+        {
+          "startMs": 58440,
+          "endMs": 58700,
+          "text": "to "
+        },
+        {
+          "startMs": 58700,
+          "endMs": 58970,
+          "text": "need "
+        },
+        {
+          "startMs": 59860,
+          "endMs": 60190,
+          "text": "your "
+        },
+        {
+          "startMs": 60190,
+          "endMs": 60480,
+          "text": "body "
+        },
+        {
+          "startMs": 60480,
+          "endMs": 60810,
+          "text": "on "
+        },
+        {
+          "startMs": 60820,
+          "endMs": 61420,
+          "text": "mine"
+        }
+      ]
+    },
+    {
+      "text": "'Cause you were all mine",
+      "startMs": 61420,
+      "endMs": 62890,
+      "words": [
+        {
+          "startMs": 61420,
+          "endMs": 61780,
+          "text": "'Cause "
+        },
+        {
+          "startMs": 61780,
+          "endMs": 61980,
+          "text": "you "
+        },
+        {
+          "startMs": 61980,
+          "endMs": 62180,
+          "text": "were "
+        },
+        {
+          "startMs": 62180,
+          "endMs": 62450,
+          "text": "all "
+        },
+        {
+          "startMs": 62460,
+          "endMs": 62890,
+          "text": "mine"
+        }
+      ]
+    },
+    {
+      "text": "Hit me on my phone line",
+      "startMs": 62890,
+      "endMs": 64700,
+      "words": [
+        {
+          "startMs": 62890,
+          "endMs": 63140,
+          "text": "Hit "
+        },
+        {
+          "startMs": 63140,
+          "endMs": 63360,
+          "text": "me "
+        },
+        {
+          "startMs": 63360,
+          "endMs": 63580,
+          "text": "on "
+        },
+        {
+          "startMs": 63580,
+          "endMs": 63830,
+          "text": "my "
+        },
+        {
+          "startMs": 63830,
+          "endMs": 64090,
+          "text": "phone "
+        },
+        {
+          "startMs": 64090,
+          "endMs": 64700,
+          "text": "line"
+        }
+      ]
+    },
+    {
+      "text": "This ain't the first time I've been going crazy",
+      "startMs": 64700,
+      "endMs": 67900,
+      "words": [
+        {
+          "startMs": 64700,
+          "endMs": 65030,
+          "text": "This "
+        },
+        {
+          "startMs": 65030,
+          "endMs": 65140,
+          "text": "ain't "
+        },
+        {
+          "startMs": 65140,
+          "endMs": 65380,
+          "text": "the "
+        },
+        {
+          "startMs": 65380,
+          "endMs": 65690,
+          "text": "first "
+        },
+        {
+          "startMs": 65740,
+          "endMs": 66090,
+          "text": "time "
+        },
+        {
+          "startMs": 66100,
+          "endMs": 66380,
+          "text": "I've "
+        },
+        {
+          "startMs": 66380,
+          "endMs": 66580,
+          "text": "been "
+        },
+        {
+          "startMs": 66580,
+          "endMs": 66850,
+          "text": "going "
+        },
+        {
+          "startMs": 66850,
+          "endMs": 67900,
+          "text": "crazy"
+        }
+      ]
+    },
+    {
+      "text": "This is the last time you gonna call me baby",
+      "startMs": 67900,
+      "endMs": 70620,
+      "words": [
+        {
+          "startMs": 67900,
+          "endMs": 68200,
+          "text": "This "
+        },
+        {
+          "startMs": 68200,
+          "endMs": 68420,
+          "text": "is "
+        },
+        {
+          "startMs": 68420,
+          "endMs": 68620,
+          "text": "the "
+        },
+        {
+          "startMs": 68620,
+          "endMs": 68890,
+          "text": "last "
+        },
+        {
+          "startMs": 68940,
+          "endMs": 69290,
+          "text": "time "
+        },
+        {
+          "startMs": 69340,
+          "endMs": 69620,
+          "text": "you "
+        },
+        {
+          "startMs": 69620,
+          "endMs": 69890,
+          "text": "gonna "
+        },
+        {
+          "startMs": 69890,
+          "endMs": 70020,
+          "text": "call "
+        },
+        {
+          "startMs": 70020,
+          "endMs": 70270,
+          "text": "me "
+        },
+        {
+          "startMs": 70270,
+          "endMs": 70620,
+          "text": "baby"
+        }
+      ]
+    },
+    {
+      "text": "This is a deadline I'm done playing easy",
+      "startMs": 71140,
+      "endMs": 74380,
+      "words": [
+        {
+          "startMs": 71140,
+          "endMs": 71440,
+          "text": "This "
+        },
+        {
+          "startMs": 71440,
+          "endMs": 71660,
+          "text": "is "
+        },
+        {
+          "startMs": 71660,
+          "endMs": 71910,
+          "text": "a "
+        },
+        {
+          "startMs": 71910,
+          "endMs": 72570,
+          "text": "deadline "
+        },
+        {
+          "startMs": 72570,
+          "endMs": 72900,
+          "text": "I'm "
+        },
+        {
+          "startMs": 72900,
+          "endMs": 73100,
+          "text": "done "
+        },
+        {
+          "startMs": 73100,
+          "endMs": 73540,
+          "text": "playing "
+        },
+        {
+          "startMs": 73540,
+          "endMs": 74380,
+          "text": "easy"
+        }
+      ]
+    },
+    {
+      "text": "You're gonna wish that you never ever met me",
+      "startMs": 74380,
+      "endMs": 77860,
+      "words": [
+        {
+          "startMs": 74380,
+          "endMs": 74660,
+          "text": "You're "
+        },
+        {
+          "startMs": 74660,
+          "endMs": 74930,
+          "text": "gonna "
+        },
+        {
+          "startMs": 74980,
+          "endMs": 75410,
+          "text": "wish "
+        },
+        {
+          "startMs": 75420,
+          "endMs": 75680,
+          "text": "that "
+        },
+        {
+          "startMs": 75680,
+          "endMs": 75880,
+          "text": "you "
+        },
+        {
+          "startMs": 75880,
+          "endMs": 76170,
+          "text": "never "
+        },
+        {
+          "startMs": 76220,
+          "endMs": 76610,
+          "text": "ever "
+        },
+        {
+          "startMs": 76610,
+          "endMs": 77010,
+          "text": "met "
+        },
+        {
+          "startMs": 77020,
+          "endMs": 77860,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "You pulled a knife, still I survive",
+      "startMs": 77860,
+      "endMs": 84380,
+      "words": [
+        {
+          "startMs": 77860,
+          "endMs": 78210,
+          "text": "You "
+        },
+        {
+          "startMs": 78620,
+          "endMs": 79050,
+          "text": "pulled "
+        },
+        {
+          "startMs": 79500,
+          "endMs": 79850,
+          "text": "a "
+        },
+        {
+          "startMs": 80140,
+          "endMs": 80610,
+          "text": "knife, "
+        },
+        {
+          "startMs": 81060,
+          "endMs": 81410,
+          "text": "still "
+        },
+        {
+          "startMs": 81860,
+          "endMs": 82210,
+          "text": "I "
+        },
+        {
+          "startMs": 82660,
+          "endMs": 84380,
+          "text": "survive"
+        }
+      ]
+    },
+    {
+      "text": "I wonder why why",
+      "startMs": 84380,
+      "endMs": 89300,
+      "words": [
+        {
+          "startMs": 84380,
+          "endMs": 84730,
+          "text": "I "
+        },
+        {
+          "startMs": 85020,
+          "endMs": 85530,
+          "text": "wonder "
+        },
+        {
+          "startMs": 88300,
+          "endMs": 88570,
+          "text": "why "
+        },
+        {
+          "startMs": 88570,
+          "endMs": 89300,
+          "text": "why"
+        }
+      ]
+    },
+    {
+      "text": "You broke my heart ah ah ah",
+      "startMs": 89300,
+      "endMs": 95730,
+      "words": [
+        {
+          "startMs": 89300,
+          "endMs": 89630,
+          "text": "You "
+        },
+        {
+          "startMs": 89630,
+          "endMs": 89970,
+          "text": "broke "
+        },
+        {
+          "startMs": 89980,
+          "endMs": 90330,
+          "text": "my "
+        },
+        {
+          "startMs": 90330,
+          "endMs": 91500,
+          "text": "heart "
+        },
+        {
+          "startMs": 91500,
+          "endMs": 93080,
+          "text": "ah "
+        },
+        {
+          "startMs": 93080,
+          "endMs": 94710,
+          "text": "ah "
+        },
+        {
+          "startMs": 94710,
+          "endMs": 95730,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "You broke my heart ah ah ah",
+      "startMs": 95780,
+      "endMs": 103260,
+      "words": [
+        {
+          "startMs": 95780,
+          "endMs": 96130,
+          "text": "You "
+        },
+        {
+          "startMs": 96130,
+          "endMs": 96450,
+          "text": "broke "
+        },
+        {
+          "startMs": 96460,
+          "endMs": 96810,
+          "text": "my "
+        },
+        {
+          "startMs": 96810,
+          "endMs": 97870,
+          "text": "heart "
+        },
+        {
+          "startMs": 97870,
+          "endMs": 99490,
+          "text": "ah "
+        },
+        {
+          "startMs": 99490,
+          "endMs": 101340,
+          "text": "ah "
+        },
+        {
+          "startMs": 101340,
+          "endMs": 103260,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "Heart ah ah ah",
+      "startMs": 103260,
+      "endMs": 108740,
+      "words": [
+        {
+          "startMs": 103260,
+          "endMs": 104300,
+          "text": "Heart "
+        },
+        {
+          "startMs": 104300,
+          "endMs": 106010,
+          "text": "ah "
+        },
+        {
+          "startMs": 106010,
+          "endMs": 107550,
+          "text": "ah "
+        },
+        {
+          "startMs": 107550,
+          "endMs": 108740,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "You broke my heart ah",
+      "startMs": 108740,
+      "endMs": 111820,
+      "words": [
+        {
+          "startMs": 108740,
+          "endMs": 109070,
+          "text": "You "
+        },
+        {
+          "startMs": 109070,
+          "endMs": 109400,
+          "text": "broke "
+        },
+        {
+          "startMs": 109400,
+          "endMs": 109730,
+          "text": "my "
+        },
+        {
+          "startMs": 109730,
+          "endMs": 110170,
+          "text": "heart "
+        },
+        {
+          "startMs": 110380,
+          "endMs": 111820,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "Why'd you break my heart ah",
+      "startMs": 111820,
+      "endMs": 115020,
+      "words": [
+        {
+          "startMs": 111820,
+          "endMs": 112060,
+          "text": "Why'd "
+        },
+        {
+          "startMs": 112060,
+          "endMs": 112310,
+          "text": "you "
+        },
+        {
+          "startMs": 112310,
+          "endMs": 112610,
+          "text": "break "
+        },
+        {
+          "startMs": 112620,
+          "endMs": 112950,
+          "text": "my "
+        },
+        {
+          "startMs": 112950,
+          "endMs": 113210,
+          "text": "heart "
+        },
+        {
+          "startMs": 113210,
+          "endMs": 115020,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "Why'd you break my heart ah ah ah",
+      "startMs": 115020,
+      "endMs": 122390,
+      "words": [
+        {
+          "startMs": 115020,
+          "endMs": 115300,
+          "text": "Why'd "
+        },
+        {
+          "startMs": 115300,
+          "endMs": 115530,
+          "text": "you "
+        },
+        {
+          "startMs": 115530,
+          "endMs": 115880,
+          "text": "break "
+        },
+        {
+          "startMs": 115880,
+          "endMs": 116210,
+          "text": "my "
+        },
+        {
+          "startMs": 116210,
+          "endMs": 117380,
+          "text": "heart "
+        },
+        {
+          "startMs": 117380,
+          "endMs": 118970,
+          "text": "ah "
+        },
+        {
+          "startMs": 118970,
+          "endMs": 120700,
+          "text": "ah "
+        },
+        {
+          "startMs": 120700,
+          "endMs": 122390,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "startMs": 122390,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：用户4678184951029",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：用户4678184951029",
+          "startMs": 122390,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

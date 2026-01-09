@@ -1,0 +1,570 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 20,
+      "text": "作曲：Chris Rodriguez",
+      "words": [
+        {
+          "text": "作曲：Chris Rodriguez",
+          "startMs": 0,
+          "endMs": 20
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 20,
+      "endMs": 40,
+      "text": "作词：Chris Rodriguez",
+      "words": [
+        {
+          "text": "作词：Chris Rodriguez",
+          "startMs": 20,
+          "endMs": 40
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Send me good send me",
+      "startMs": 40,
+      "endMs": 2460,
+      "words": [
+        {
+          "startMs": 40,
+          "endMs": 360,
+          "text": "Send "
+        },
+        {
+          "startMs": 360,
+          "endMs": 640,
+          "text": "me "
+        },
+        {
+          "startMs": 640,
+          "endMs": 880,
+          "text": "good "
+        },
+        {
+          "startMs": 1200,
+          "endMs": 1240,
+          "text": "send "
+        },
+        {
+          "startMs": 1920,
+          "endMs": 2460,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Send me good send me",
+      "startMs": 4440,
+      "endMs": 6700,
+      "words": [
+        {
+          "startMs": 4440,
+          "endMs": 4840,
+          "text": "Send "
+        },
+        {
+          "startMs": 4840,
+          "endMs": 5120,
+          "text": "me "
+        },
+        {
+          "startMs": 5120,
+          "endMs": 5320,
+          "text": "good "
+        },
+        {
+          "startMs": 5760,
+          "endMs": 5800,
+          "text": "send "
+        },
+        {
+          "startMs": 6160,
+          "endMs": 6700,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Ready so let you get down with it",
+      "startMs": 27320,
+      "endMs": 29980,
+      "words": [
+        {
+          "startMs": 27320,
+          "endMs": 27400,
+          "text": "Ready "
+        },
+        {
+          "startMs": 27720,
+          "endMs": 28120,
+          "text": "so "
+        },
+        {
+          "startMs": 28120,
+          "endMs": 28240,
+          "text": "let "
+        },
+        {
+          "startMs": 28320,
+          "endMs": 28480,
+          "text": "you "
+        },
+        {
+          "startMs": 28480,
+          "endMs": 28680,
+          "text": "get "
+        },
+        {
+          "startMs": 28680,
+          "endMs": 28920,
+          "text": "down "
+        },
+        {
+          "startMs": 28920,
+          "endMs": 29080,
+          "text": "with "
+        },
+        {
+          "startMs": 29080,
+          "endMs": 29980,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She get down with it",
+      "startMs": 30440,
+      "endMs": 32140,
+      "words": [
+        {
+          "startMs": 30440,
+          "endMs": 30720,
+          "text": "She "
+        },
+        {
+          "startMs": 30720,
+          "endMs": 30960,
+          "text": "get "
+        },
+        {
+          "startMs": 30960,
+          "endMs": 31160,
+          "text": "down "
+        },
+        {
+          "startMs": 31160,
+          "endMs": 31400,
+          "text": "with "
+        },
+        {
+          "startMs": 31400,
+          "endMs": 32140,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She get down with it",
+      "startMs": 32640,
+      "endMs": 34820,
+      "words": [
+        {
+          "startMs": 32640,
+          "endMs": 32960,
+          "text": "She "
+        },
+        {
+          "startMs": 32960,
+          "endMs": 33160,
+          "text": "get "
+        },
+        {
+          "startMs": 33200,
+          "endMs": 33360,
+          "text": "down "
+        },
+        {
+          "startMs": 33360,
+          "endMs": 33560,
+          "text": "with "
+        },
+        {
+          "startMs": 33560,
+          "endMs": 34820,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She get up with it",
+      "startMs": 39440,
+      "endMs": 41220,
+      "words": [
+        {
+          "startMs": 39440,
+          "endMs": 39640,
+          "text": "She "
+        },
+        {
+          "startMs": 39640,
+          "endMs": 39840,
+          "text": "get "
+        },
+        {
+          "startMs": 39840,
+          "endMs": 40080,
+          "text": "up "
+        },
+        {
+          "startMs": 40080,
+          "endMs": 40240,
+          "text": "with "
+        },
+        {
+          "startMs": 40240,
+          "endMs": 41220,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She get up with it",
+      "startMs": 43920,
+      "endMs": 45700,
+      "words": [
+        {
+          "startMs": 43920,
+          "endMs": 44120,
+          "text": "She "
+        },
+        {
+          "startMs": 44120,
+          "endMs": 44320,
+          "text": "get "
+        },
+        {
+          "startMs": 44320,
+          "endMs": 44520,
+          "text": "up "
+        },
+        {
+          "startMs": 44520,
+          "endMs": 44720,
+          "text": "with "
+        },
+        {
+          "startMs": 44720,
+          "endMs": 45700,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She get up with it",
+      "startMs": 48400,
+      "endMs": 50180,
+      "words": [
+        {
+          "startMs": 48400,
+          "endMs": 48560,
+          "text": "She "
+        },
+        {
+          "startMs": 48560,
+          "endMs": 48760,
+          "text": "get "
+        },
+        {
+          "startMs": 48760,
+          "endMs": 49000,
+          "text": "up "
+        },
+        {
+          "startMs": 49000,
+          "endMs": 49160,
+          "text": "with "
+        },
+        {
+          "startMs": 49160,
+          "endMs": 50180,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She slept on it",
+      "startMs": 52800,
+      "endMs": 54340,
+      "words": [
+        {
+          "startMs": 52800,
+          "endMs": 52880,
+          "text": "She "
+        },
+        {
+          "startMs": 53080,
+          "endMs": 53120,
+          "text": "slept "
+        },
+        {
+          "startMs": 53200,
+          "endMs": 53520,
+          "text": "on "
+        },
+        {
+          "startMs": 53760,
+          "endMs": 54340,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She slept on it",
+      "startMs": 57320,
+      "endMs": 58620,
+      "words": [
+        {
+          "startMs": 57320,
+          "endMs": 57360,
+          "text": "She "
+        },
+        {
+          "startMs": 57480,
+          "endMs": 57520,
+          "text": "slept "
+        },
+        {
+          "startMs": 57680,
+          "endMs": 58080,
+          "text": "on "
+        },
+        {
+          "startMs": 58080,
+          "endMs": 58620,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She slept on it",
+      "startMs": 61880,
+      "endMs": 63060,
+      "words": [
+        {
+          "startMs": 61880,
+          "endMs": 61920,
+          "text": "She "
+        },
+        {
+          "startMs": 62040,
+          "endMs": 62080,
+          "text": "slept "
+        },
+        {
+          "startMs": 62120,
+          "endMs": 62520,
+          "text": "on "
+        },
+        {
+          "startMs": 62520,
+          "endMs": 63060,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "She slept on it",
+      "startMs": 66360,
+      "endMs": 67700,
+      "words": [
+        {
+          "startMs": 66360,
+          "endMs": 66400,
+          "text": "She "
+        },
+        {
+          "startMs": 66440,
+          "endMs": 66480,
+          "text": "slept "
+        },
+        {
+          "startMs": 66600,
+          "endMs": 66880,
+          "text": "on "
+        },
+        {
+          "startMs": 67160,
+          "endMs": 67700,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "Don't understand don't",
+      "startMs": 73480,
+      "endMs": 75700,
+      "words": [
+        {
+          "startMs": 73480,
+          "endMs": 74040,
+          "text": "Don't "
+        },
+        {
+          "startMs": 74240,
+          "endMs": 74600,
+          "text": "understand "
+        },
+        {
+          "startMs": 75000,
+          "endMs": 75700,
+          "text": "don't"
+        }
+      ]
+    },
+    {
+      "text": "Understand",
+      "startMs": 79560,
+      "endMs": 80540,
+      "words": [
+        {
+          "startMs": 79560,
+          "endMs": 80540,
+          "text": "Understand"
+        }
+      ]
+    },
+    {
+      "text": "Don't understand",
+      "startMs": 82360,
+      "endMs": 84220,
+      "words": [
+        {
+          "startMs": 82360,
+          "endMs": 82920,
+          "text": "Don't "
+        },
+        {
+          "startMs": 83320,
+          "endMs": 84220,
+          "text": "understand"
+        }
+      ]
+    },
+    {
+      "text": "It's all about me",
+      "startMs": 86600,
+      "endMs": 88300,
+      "words": [
+        {
+          "startMs": 86600,
+          "endMs": 87000,
+          "text": "It's "
+        },
+        {
+          "startMs": 87320,
+          "endMs": 87360,
+          "text": "all "
+        },
+        {
+          "startMs": 87480,
+          "endMs": 87520,
+          "text": "about "
+        },
+        {
+          "startMs": 87720,
+          "endMs": 88300,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "For the reason",
+      "startMs": 97360,
+      "endMs": 98380,
+      "words": [
+        {
+          "startMs": 97360,
+          "endMs": 97400,
+          "text": "For "
+        },
+        {
+          "startMs": 97440,
+          "endMs": 97600,
+          "text": "the "
+        },
+        {
+          "startMs": 97600,
+          "endMs": 98380,
+          "text": "reason"
+        }
+      ]
+    },
+    {
+      "text": "My love my love you're not the same",
+      "startMs": 116200,
+      "endMs": 119780,
+      "words": [
+        {
+          "startMs": 116200,
+          "endMs": 116240,
+          "text": "My "
+        },
+        {
+          "startMs": 116280,
+          "endMs": 116720,
+          "text": "love "
+        },
+        {
+          "startMs": 117040,
+          "endMs": 117080,
+          "text": "my "
+        },
+        {
+          "startMs": 117520,
+          "endMs": 117560,
+          "text": "love "
+        },
+        {
+          "startMs": 118040,
+          "endMs": 118560,
+          "text": "you're "
+        },
+        {
+          "startMs": 118760,
+          "endMs": 118840,
+          "text": "not "
+        },
+        {
+          "startMs": 118840,
+          "endMs": 119040,
+          "text": "the "
+        },
+        {
+          "startMs": 119080,
+          "endMs": 119780,
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "startMs": 119780,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：我要早睡",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：我要早睡",
+          "startMs": 119780,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

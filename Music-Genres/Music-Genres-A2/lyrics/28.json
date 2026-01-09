@@ -1,0 +1,2050 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 175,
+      "text": "作曲：陈歌辛",
+      "words": [
+        {
+          "text": "作曲：陈歌辛",
+          "startMs": 0,
+          "endMs": 175
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 175,
+      "endMs": 350,
+      "text": "作词：陈歌辛",
+      "words": [
+        {
+          "text": "作词：陈歌辛",
+          "startMs": 175,
+          "endMs": 350
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "每条大街小巷",
+      "startMs": 350,
+      "endMs": 1600,
+      "words": [
+        {
+          "startMs": 350,
+          "endMs": 600,
+          "text": "每"
+        },
+        {
+          "startMs": 630,
+          "endMs": 860,
+          "text": "条"
+        },
+        {
+          "startMs": 860,
+          "endMs": 1080,
+          "text": "大"
+        },
+        {
+          "startMs": 1080,
+          "endMs": 1320,
+          "text": "街"
+        },
+        {
+          "startMs": 1320,
+          "endMs": 1460,
+          "text": "小"
+        },
+        {
+          "startMs": 1460,
+          "endMs": 1600,
+          "text": "巷"
+        }
+      ]
+    },
+    {
+      "text": "每个人的嘴里",
+      "startMs": 2270,
+      "endMs": 3480,
+      "words": [
+        {
+          "startMs": 2270,
+          "endMs": 2500,
+          "text": "每"
+        },
+        {
+          "startMs": 2500,
+          "endMs": 2720,
+          "text": "个"
+        },
+        {
+          "startMs": 2750,
+          "endMs": 2980,
+          "text": "人"
+        },
+        {
+          "startMs": 2980,
+          "endMs": 3200,
+          "text": "的"
+        },
+        {
+          "startMs": 3200,
+          "endMs": 3340,
+          "text": "嘴"
+        },
+        {
+          "startMs": 3340,
+          "endMs": 3480,
+          "text": "里"
+        }
+      ]
+    },
+    {
+      "text": "见面第一句话",
+      "startMs": 4150,
+      "endMs": 5840,
+      "words": [
+        {
+          "startMs": 4150,
+          "endMs": 4400,
+          "text": "见"
+        },
+        {
+          "startMs": 4400,
+          "endMs": 4640,
+          "text": "面"
+        },
+        {
+          "startMs": 4640,
+          "endMs": 4880,
+          "text": "第"
+        },
+        {
+          "startMs": 4880,
+          "endMs": 5120,
+          "text": "一"
+        },
+        {
+          "startMs": 5120,
+          "endMs": 5360,
+          "text": "句"
+        },
+        {
+          "startMs": 5590,
+          "endMs": 5840,
+          "text": "话"
+        }
+      ]
+    },
+    {
+      "text": "就是恭喜恭喜",
+      "startMs": 6210,
+      "endMs": 7390,
+      "words": [
+        {
+          "startMs": 6210,
+          "endMs": 6410,
+          "text": "就"
+        },
+        {
+          "startMs": 6410,
+          "endMs": 6580,
+          "text": "是"
+        },
+        {
+          "startMs": 6580,
+          "endMs": 6730,
+          "text": "恭"
+        },
+        {
+          "startMs": 6730,
+          "endMs": 6940,
+          "text": "喜"
+        },
+        {
+          "startMs": 6940,
+          "endMs": 7100,
+          "text": "恭"
+        },
+        {
+          "startMs": 7100,
+          "endMs": 7390,
+          "text": "喜"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 8130,
+      "endMs": 9980,
+      "words": [
+        {
+          "startMs": 8130,
+          "endMs": 8440,
+          "text": "恭"
+        },
+        {
+          "startMs": 8440,
+          "endMs": 8630,
+          "text": "喜"
+        },
+        {
+          "startMs": 8630,
+          "endMs": 8890,
+          "text": "恭"
+        },
+        {
+          "startMs": 8890,
+          "endMs": 9070,
+          "text": "喜"
+        },
+        {
+          "startMs": 9070,
+          "endMs": 9220,
+          "text": "恭"
+        },
+        {
+          "startMs": 9220,
+          "endMs": 9370,
+          "text": "喜"
+        },
+        {
+          "startMs": 9370,
+          "endMs": 9680,
+          "text": "你"
+        },
+        {
+          "startMs": 9680,
+          "endMs": 9980,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你",
+      "startMs": 10190,
+      "endMs": 11430,
+      "words": [
+        {
+          "startMs": 10190,
+          "endMs": 10360,
+          "text": "恭"
+        },
+        {
+          "startMs": 10360,
+          "endMs": 10520,
+          "text": "喜"
+        },
+        {
+          "startMs": 10520,
+          "endMs": 10680,
+          "text": "恭"
+        },
+        {
+          "startMs": 10680,
+          "endMs": 10900,
+          "text": "喜"
+        },
+        {
+          "startMs": 10900,
+          "endMs": 11050,
+          "text": "恭"
+        },
+        {
+          "startMs": 11050,
+          "endMs": 11210,
+          "text": "喜"
+        },
+        {
+          "startMs": 11210,
+          "endMs": 11430,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 11850,
+      "endMs": 13430,
+      "words": [
+        {
+          "startMs": 11850,
+          "endMs": 12120,
+          "text": "恭"
+        },
+        {
+          "startMs": 12120,
+          "endMs": 12330,
+          "text": "喜"
+        },
+        {
+          "startMs": 12330,
+          "endMs": 12490,
+          "text": "恭"
+        },
+        {
+          "startMs": 12490,
+          "endMs": 12710,
+          "text": "喜"
+        },
+        {
+          "startMs": 12710,
+          "endMs": 12890,
+          "text": "恭"
+        },
+        {
+          "startMs": 12890,
+          "endMs": 13080,
+          "text": "喜"
+        },
+        {
+          "startMs": 13080,
+          "endMs": 13240,
+          "text": "你"
+        },
+        {
+          "startMs": 13240,
+          "endMs": 13430,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 13780,
+      "endMs": 15160,
+      "words": [
+        {
+          "startMs": 13780,
+          "endMs": 14010,
+          "text": "恭"
+        },
+        {
+          "startMs": 14010,
+          "endMs": 14170,
+          "text": "喜"
+        },
+        {
+          "startMs": 14170,
+          "endMs": 14350,
+          "text": "恭"
+        },
+        {
+          "startMs": 14350,
+          "endMs": 14550,
+          "text": "喜 "
+        },
+        {
+          "startMs": 14550,
+          "endMs": 14710,
+          "text": "恭"
+        },
+        {
+          "startMs": 14710,
+          "endMs": 14890,
+          "text": "喜"
+        },
+        {
+          "startMs": 14890,
+          "endMs": 15160,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "每条大街小巷",
+      "startMs": 15590,
+      "endMs": 16840,
+      "words": [
+        {
+          "startMs": 15590,
+          "endMs": 15840,
+          "text": "每"
+        },
+        {
+          "startMs": 15870,
+          "endMs": 16100,
+          "text": "条"
+        },
+        {
+          "startMs": 16100,
+          "endMs": 16320,
+          "text": "大"
+        },
+        {
+          "startMs": 16320,
+          "endMs": 16560,
+          "text": "街"
+        },
+        {
+          "startMs": 16560,
+          "endMs": 16700,
+          "text": "小"
+        },
+        {
+          "startMs": 16700,
+          "endMs": 16840,
+          "text": "巷"
+        }
+      ]
+    },
+    {
+      "text": "每个人的嘴里",
+      "startMs": 17470,
+      "endMs": 18760,
+      "words": [
+        {
+          "startMs": 17470,
+          "endMs": 17720,
+          "text": "每"
+        },
+        {
+          "startMs": 17720,
+          "endMs": 17960,
+          "text": "个"
+        },
+        {
+          "startMs": 17960,
+          "endMs": 18200,
+          "text": "人"
+        },
+        {
+          "startMs": 18200,
+          "endMs": 18440,
+          "text": "的"
+        },
+        {
+          "startMs": 18440,
+          "endMs": 18600,
+          "text": "嘴"
+        },
+        {
+          "startMs": 18600,
+          "endMs": 18760,
+          "text": "里"
+        }
+      ]
+    },
+    {
+      "text": "见面第一句话",
+      "startMs": 19390,
+      "endMs": 21080,
+      "words": [
+        {
+          "startMs": 19390,
+          "endMs": 19640,
+          "text": "见"
+        },
+        {
+          "startMs": 19640,
+          "endMs": 19880,
+          "text": "面"
+        },
+        {
+          "startMs": 19880,
+          "endMs": 20120,
+          "text": "第"
+        },
+        {
+          "startMs": 20120,
+          "endMs": 20360,
+          "text": "一"
+        },
+        {
+          "startMs": 20360,
+          "endMs": 20600,
+          "text": "句"
+        },
+        {
+          "startMs": 20830,
+          "endMs": 21080,
+          "text": "话"
+        }
+      ]
+    },
+    {
+      "text": "就是恭喜恭喜",
+      "startMs": 21310,
+      "endMs": 22560,
+      "words": [
+        {
+          "startMs": 21310,
+          "endMs": 21540,
+          "text": "就"
+        },
+        {
+          "startMs": 21540,
+          "endMs": 21760,
+          "text": "是"
+        },
+        {
+          "startMs": 21760,
+          "endMs": 21900,
+          "text": "恭"
+        },
+        {
+          "startMs": 21900,
+          "endMs": 22040,
+          "text": "喜"
+        },
+        {
+          "startMs": 22230,
+          "endMs": 22400,
+          "text": "恭"
+        },
+        {
+          "startMs": 22400,
+          "endMs": 22560,
+          "text": "喜"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 23230,
+      "endMs": 25140,
+      "words": [
+        {
+          "startMs": 23230,
+          "endMs": 23380,
+          "text": "恭"
+        },
+        {
+          "startMs": 23380,
+          "endMs": 23520,
+          "text": "喜"
+        },
+        {
+          "startMs": 23710,
+          "endMs": 23860,
+          "text": "恭"
+        },
+        {
+          "startMs": 23860,
+          "endMs": 24000,
+          "text": "喜"
+        },
+        {
+          "startMs": 24190,
+          "endMs": 24340,
+          "text": "恭"
+        },
+        {
+          "startMs": 24340,
+          "endMs": 24810,
+          "text": "喜"
+        },
+        {
+          "startMs": 24810,
+          "endMs": 25000,
+          "text": "你"
+        },
+        {
+          "startMs": 25000,
+          "endMs": 25140,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 25330,
+      "endMs": 26610,
+      "words": [
+        {
+          "startMs": 25330,
+          "endMs": 25510,
+          "text": "恭"
+        },
+        {
+          "startMs": 25510,
+          "endMs": 25690,
+          "text": "喜"
+        },
+        {
+          "startMs": 25690,
+          "endMs": 25940,
+          "text": "恭"
+        },
+        {
+          "startMs": 25940,
+          "endMs": 26150,
+          "text": "喜 "
+        },
+        {
+          "startMs": 26150,
+          "endMs": 26310,
+          "text": "恭"
+        },
+        {
+          "startMs": 26310,
+          "endMs": 26450,
+          "text": "喜"
+        },
+        {
+          "startMs": 26450,
+          "endMs": 26610,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 27130,
+      "endMs": 28870,
+      "words": [
+        {
+          "startMs": 27130,
+          "endMs": 27420,
+          "text": "恭"
+        },
+        {
+          "startMs": 27420,
+          "endMs": 27620,
+          "text": "喜"
+        },
+        {
+          "startMs": 27620,
+          "endMs": 27920,
+          "text": "恭"
+        },
+        {
+          "startMs": 27920,
+          "endMs": 28130,
+          "text": "喜"
+        },
+        {
+          "startMs": 28130,
+          "endMs": 28310,
+          "text": "恭"
+        },
+        {
+          "startMs": 28310,
+          "endMs": 28500,
+          "text": "喜"
+        },
+        {
+          "startMs": 28500,
+          "endMs": 28680,
+          "text": "你"
+        },
+        {
+          "startMs": 28680,
+          "endMs": 28870,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 29110,
+      "endMs": 30440,
+      "words": [
+        {
+          "startMs": 29110,
+          "endMs": 29330,
+          "text": "恭"
+        },
+        {
+          "startMs": 29330,
+          "endMs": 29540,
+          "text": "喜"
+        },
+        {
+          "startMs": 29540,
+          "endMs": 29720,
+          "text": "恭"
+        },
+        {
+          "startMs": 29720,
+          "endMs": 29940,
+          "text": "喜 "
+        },
+        {
+          "startMs": 29940,
+          "endMs": 30100,
+          "text": "恭"
+        },
+        {
+          "startMs": 30100,
+          "endMs": 30260,
+          "text": "喜"
+        },
+        {
+          "startMs": 30260,
+          "endMs": 30440,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 33040,
+      "endMs": 34450,
+      "words": [
+        {
+          "startMs": 33040,
+          "endMs": 33230,
+          "text": "恭"
+        },
+        {
+          "startMs": 33230,
+          "endMs": 33410,
+          "text": "喜"
+        },
+        {
+          "startMs": 33410,
+          "endMs": 33640,
+          "text": "恭"
+        },
+        {
+          "startMs": 33640,
+          "endMs": 33840,
+          "text": "喜"
+        },
+        {
+          "startMs": 33840,
+          "endMs": 33980,
+          "text": "恭"
+        },
+        {
+          "startMs": 33980,
+          "endMs": 34140,
+          "text": "喜"
+        },
+        {
+          "startMs": 34140,
+          "endMs": 34290,
+          "text": "你"
+        },
+        {
+          "startMs": 34290,
+          "endMs": 34450,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 36960,
+      "endMs": 38110,
+      "words": [
+        {
+          "startMs": 36960,
+          "endMs": 37130,
+          "text": "恭"
+        },
+        {
+          "startMs": 37130,
+          "endMs": 37290,
+          "text": "喜"
+        },
+        {
+          "startMs": 37290,
+          "endMs": 37450,
+          "text": "恭"
+        },
+        {
+          "startMs": 37450,
+          "endMs": 37600,
+          "text": "喜 "
+        },
+        {
+          "startMs": 37600,
+          "endMs": 37770,
+          "text": "恭"
+        },
+        {
+          "startMs": 37770,
+          "endMs": 37930,
+          "text": "喜"
+        },
+        {
+          "startMs": 37930,
+          "endMs": 38110,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 40560,
+      "endMs": 42140,
+      "words": [
+        {
+          "startMs": 40560,
+          "endMs": 40830,
+          "text": "恭"
+        },
+        {
+          "startMs": 40830,
+          "endMs": 41000,
+          "text": "喜"
+        },
+        {
+          "startMs": 41000,
+          "endMs": 41220,
+          "text": "恭"
+        },
+        {
+          "startMs": 41220,
+          "endMs": 41410,
+          "text": "喜"
+        },
+        {
+          "startMs": 41410,
+          "endMs": 41600,
+          "text": "恭"
+        },
+        {
+          "startMs": 41600,
+          "endMs": 41790,
+          "text": "喜"
+        },
+        {
+          "startMs": 41790,
+          "endMs": 41970,
+          "text": "你"
+        },
+        {
+          "startMs": 41970,
+          "endMs": 42140,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 44320,
+      "endMs": 45760,
+      "words": [
+        {
+          "startMs": 44320,
+          "endMs": 44620,
+          "text": "恭"
+        },
+        {
+          "startMs": 44620,
+          "endMs": 44780,
+          "text": "喜"
+        },
+        {
+          "startMs": 44780,
+          "endMs": 45020,
+          "text": "恭"
+        },
+        {
+          "startMs": 45020,
+          "endMs": 45210,
+          "text": "喜 "
+        },
+        {
+          "startMs": 45210,
+          "endMs": 45390,
+          "text": "恭"
+        },
+        {
+          "startMs": 45390,
+          "endMs": 45550,
+          "text": "喜"
+        },
+        {
+          "startMs": 45550,
+          "endMs": 45760,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 48480,
+      "endMs": 49730,
+      "words": [
+        {
+          "startMs": 48480,
+          "endMs": 48630,
+          "text": "恭"
+        },
+        {
+          "startMs": 48630,
+          "endMs": 48800,
+          "text": "喜"
+        },
+        {
+          "startMs": 48800,
+          "endMs": 48960,
+          "text": "恭"
+        },
+        {
+          "startMs": 48960,
+          "endMs": 49110,
+          "text": "喜"
+        },
+        {
+          "startMs": 49110,
+          "endMs": 49250,
+          "text": "恭"
+        },
+        {
+          "startMs": 49250,
+          "endMs": 49400,
+          "text": "喜"
+        },
+        {
+          "startMs": 49400,
+          "endMs": 49570,
+          "text": "你"
+        },
+        {
+          "startMs": 49570,
+          "endMs": 49730,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你",
+      "startMs": 51960,
+      "endMs": 53280,
+      "words": [
+        {
+          "startMs": 51960,
+          "endMs": 52200,
+          "text": "恭"
+        },
+        {
+          "startMs": 52200,
+          "endMs": 52370,
+          "text": "喜"
+        },
+        {
+          "startMs": 52370,
+          "endMs": 52550,
+          "text": "恭"
+        },
+        {
+          "startMs": 52550,
+          "endMs": 52720,
+          "text": "喜"
+        },
+        {
+          "startMs": 52720,
+          "endMs": 52900,
+          "text": "恭"
+        },
+        {
+          "startMs": 52900,
+          "endMs": 53060,
+          "text": "喜"
+        },
+        {
+          "startMs": 53060,
+          "endMs": 53280,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 55930,
+      "endMs": 57250,
+      "words": [
+        {
+          "startMs": 55930,
+          "endMs": 56130,
+          "text": "恭"
+        },
+        {
+          "startMs": 56130,
+          "endMs": 56290,
+          "text": "喜"
+        },
+        {
+          "startMs": 56290,
+          "endMs": 56450,
+          "text": "恭"
+        },
+        {
+          "startMs": 56450,
+          "endMs": 56620,
+          "text": "喜"
+        },
+        {
+          "startMs": 56620,
+          "endMs": 56770,
+          "text": "恭"
+        },
+        {
+          "startMs": 56770,
+          "endMs": 56930,
+          "text": "喜"
+        },
+        {
+          "startMs": 56930,
+          "endMs": 57090,
+          "text": "你"
+        },
+        {
+          "startMs": 57090,
+          "endMs": 57250,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你",
+      "startMs": 59470,
+      "endMs": 60880,
+      "words": [
+        {
+          "startMs": 59470,
+          "endMs": 59790,
+          "text": "恭"
+        },
+        {
+          "startMs": 59790,
+          "endMs": 59970,
+          "text": "喜"
+        },
+        {
+          "startMs": 59970,
+          "endMs": 60130,
+          "text": "恭"
+        },
+        {
+          "startMs": 60130,
+          "endMs": 60320,
+          "text": "喜"
+        },
+        {
+          "startMs": 60320,
+          "endMs": 60480,
+          "text": "恭"
+        },
+        {
+          "startMs": 60480,
+          "endMs": 60670,
+          "text": "喜"
+        },
+        {
+          "startMs": 60670,
+          "endMs": 60880,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "冬天已到尽头",
+      "startMs": 61310,
+      "endMs": 62520,
+      "words": [
+        {
+          "startMs": 61310,
+          "endMs": 61540,
+          "text": "冬"
+        },
+        {
+          "startMs": 61540,
+          "endMs": 61760,
+          "text": "天"
+        },
+        {
+          "startMs": 61760,
+          "endMs": 62000,
+          "text": "已"
+        },
+        {
+          "startMs": 62000,
+          "endMs": 62240,
+          "text": "到"
+        },
+        {
+          "startMs": 62240,
+          "endMs": 62380,
+          "text": "尽"
+        },
+        {
+          "startMs": 62380,
+          "endMs": 62520,
+          "text": "头"
+        }
+      ]
+    },
+    {
+      "text": "真是好的消息",
+      "startMs": 63190,
+      "endMs": 64440,
+      "words": [
+        {
+          "startMs": 63190,
+          "endMs": 63440,
+          "text": "真"
+        },
+        {
+          "startMs": 63440,
+          "endMs": 63680,
+          "text": "是"
+        },
+        {
+          "startMs": 63680,
+          "endMs": 63920,
+          "text": "好"
+        },
+        {
+          "startMs": 63920,
+          "endMs": 64160,
+          "text": "的"
+        },
+        {
+          "startMs": 64160,
+          "endMs": 64300,
+          "text": "消"
+        },
+        {
+          "startMs": 64300,
+          "endMs": 64440,
+          "text": "息"
+        }
+      ]
+    },
+    {
+      "text": "温暖的春风",
+      "startMs": 65110,
+      "endMs": 66840,
+      "words": [
+        {
+          "startMs": 65110,
+          "endMs": 65260,
+          "text": "温"
+        },
+        {
+          "startMs": 65260,
+          "endMs": 65400,
+          "text": "暖"
+        },
+        {
+          "startMs": 65830,
+          "endMs": 66080,
+          "text": "的"
+        },
+        {
+          "startMs": 66080,
+          "endMs": 66320,
+          "text": "春"
+        },
+        {
+          "startMs": 66590,
+          "endMs": 66840,
+          "text": "风"
+        }
+      ]
+    },
+    {
+      "text": "就要吹醒大地",
+      "startMs": 67030,
+      "endMs": 68280,
+      "words": [
+        {
+          "startMs": 67030,
+          "endMs": 67240,
+          "text": "就"
+        },
+        {
+          "startMs": 67240,
+          "endMs": 67440,
+          "text": "要"
+        },
+        {
+          "startMs": 67470,
+          "endMs": 67720,
+          "text": "吹"
+        },
+        {
+          "startMs": 67750,
+          "endMs": 68000,
+          "text": "醒"
+        },
+        {
+          "startMs": 68000,
+          "endMs": 68140,
+          "text": "大"
+        },
+        {
+          "startMs": 68140,
+          "endMs": 68280,
+          "text": "地"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 69160,
+      "endMs": 70810,
+      "words": [
+        {
+          "startMs": 69160,
+          "endMs": 69390,
+          "text": "恭"
+        },
+        {
+          "startMs": 69390,
+          "endMs": 69580,
+          "text": "喜"
+        },
+        {
+          "startMs": 69580,
+          "endMs": 69820,
+          "text": "恭"
+        },
+        {
+          "startMs": 69820,
+          "endMs": 70040,
+          "text": "喜"
+        },
+        {
+          "startMs": 70040,
+          "endMs": 70220,
+          "text": "恭"
+        },
+        {
+          "startMs": 70220,
+          "endMs": 70400,
+          "text": "喜"
+        },
+        {
+          "startMs": 70400,
+          "endMs": 70640,
+          "text": "你"
+        },
+        {
+          "startMs": 70640,
+          "endMs": 70810,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你",
+      "startMs": 71020,
+      "endMs": 72350,
+      "words": [
+        {
+          "startMs": 71020,
+          "endMs": 71280,
+          "text": "恭"
+        },
+        {
+          "startMs": 71280,
+          "endMs": 71450,
+          "text": "喜"
+        },
+        {
+          "startMs": 71450,
+          "endMs": 71640,
+          "text": "恭"
+        },
+        {
+          "startMs": 71640,
+          "endMs": 71840,
+          "text": "喜"
+        },
+        {
+          "startMs": 71840,
+          "endMs": 72010,
+          "text": "恭"
+        },
+        {
+          "startMs": 72010,
+          "endMs": 72170,
+          "text": "喜"
+        },
+        {
+          "startMs": 72170,
+          "endMs": 72350,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你",
+      "startMs": 72880,
+      "endMs": 74350,
+      "words": [
+        {
+          "startMs": 72880,
+          "endMs": 73180,
+          "text": "恭"
+        },
+        {
+          "startMs": 73180,
+          "endMs": 73390,
+          "text": "喜"
+        },
+        {
+          "startMs": 73390,
+          "endMs": 73560,
+          "text": "恭"
+        },
+        {
+          "startMs": 73560,
+          "endMs": 73770,
+          "text": "喜"
+        },
+        {
+          "startMs": 73770,
+          "endMs": 73980,
+          "text": "恭"
+        },
+        {
+          "startMs": 73980,
+          "endMs": 74150,
+          "text": "喜"
+        },
+        {
+          "startMs": 74150,
+          "endMs": 74350,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你",
+      "startMs": 74810,
+      "endMs": 76160,
+      "words": [
+        {
+          "startMs": 74810,
+          "endMs": 75100,
+          "text": "恭"
+        },
+        {
+          "startMs": 75100,
+          "endMs": 75340,
+          "text": "喜"
+        },
+        {
+          "startMs": 75340,
+          "endMs": 75500,
+          "text": "恭"
+        },
+        {
+          "startMs": 75500,
+          "endMs": 75680,
+          "text": "喜"
+        },
+        {
+          "startMs": 75680,
+          "endMs": 75840,
+          "text": "恭"
+        },
+        {
+          "startMs": 75840,
+          "endMs": 76000,
+          "text": "喜"
+        },
+        {
+          "startMs": 76000,
+          "endMs": 76160,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "每条大街小巷",
+      "startMs": 76550,
+      "endMs": 77760,
+      "words": [
+        {
+          "startMs": 76550,
+          "endMs": 76800,
+          "text": "每"
+        },
+        {
+          "startMs": 76800,
+          "endMs": 77040,
+          "text": "条"
+        },
+        {
+          "startMs": 77040,
+          "endMs": 77280,
+          "text": "大"
+        },
+        {
+          "startMs": 77280,
+          "endMs": 77500,
+          "text": "街"
+        },
+        {
+          "startMs": 77500,
+          "endMs": 77620,
+          "text": "小"
+        },
+        {
+          "startMs": 77620,
+          "endMs": 77760,
+          "text": "巷"
+        }
+      ]
+    },
+    {
+      "text": "每个人的嘴里",
+      "startMs": 78430,
+      "endMs": 79680,
+      "words": [
+        {
+          "startMs": 78430,
+          "endMs": 78680,
+          "text": "每"
+        },
+        {
+          "startMs": 78680,
+          "endMs": 78920,
+          "text": "个"
+        },
+        {
+          "startMs": 78920,
+          "endMs": 79160,
+          "text": "人"
+        },
+        {
+          "startMs": 79160,
+          "endMs": 79400,
+          "text": "的"
+        },
+        {
+          "startMs": 79400,
+          "endMs": 79540,
+          "text": "嘴"
+        },
+        {
+          "startMs": 79540,
+          "endMs": 79680,
+          "text": "里"
+        }
+      ]
+    },
+    {
+      "text": "见面第一句话",
+      "startMs": 80350,
+      "endMs": 82040,
+      "words": [
+        {
+          "startMs": 80350,
+          "endMs": 80600,
+          "text": "见"
+        },
+        {
+          "startMs": 80600,
+          "endMs": 80840,
+          "text": "面"
+        },
+        {
+          "startMs": 80840,
+          "endMs": 81080,
+          "text": "第"
+        },
+        {
+          "startMs": 81080,
+          "endMs": 81320,
+          "text": "一"
+        },
+        {
+          "startMs": 81320,
+          "endMs": 81560,
+          "text": "句"
+        },
+        {
+          "startMs": 81790,
+          "endMs": 82040,
+          "text": "话"
+        }
+      ]
+    },
+    {
+      "text": "就是恭喜恭喜",
+      "startMs": 82440,
+      "endMs": 83670,
+      "words": [
+        {
+          "startMs": 82440,
+          "endMs": 82610,
+          "text": "就"
+        },
+        {
+          "startMs": 82610,
+          "endMs": 82840,
+          "text": "是"
+        },
+        {
+          "startMs": 82840,
+          "endMs": 82970,
+          "text": "恭"
+        },
+        {
+          "startMs": 82970,
+          "endMs": 83130,
+          "text": "喜"
+        },
+        {
+          "startMs": 83130,
+          "endMs": 83360,
+          "text": "恭"
+        },
+        {
+          "startMs": 83360,
+          "endMs": 83670,
+          "text": "喜"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 84280,
+      "endMs": 85750,
+      "words": [
+        {
+          "startMs": 84280,
+          "endMs": 84550,
+          "text": "恭"
+        },
+        {
+          "startMs": 84550,
+          "endMs": 84720,
+          "text": "喜"
+        },
+        {
+          "startMs": 84720,
+          "endMs": 84900,
+          "text": "恭"
+        },
+        {
+          "startMs": 84900,
+          "endMs": 85090,
+          "text": "喜"
+        },
+        {
+          "startMs": 85090,
+          "endMs": 85300,
+          "text": "恭"
+        },
+        {
+          "startMs": 85300,
+          "endMs": 85410,
+          "text": "喜"
+        },
+        {
+          "startMs": 85410,
+          "endMs": 85550,
+          "text": "你"
+        },
+        {
+          "startMs": 85550,
+          "endMs": 85750,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你",
+      "startMs": 86130,
+      "endMs": 87800,
+      "words": [
+        {
+          "startMs": 86130,
+          "endMs": 86340,
+          "text": "恭"
+        },
+        {
+          "startMs": 86340,
+          "endMs": 86550,
+          "text": "喜"
+        },
+        {
+          "startMs": 86550,
+          "endMs": 86730,
+          "text": "恭"
+        },
+        {
+          "startMs": 86730,
+          "endMs": 86940,
+          "text": "喜"
+        },
+        {
+          "startMs": 86940,
+          "endMs": 87110,
+          "text": "恭"
+        },
+        {
+          "startMs": 87110,
+          "endMs": 87290,
+          "text": "喜"
+        },
+        {
+          "startMs": 87290,
+          "endMs": 87800,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 88100,
+      "endMs": 89620,
+      "words": [
+        {
+          "startMs": 88100,
+          "endMs": 88280,
+          "text": "恭"
+        },
+        {
+          "startMs": 88280,
+          "endMs": 88470,
+          "text": "喜"
+        },
+        {
+          "startMs": 88470,
+          "endMs": 88630,
+          "text": "恭"
+        },
+        {
+          "startMs": 88630,
+          "endMs": 88840,
+          "text": "喜"
+        },
+        {
+          "startMs": 88840,
+          "endMs": 89040,
+          "text": "恭"
+        },
+        {
+          "startMs": 89040,
+          "endMs": 89230,
+          "text": "喜"
+        },
+        {
+          "startMs": 89230,
+          "endMs": 89410,
+          "text": "你"
+        },
+        {
+          "startMs": 89410,
+          "endMs": 89620,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 89900,
+      "endMs": 91180,
+      "words": [
+        {
+          "startMs": 89900,
+          "endMs": 90120,
+          "text": "恭"
+        },
+        {
+          "startMs": 90120,
+          "endMs": 90290,
+          "text": "喜"
+        },
+        {
+          "startMs": 90290,
+          "endMs": 90480,
+          "text": "恭"
+        },
+        {
+          "startMs": 90480,
+          "endMs": 90610,
+          "text": "喜 "
+        },
+        {
+          "startMs": 90610,
+          "endMs": 90780,
+          "text": "恭"
+        },
+        {
+          "startMs": 90780,
+          "endMs": 90950,
+          "text": "喜"
+        },
+        {
+          "startMs": 90950,
+          "endMs": 91180,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 93970,
+      "endMs": 95320,
+      "words": [
+        {
+          "startMs": 93970,
+          "endMs": 94220,
+          "text": "恭"
+        },
+        {
+          "startMs": 94220,
+          "endMs": 94380,
+          "text": "喜"
+        },
+        {
+          "startMs": 94380,
+          "endMs": 94560,
+          "text": "恭"
+        },
+        {
+          "startMs": 94560,
+          "endMs": 94710,
+          "text": "喜"
+        },
+        {
+          "startMs": 94710,
+          "endMs": 94850,
+          "text": "恭"
+        },
+        {
+          "startMs": 94850,
+          "endMs": 95010,
+          "text": "喜"
+        },
+        {
+          "startMs": 95010,
+          "endMs": 95150,
+          "text": "你"
+        },
+        {
+          "startMs": 95150,
+          "endMs": 95320,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 97640,
+      "endMs": 98790,
+      "words": [
+        {
+          "startMs": 97640,
+          "endMs": 97860,
+          "text": "恭"
+        },
+        {
+          "startMs": 97860,
+          "endMs": 98010,
+          "text": "喜"
+        },
+        {
+          "startMs": 98010,
+          "endMs": 98160,
+          "text": "恭"
+        },
+        {
+          "startMs": 98160,
+          "endMs": 98300,
+          "text": "喜 "
+        },
+        {
+          "startMs": 98300,
+          "endMs": 98480,
+          "text": "恭"
+        },
+        {
+          "startMs": 98480,
+          "endMs": 98640,
+          "text": "喜"
+        },
+        {
+          "startMs": 98640,
+          "endMs": 98790,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 101540,
+      "endMs": 102900,
+      "words": [
+        {
+          "startMs": 101540,
+          "endMs": 101770,
+          "text": "恭"
+        },
+        {
+          "startMs": 101770,
+          "endMs": 101950,
+          "text": "喜"
+        },
+        {
+          "startMs": 101950,
+          "endMs": 102090,
+          "text": "恭"
+        },
+        {
+          "startMs": 102090,
+          "endMs": 102270,
+          "text": "喜"
+        },
+        {
+          "startMs": 102270,
+          "endMs": 102430,
+          "text": "恭"
+        },
+        {
+          "startMs": 102430,
+          "endMs": 102570,
+          "text": "喜"
+        },
+        {
+          "startMs": 102570,
+          "endMs": 102740,
+          "text": "你"
+        },
+        {
+          "startMs": 102740,
+          "endMs": 102900,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 105280,
+      "endMs": 106580,
+      "words": [
+        {
+          "startMs": 105280,
+          "endMs": 105560,
+          "text": "恭"
+        },
+        {
+          "startMs": 105560,
+          "endMs": 105720,
+          "text": "喜"
+        },
+        {
+          "startMs": 105720,
+          "endMs": 105880,
+          "text": "恭"
+        },
+        {
+          "startMs": 105880,
+          "endMs": 106060,
+          "text": "喜 "
+        },
+        {
+          "startMs": 106060,
+          "endMs": 106230,
+          "text": "恭"
+        },
+        {
+          "startMs": 106230,
+          "endMs": 106410,
+          "text": "喜"
+        },
+        {
+          "startMs": 106410,
+          "endMs": 106580,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 109140,
+      "endMs": 110630,
+      "words": [
+        {
+          "startMs": 109140,
+          "endMs": 109460,
+          "text": "恭"
+        },
+        {
+          "startMs": 109460,
+          "endMs": 109620,
+          "text": "喜"
+        },
+        {
+          "startMs": 109620,
+          "endMs": 109810,
+          "text": "恭"
+        },
+        {
+          "startMs": 109810,
+          "endMs": 110020,
+          "text": "喜"
+        },
+        {
+          "startMs": 110020,
+          "endMs": 110170,
+          "text": "恭"
+        },
+        {
+          "startMs": 110170,
+          "endMs": 110350,
+          "text": "喜"
+        },
+        {
+          "startMs": 110350,
+          "endMs": 110480,
+          "text": "你"
+        },
+        {
+          "startMs": 110480,
+          "endMs": 110630,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 113000,
+      "endMs": 114330,
+      "words": [
+        {
+          "startMs": 113000,
+          "endMs": 113210,
+          "text": "恭"
+        },
+        {
+          "startMs": 113210,
+          "endMs": 113360,
+          "text": "喜"
+        },
+        {
+          "startMs": 113360,
+          "endMs": 113520,
+          "text": "恭"
+        },
+        {
+          "startMs": 113520,
+          "endMs": 113710,
+          "text": "喜 "
+        },
+        {
+          "startMs": 113710,
+          "endMs": 113860,
+          "text": "恭"
+        },
+        {
+          "startMs": 113860,
+          "endMs": 114010,
+          "text": "喜"
+        },
+        {
+          "startMs": 114010,
+          "endMs": 114330,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜恭喜你呀",
+      "startMs": 116730,
+      "endMs": 118120,
+      "words": [
+        {
+          "startMs": 116730,
+          "endMs": 117040,
+          "text": "恭"
+        },
+        {
+          "startMs": 117040,
+          "endMs": 117210,
+          "text": "喜"
+        },
+        {
+          "startMs": 117210,
+          "endMs": 117350,
+          "text": "恭"
+        },
+        {
+          "startMs": 117350,
+          "endMs": 117510,
+          "text": "喜"
+        },
+        {
+          "startMs": 117510,
+          "endMs": 117660,
+          "text": "恭"
+        },
+        {
+          "startMs": 117660,
+          "endMs": 117810,
+          "text": "喜"
+        },
+        {
+          "startMs": 117810,
+          "endMs": 117970,
+          "text": "你"
+        },
+        {
+          "startMs": 117970,
+          "endMs": 118120,
+          "text": "呀"
+        }
+      ]
+    },
+    {
+      "text": "恭喜恭喜 恭喜你",
+      "startMs": 120490,
+      "endMs": 121860,
+      "words": [
+        {
+          "startMs": 120490,
+          "endMs": 120810,
+          "text": "恭"
+        },
+        {
+          "startMs": 120810,
+          "endMs": 120990,
+          "text": "喜"
+        },
+        {
+          "startMs": 120990,
+          "endMs": 121170,
+          "text": "恭"
+        },
+        {
+          "startMs": 121170,
+          "endMs": 121350,
+          "text": "喜 "
+        },
+        {
+          "startMs": 121350,
+          "endMs": 121510,
+          "text": "恭"
+        },
+        {
+          "startMs": 121510,
+          "endMs": 121680,
+          "text": "喜"
+        },
+        {
+          "startMs": 121680,
+          "endMs": 121860,
+          "text": "你"
+        }
+      ]
+    },
+    {
+      "startMs": 121860,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：缘分来自真情_",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：缘分来自真情_",
+          "startMs": 121860,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

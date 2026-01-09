@@ -1,0 +1,798 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 1000,
+      "text": "作曲：NIKS",
+      "words": [
+        {
+          "text": "作曲：NIKS",
+          "startMs": 0,
+          "endMs": 1000
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Too many lonely days",
+      "startMs": 1000,
+      "endMs": 2920,
+      "words": [
+        {
+          "startMs": 1000,
+          "endMs": 1300,
+          "text": "Too "
+        },
+        {
+          "startMs": 1300,
+          "endMs": 1550,
+          "text": "many "
+        },
+        {
+          "startMs": 1760,
+          "endMs": 2150,
+          "text": "lonely "
+        },
+        {
+          "startMs": 2400,
+          "endMs": 2920,
+          "text": "days"
+        }
+      ]
+    },
+    {
+      "text": "Too many solo nights",
+      "startMs": 2920,
+      "endMs": 5040,
+      "words": [
+        {
+          "startMs": 2920,
+          "endMs": 3220,
+          "text": "Too "
+        },
+        {
+          "startMs": 3220,
+          "endMs": 3470,
+          "text": "many "
+        },
+        {
+          "startMs": 3600,
+          "endMs": 4270,
+          "text": "solo "
+        },
+        {
+          "startMs": 4320,
+          "endMs": 5040,
+          "text": "nights"
+        }
+      ]
+    },
+    {
+      "text": "I'll be back in your arms at midnight",
+      "startMs": 5040,
+      "endMs": 9320,
+      "words": [
+        {
+          "startMs": 5040,
+          "endMs": 5350,
+          "text": "I'll "
+        },
+        {
+          "startMs": 5350,
+          "endMs": 5580,
+          "text": "be "
+        },
+        {
+          "startMs": 5580,
+          "endMs": 5870,
+          "text": "back "
+        },
+        {
+          "startMs": 5960,
+          "endMs": 6240,
+          "text": "in "
+        },
+        {
+          "startMs": 6240,
+          "endMs": 6510,
+          "text": "your "
+        },
+        {
+          "startMs": 6510,
+          "endMs": 6910,
+          "text": "arms "
+        },
+        {
+          "startMs": 6920,
+          "endMs": 7230,
+          "text": "at "
+        },
+        {
+          "startMs": 7230,
+          "endMs": 9320,
+          "text": "midnight"
+        }
+      ]
+    },
+    {
+      "text": "Hold me 'cause I'm scared to be lonely",
+      "startMs": 9320,
+      "endMs": 12920,
+      "words": [
+        {
+          "startMs": 9320,
+          "endMs": 9670,
+          "text": "Hold "
+        },
+        {
+          "startMs": 9800,
+          "endMs": 10110,
+          "text": "me "
+        },
+        {
+          "startMs": 10240,
+          "endMs": 10660,
+          "text": "'cause "
+        },
+        {
+          "startMs": 10660,
+          "endMs": 10820,
+          "text": "I'm "
+        },
+        {
+          "startMs": 10820,
+          "endMs": 11150,
+          "text": "scared "
+        },
+        {
+          "startMs": 11160,
+          "endMs": 11460,
+          "text": "to "
+        },
+        {
+          "startMs": 11460,
+          "endMs": 11750,
+          "text": "be "
+        },
+        {
+          "startMs": 11750,
+          "endMs": 12920,
+          "text": "lonely"
+        }
+      ]
+    },
+    {
+      "text": "Too many heartaches and I'm",
+      "startMs": 12920,
+      "endMs": 18190,
+      "words": [
+        {
+          "startMs": 12920,
+          "endMs": 13220,
+          "text": "Too "
+        },
+        {
+          "startMs": 13220,
+          "endMs": 13470,
+          "text": "many "
+        },
+        {
+          "startMs": 14000,
+          "endMs": 15270,
+          "text": "heartaches "
+        },
+        {
+          "startMs": 15560,
+          "endMs": 15860,
+          "text": "and "
+        },
+        {
+          "startMs": 15860,
+          "endMs": 18190,
+          "text": "I'm"
+        }
+      ]
+    },
+    {
+      "text": "'Cause you said it'd be easy",
+      "startMs": 22640,
+      "endMs": 26790,
+      "words": [
+        {
+          "startMs": 22640,
+          "endMs": 22990,
+          "text": "'Cause "
+        },
+        {
+          "startMs": 22990,
+          "endMs": 23200,
+          "text": "you "
+        },
+        {
+          "startMs": 23200,
+          "endMs": 23470,
+          "text": "said "
+        },
+        {
+          "startMs": 23520,
+          "endMs": 23860,
+          "text": "it'd "
+        },
+        {
+          "startMs": 23860,
+          "endMs": 24110,
+          "text": "be "
+        },
+        {
+          "startMs": 24160,
+          "endMs": 26790,
+          "text": "easy"
+        }
+      ]
+    },
+    {
+      "text": "And I'm done just believe me",
+      "startMs": 30320,
+      "endMs": 34390,
+      "words": [
+        {
+          "startMs": 30320,
+          "endMs": 30620,
+          "text": "And "
+        },
+        {
+          "startMs": 30620,
+          "endMs": 30860,
+          "text": "I'm "
+        },
+        {
+          "startMs": 30860,
+          "endMs": 31070,
+          "text": "done "
+        },
+        {
+          "startMs": 31120,
+          "endMs": 31420,
+          "text": "just "
+        },
+        {
+          "startMs": 31420,
+          "endMs": 31710,
+          "text": "believe "
+        },
+        {
+          "startMs": 32080,
+          "endMs": 34390,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "'Cause you said it'd be easy",
+      "startMs": 37880,
+      "endMs": 41830,
+      "words": [
+        {
+          "startMs": 37880,
+          "endMs": 38190,
+          "text": "'Cause "
+        },
+        {
+          "startMs": 38190,
+          "endMs": 38420,
+          "text": "you "
+        },
+        {
+          "startMs": 38420,
+          "endMs": 38710,
+          "text": "said "
+        },
+        {
+          "startMs": 38760,
+          "endMs": 39110,
+          "text": "it'd "
+        },
+        {
+          "startMs": 39110,
+          "endMs": 39350,
+          "text": "be "
+        },
+        {
+          "startMs": 39350,
+          "endMs": 41830,
+          "text": "easy"
+        }
+      ]
+    },
+    {
+      "text": "And I'm done just believe me",
+      "startMs": 45560,
+      "endMs": 48360,
+      "words": [
+        {
+          "startMs": 45560,
+          "endMs": 45860,
+          "text": "And "
+        },
+        {
+          "startMs": 45860,
+          "endMs": 46100,
+          "text": "I'm "
+        },
+        {
+          "startMs": 46100,
+          "endMs": 46310,
+          "text": "done "
+        },
+        {
+          "startMs": 46360,
+          "endMs": 46660,
+          "text": "just "
+        },
+        {
+          "startMs": 46660,
+          "endMs": 46950,
+          "text": "believe "
+        },
+        {
+          "startMs": 47400,
+          "endMs": 48360,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Heartaches and I'm done just believe me",
+      "startMs": 48360,
+      "endMs": 53070,
+      "words": [
+        {
+          "startMs": 48360,
+          "endMs": 48830,
+          "text": "Heartaches "
+        },
+        {
+          "startMs": 48880,
+          "endMs": 49190,
+          "text": "and "
+        },
+        {
+          "startMs": 49190,
+          "endMs": 49460,
+          "text": "I'm "
+        },
+        {
+          "startMs": 49460,
+          "endMs": 49670,
+          "text": "done "
+        },
+        {
+          "startMs": 49720,
+          "endMs": 50020,
+          "text": "just "
+        },
+        {
+          "startMs": 50020,
+          "endMs": 50310,
+          "text": "believe "
+        },
+        {
+          "startMs": 50760,
+          "endMs": 53070,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "And now play it down",
+      "startMs": 54640,
+      "endMs": 56310,
+      "words": [
+        {
+          "startMs": 54640,
+          "endMs": 54920,
+          "text": "And "
+        },
+        {
+          "startMs": 54920,
+          "endMs": 55190,
+          "text": "now "
+        },
+        {
+          "startMs": 55520,
+          "endMs": 55820,
+          "text": "play "
+        },
+        {
+          "startMs": 55820,
+          "endMs": 56060,
+          "text": "it "
+        },
+        {
+          "startMs": 56060,
+          "endMs": 56310,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "'Cause you said it'd be easy",
+      "startMs": 56400,
+      "endMs": 60390,
+      "words": [
+        {
+          "startMs": 56400,
+          "endMs": 56790,
+          "text": "'Cause "
+        },
+        {
+          "startMs": 56790,
+          "endMs": 57020,
+          "text": "you "
+        },
+        {
+          "startMs": 57020,
+          "endMs": 57260,
+          "text": "said "
+        },
+        {
+          "startMs": 57260,
+          "endMs": 57710,
+          "text": "it'd "
+        },
+        {
+          "startMs": 57710,
+          "endMs": 57950,
+          "text": "be "
+        },
+        {
+          "startMs": 57950,
+          "endMs": 60390,
+          "text": "easy"
+        }
+      ]
+    },
+    {
+      "text": "Too many lonely days",
+      "startMs": 61920,
+      "endMs": 63880,
+      "words": [
+        {
+          "startMs": 61920,
+          "endMs": 62240,
+          "text": "Too "
+        },
+        {
+          "startMs": 62240,
+          "endMs": 62510,
+          "text": "many "
+        },
+        {
+          "startMs": 62720,
+          "endMs": 63110,
+          "text": "lonely "
+        },
+        {
+          "startMs": 63440,
+          "endMs": 63880,
+          "text": "days"
+        }
+      ]
+    },
+    {
+      "text": "Too many solo nights",
+      "startMs": 63880,
+      "endMs": 66000,
+      "words": [
+        {
+          "startMs": 63880,
+          "endMs": 64200,
+          "text": "Too "
+        },
+        {
+          "startMs": 64200,
+          "endMs": 64470,
+          "text": "many "
+        },
+        {
+          "startMs": 64560,
+          "endMs": 65230,
+          "text": "solo "
+        },
+        {
+          "startMs": 65280,
+          "endMs": 66000,
+          "text": "nights"
+        }
+      ]
+    },
+    {
+      "text": "I'll be back in your arms at midnight",
+      "startMs": 66000,
+      "endMs": 70280,
+      "words": [
+        {
+          "startMs": 66000,
+          "endMs": 66310,
+          "text": "I'll "
+        },
+        {
+          "startMs": 66310,
+          "endMs": 66540,
+          "text": "be "
+        },
+        {
+          "startMs": 66540,
+          "endMs": 66830,
+          "text": "back "
+        },
+        {
+          "startMs": 66880,
+          "endMs": 67180,
+          "text": "in "
+        },
+        {
+          "startMs": 67180,
+          "endMs": 67470,
+          "text": "your "
+        },
+        {
+          "startMs": 67480,
+          "endMs": 67950,
+          "text": "arms "
+        },
+        {
+          "startMs": 67950,
+          "endMs": 68190,
+          "text": "at "
+        },
+        {
+          "startMs": 68190,
+          "endMs": 70280,
+          "text": "midnight"
+        }
+      ]
+    },
+    {
+      "text": "Hold me 'cause I'm scared to be lonely",
+      "startMs": 70280,
+      "endMs": 73840,
+      "words": [
+        {
+          "startMs": 70280,
+          "endMs": 70630,
+          "text": "Hold "
+        },
+        {
+          "startMs": 70720,
+          "endMs": 71030,
+          "text": "me "
+        },
+        {
+          "startMs": 71200,
+          "endMs": 71620,
+          "text": "'cause "
+        },
+        {
+          "startMs": 71620,
+          "endMs": 71860,
+          "text": "I'm "
+        },
+        {
+          "startMs": 71860,
+          "endMs": 72110,
+          "text": "scared "
+        },
+        {
+          "startMs": 72120,
+          "endMs": 72420,
+          "text": "to "
+        },
+        {
+          "startMs": 72420,
+          "endMs": 72710,
+          "text": "be "
+        },
+        {
+          "startMs": 72710,
+          "endMs": 73840,
+          "text": "lonely"
+        }
+      ]
+    },
+    {
+      "text": "Too many heartaches and l'm",
+      "startMs": 73840,
+      "endMs": 79110,
+      "words": [
+        {
+          "startMs": 73840,
+          "endMs": 74150,
+          "text": "Too "
+        },
+        {
+          "startMs": 74150,
+          "endMs": 74390,
+          "text": "many "
+        },
+        {
+          "startMs": 74960,
+          "endMs": 76140,
+          "text": "heartaches "
+        },
+        {
+          "startMs": 76140,
+          "endMs": 76390,
+          "text": "and "
+        },
+        {
+          "startMs": 76390,
+          "endMs": 79110,
+          "text": "l'm"
+        }
+      ]
+    },
+    {
+      "text": "'Cause you said it'd be easy",
+      "startMs": 83600,
+      "endMs": 87750,
+      "words": [
+        {
+          "startMs": 83600,
+          "endMs": 83910,
+          "text": "'Cause "
+        },
+        {
+          "startMs": 83910,
+          "endMs": 84100,
+          "text": "you "
+        },
+        {
+          "startMs": 84100,
+          "endMs": 84350,
+          "text": "said "
+        },
+        {
+          "startMs": 84480,
+          "endMs": 84830,
+          "text": "it'd "
+        },
+        {
+          "startMs": 84830,
+          "endMs": 85070,
+          "text": "be "
+        },
+        {
+          "startMs": 85070,
+          "endMs": 87750,
+          "text": "easy"
+        }
+      ]
+    },
+    {
+      "text": "And I'm done just believe me",
+      "startMs": 91280,
+      "endMs": 95070,
+      "words": [
+        {
+          "startMs": 91280,
+          "endMs": 91580,
+          "text": "And "
+        },
+        {
+          "startMs": 91580,
+          "endMs": 91820,
+          "text": "I'm "
+        },
+        {
+          "startMs": 91820,
+          "endMs": 92030,
+          "text": "done "
+        },
+        {
+          "startMs": 92080,
+          "endMs": 92380,
+          "text": "just "
+        },
+        {
+          "startMs": 92380,
+          "endMs": 92670,
+          "text": "believe "
+        },
+        {
+          "startMs": 92760,
+          "endMs": 95070,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "'Cause you said it'd be easy",
+      "startMs": 98840,
+      "endMs": 104070,
+      "words": [
+        {
+          "startMs": 98840,
+          "endMs": 99150,
+          "text": "'Cause "
+        },
+        {
+          "startMs": 99150,
+          "endMs": 99360,
+          "text": "you "
+        },
+        {
+          "startMs": 99360,
+          "endMs": 99630,
+          "text": "said "
+        },
+        {
+          "startMs": 99720,
+          "endMs": 100070,
+          "text": "it'd "
+        },
+        {
+          "startMs": 100070,
+          "endMs": 100310,
+          "text": "be "
+        },
+        {
+          "startMs": 100310,
+          "endMs": 104070,
+          "text": "easy"
+        }
+      ]
+    },
+    {
+      "text": "And I'm done just believe me",
+      "startMs": 106520,
+      "endMs": 110710,
+      "words": [
+        {
+          "startMs": 106520,
+          "endMs": 106820,
+          "text": "And "
+        },
+        {
+          "startMs": 106820,
+          "endMs": 107020,
+          "text": "I'm "
+        },
+        {
+          "startMs": 107020,
+          "endMs": 107270,
+          "text": "done "
+        },
+        {
+          "startMs": 107320,
+          "endMs": 107620,
+          "text": "just "
+        },
+        {
+          "startMs": 107620,
+          "endMs": 107910,
+          "text": "believe "
+        },
+        {
+          "startMs": 108400,
+          "endMs": 110710,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "startMs": 110710,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：旺财和他的友友们",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：旺财和他的友友们",
+          "startMs": 110710,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

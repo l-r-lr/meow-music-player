@@ -1,0 +1,1234 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Laufey,Spencer Stewart",
+      "words": [
+        {
+          "text": "作曲：Laufey,Spencer Stewart",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Notice how",
+      "startMs": 0,
+      "endMs": 1620,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 1230,
+          "text": "Notice "
+        },
+        {
+          "startMs": 1230,
+          "endMs": 1620,
+          "text": "how"
+        }
+      ]
+    },
+    {
+      "text": "I get quiet when there's no one else around",
+      "startMs": 2360,
+      "endMs": 6090,
+      "words": [
+        {
+          "startMs": 2360,
+          "endMs": 2740,
+          "text": "I "
+        },
+        {
+          "startMs": 2740,
+          "endMs": 3110,
+          "text": "get "
+        },
+        {
+          "startMs": 3110,
+          "endMs": 3550,
+          "text": "quiet "
+        },
+        {
+          "startMs": 3720,
+          "endMs": 4110,
+          "text": "when "
+        },
+        {
+          "startMs": 4110,
+          "endMs": 4530,
+          "text": "there's "
+        },
+        {
+          "startMs": 4530,
+          "endMs": 4820,
+          "text": "no "
+        },
+        {
+          "startMs": 4820,
+          "endMs": 5190,
+          "text": "one "
+        },
+        {
+          "startMs": 5240,
+          "endMs": 5400,
+          "text": "else "
+        },
+        {
+          "startMs": 5400,
+          "endMs": 6090,
+          "text": "around"
+        }
+      ]
+    },
+    {
+      "text": "Me and you and awkward silence",
+      "startMs": 7880,
+      "endMs": 10720,
+      "words": [
+        {
+          "startMs": 7880,
+          "endMs": 8240,
+          "text": "Me "
+        },
+        {
+          "startMs": 8240,
+          "endMs": 8580,
+          "text": "and "
+        },
+        {
+          "startMs": 8580,
+          "endMs": 8920,
+          "text": "you "
+        },
+        {
+          "startMs": 8920,
+          "endMs": 9270,
+          "text": "and "
+        },
+        {
+          "startMs": 9270,
+          "endMs": 9910,
+          "text": "awkward "
+        },
+        {
+          "startMs": 9910,
+          "endMs": 10720,
+          "text": "silence"
+        }
+      ]
+    },
+    {
+      "text": "Don't you dare look at me that way",
+      "startMs": 10720,
+      "endMs": 15210,
+      "words": [
+        {
+          "startMs": 10720,
+          "endMs": 11270,
+          "text": "Don't "
+        },
+        {
+          "startMs": 11320,
+          "endMs": 11710,
+          "text": "you "
+        },
+        {
+          "startMs": 11760,
+          "endMs": 12230,
+          "text": "dare "
+        },
+        {
+          "startMs": 12840,
+          "endMs": 13200,
+          "text": "look "
+        },
+        {
+          "startMs": 13200,
+          "endMs": 13520,
+          "text": "at "
+        },
+        {
+          "startMs": 13520,
+          "endMs": 13870,
+          "text": "me "
+        },
+        {
+          "startMs": 14040,
+          "endMs": 14650,
+          "text": "that "
+        },
+        {
+          "startMs": 14650,
+          "endMs": 15210,
+          "text": "way"
+        }
+      ]
+    },
+    {
+      "text": "I don't need reminders of how you don't feel the same",
+      "startMs": 16080,
+      "endMs": 19930,
+      "words": [
+        {
+          "startMs": 16080,
+          "endMs": 16470,
+          "text": "I "
+        },
+        {
+          "startMs": 16470,
+          "endMs": 16820,
+          "text": "don't "
+        },
+        {
+          "startMs": 16820,
+          "endMs": 17320,
+          "text": "need "
+        },
+        {
+          "startMs": 17320,
+          "endMs": 17910,
+          "text": "reminders "
+        },
+        {
+          "startMs": 17910,
+          "endMs": 18570,
+          "text": "of "
+        },
+        {
+          "startMs": 18570,
+          "endMs": 18960,
+          "text": "how "
+        },
+        {
+          "startMs": 18960,
+          "endMs": 19220,
+          "text": "you "
+        },
+        {
+          "startMs": 19220,
+          "endMs": 19460,
+          "text": "don't "
+        },
+        {
+          "startMs": 19460,
+          "endMs": 19640,
+          "text": "feel "
+        },
+        {
+          "startMs": 19640,
+          "endMs": 19800,
+          "text": "the "
+        },
+        {
+          "startMs": 19800,
+          "endMs": 19930,
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "text": "(Jalen you've been going crazy)",
+      "startMs": 20070,
+      "endMs": 20850,
+      "words": [
+        {
+          "startMs": 20070,
+          "endMs": 20190,
+          "text": "(Jalen "
+        },
+        {
+          "startMs": 20190,
+          "endMs": 20310,
+          "text": "you've "
+        },
+        {
+          "startMs": 20310,
+          "endMs": 20440,
+          "text": "been "
+        },
+        {
+          "startMs": 20440,
+          "endMs": 20590,
+          "text": "going "
+        },
+        {
+          "startMs": 20590,
+          "endMs": 20850,
+          "text": "crazy)"
+        }
+      ]
+    },
+    {
+      "text": "Oh, the burning pain",
+      "startMs": 21040,
+      "endMs": 24280,
+      "words": [
+        {
+          "startMs": 21040,
+          "endMs": 21420,
+          "text": "Oh, "
+        },
+        {
+          "startMs": 21420,
+          "endMs": 21790,
+          "text": "the "
+        },
+        {
+          "startMs": 21790,
+          "endMs": 22990,
+          "text": "burning "
+        },
+        {
+          "startMs": 22990,
+          "endMs": 24280,
+          "text": "pain"
+        }
+      ]
+    },
+    {
+      "text": "Listening to you harp on 'bout some",
+      "startMs": 24280,
+      "endMs": 27070,
+      "words": [
+        {
+          "startMs": 24280,
+          "endMs": 25060,
+          "text": "Listening "
+        },
+        {
+          "startMs": 25060,
+          "endMs": 25360,
+          "text": "to "
+        },
+        {
+          "startMs": 25360,
+          "endMs": 25710,
+          "text": "you "
+        },
+        {
+          "startMs": 25710,
+          "endMs": 26040,
+          "text": "harp "
+        },
+        {
+          "startMs": 26040,
+          "endMs": 26390,
+          "text": "on "
+        },
+        {
+          "startMs": 26390,
+          "endMs": 26680,
+          "text": "'bout "
+        },
+        {
+          "startMs": 26680,
+          "endMs": 27070,
+          "text": "some"
+        }
+      ]
+    },
+    {
+      "text": "New soulmate",
+      "startMs": 27240,
+      "endMs": 29680,
+      "words": [
+        {
+          "startMs": 27240,
+          "endMs": 27630,
+          "text": "New "
+        },
+        {
+          "startMs": 28040,
+          "endMs": 29680,
+          "text": "soulmate"
+        }
+      ]
+    },
+    {
+      "text": "She's so perfect",
+      "startMs": 29680,
+      "endMs": 30990,
+      "words": [
+        {
+          "startMs": 29680,
+          "endMs": 30210,
+          "text": "She's "
+        },
+        {
+          "startMs": 30210,
+          "endMs": 30510,
+          "text": "so "
+        },
+        {
+          "startMs": 30510,
+          "endMs": 30990,
+          "text": "perfect"
+        }
+      ]
+    },
+    {
+      "text": "Blah, blah, blah",
+      "startMs": 31040,
+      "endMs": 32270,
+      "words": [
+        {
+          "startMs": 31040,
+          "endMs": 31590,
+          "text": "Blah, "
+        },
+        {
+          "startMs": 31590,
+          "endMs": 31940,
+          "text": "blah, "
+        },
+        {
+          "startMs": 31940,
+          "endMs": 32270,
+          "text": "blah"
+        }
+      ]
+    },
+    {
+      "text": "Oh, how I wish, you'll wake up one day",
+      "startMs": 32270,
+      "endMs": 38000,
+      "words": [
+        {
+          "startMs": 32270,
+          "endMs": 32590,
+          "text": "Oh, "
+        },
+        {
+          "startMs": 32680,
+          "endMs": 33070,
+          "text": "how "
+        },
+        {
+          "startMs": 33240,
+          "endMs": 33630,
+          "text": "I "
+        },
+        {
+          "startMs": 33720,
+          "endMs": 34230,
+          "text": "wish, "
+        },
+        {
+          "startMs": 34760,
+          "endMs": 35300,
+          "text": "you'll "
+        },
+        {
+          "startMs": 35300,
+          "endMs": 35520,
+          "text": "wake "
+        },
+        {
+          "startMs": 35520,
+          "endMs": 35870,
+          "text": "up "
+        },
+        {
+          "startMs": 36000,
+          "endMs": 36390,
+          "text": "one "
+        },
+        {
+          "startMs": 36480,
+          "endMs": 38000,
+          "text": "day"
+        }
+      ]
+    },
+    {
+      "text": "Run to me, confess your love at least just let me say",
+      "startMs": 38000,
+      "endMs": 42400,
+      "words": [
+        {
+          "startMs": 38000,
+          "endMs": 38380,
+          "text": "Run "
+        },
+        {
+          "startMs": 38380,
+          "endMs": 38750,
+          "text": "to "
+        },
+        {
+          "startMs": 38750,
+          "endMs": 39070,
+          "text": "me, "
+        },
+        {
+          "startMs": 39070,
+          "endMs": 39760,
+          "text": "confess "
+        },
+        {
+          "startMs": 39760,
+          "endMs": 40080,
+          "text": "your "
+        },
+        {
+          "startMs": 40080,
+          "endMs": 40430,
+          "text": "love "
+        },
+        {
+          "startMs": 40440,
+          "endMs": 40830,
+          "text": "at "
+        },
+        {
+          "startMs": 40830,
+          "endMs": 41200,
+          "text": "least "
+        },
+        {
+          "startMs": 41200,
+          "endMs": 41500,
+          "text": "just "
+        },
+        {
+          "startMs": 41500,
+          "endMs": 41820,
+          "text": "let "
+        },
+        {
+          "startMs": 41820,
+          "endMs": 42070,
+          "text": "me "
+        },
+        {
+          "startMs": 42070,
+          "endMs": 42400,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "That",
+      "startMs": 43000,
+      "endMs": 43720,
+      "words": [
+        {
+          "startMs": 43000,
+          "endMs": 43720,
+          "text": "That"
+        }
+      ]
+    },
+    {
+      "text": "When I talk to you",
+      "startMs": 43720,
+      "endMs": 46110,
+      "words": [
+        {
+          "startMs": 43720,
+          "endMs": 44110,
+          "text": "When "
+        },
+        {
+          "startMs": 44240,
+          "endMs": 44630,
+          "text": "I "
+        },
+        {
+          "startMs": 44720,
+          "endMs": 45110,
+          "text": "talk "
+        },
+        {
+          "startMs": 45240,
+          "endMs": 45630,
+          "text": "to "
+        },
+        {
+          "startMs": 45720,
+          "endMs": 46110,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Oh, cupid walks right through",
+      "startMs": 46110,
+      "endMs": 48800,
+      "words": [
+        {
+          "startMs": 46110,
+          "endMs": 46430,
+          "text": "Oh, "
+        },
+        {
+          "startMs": 46430,
+          "endMs": 47350,
+          "text": "cupid "
+        },
+        {
+          "startMs": 47400,
+          "endMs": 47950,
+          "text": "walks "
+        },
+        {
+          "startMs": 47960,
+          "endMs": 48350,
+          "text": "right "
+        },
+        {
+          "startMs": 48440,
+          "endMs": 48800,
+          "text": "through"
+        }
+      ]
+    },
+    {
+      "text": "And shoots an arrow through my heart",
+      "startMs": 48800,
+      "endMs": 54280,
+      "words": [
+        {
+          "startMs": 48800,
+          "endMs": 49150,
+          "text": "And "
+        },
+        {
+          "startMs": 49150,
+          "endMs": 49630,
+          "text": "shoots "
+        },
+        {
+          "startMs": 49720,
+          "endMs": 50110,
+          "text": "an "
+        },
+        {
+          "startMs": 50240,
+          "endMs": 51150,
+          "text": "arrow "
+        },
+        {
+          "startMs": 51200,
+          "endMs": 51580,
+          "text": "through "
+        },
+        {
+          "startMs": 51580,
+          "endMs": 51950,
+          "text": "my "
+        },
+        {
+          "startMs": 51950,
+          "endMs": 54280,
+          "text": "heart"
+        }
+      ]
+    },
+    {
+      "text": "And I sound like a loon",
+      "startMs": 54280,
+      "endMs": 57080,
+      "words": [
+        {
+          "startMs": 54280,
+          "endMs": 54660,
+          "text": "And "
+        },
+        {
+          "startMs": 54660,
+          "endMs": 55030,
+          "text": "I "
+        },
+        {
+          "startMs": 55080,
+          "endMs": 55550,
+          "text": "sound "
+        },
+        {
+          "startMs": 55640,
+          "endMs": 56030,
+          "text": "like "
+        },
+        {
+          "startMs": 56200,
+          "endMs": 56590,
+          "text": "a "
+        },
+        {
+          "startMs": 56680,
+          "endMs": 57080,
+          "text": "loon"
+        }
+      ]
+    },
+    {
+      "text": "But don't you feel it too?",
+      "startMs": 57080,
+      "endMs": 59920,
+      "words": [
+        {
+          "startMs": 57080,
+          "endMs": 57430,
+          "text": "But "
+        },
+        {
+          "startMs": 57430,
+          "endMs": 57830,
+          "text": "don't "
+        },
+        {
+          "startMs": 57920,
+          "endMs": 58310,
+          "text": "you "
+        },
+        {
+          "startMs": 58320,
+          "endMs": 58710,
+          "text": "feel "
+        },
+        {
+          "startMs": 58960,
+          "endMs": 59350,
+          "text": "it "
+        },
+        {
+          "startMs": 59400,
+          "endMs": 59920,
+          "text": "too?"
+        }
+      ]
+    },
+    {
+      "text": "Confess I've loved you from the start",
+      "startMs": 59920,
+      "endMs": 63790,
+      "words": [
+        {
+          "startMs": 59920,
+          "endMs": 60590,
+          "text": "Confess "
+        },
+        {
+          "startMs": 60680,
+          "endMs": 61340,
+          "text": "I've "
+        },
+        {
+          "startMs": 61340,
+          "endMs": 61590,
+          "text": "loved "
+        },
+        {
+          "startMs": 61680,
+          "endMs": 62070,
+          "text": "you "
+        },
+        {
+          "startMs": 62200,
+          "endMs": 62580,
+          "text": "from "
+        },
+        {
+          "startMs": 62580,
+          "endMs": 62930,
+          "text": "the "
+        },
+        {
+          "startMs": 62930,
+          "endMs": 63790,
+          "text": "start"
+        }
+      ]
+    },
+    {
+      "text": "Burning pain",
+      "startMs": 65560,
+      "endMs": 68160,
+      "words": [
+        {
+          "startMs": 65560,
+          "endMs": 66870,
+          "text": "Burning "
+        },
+        {
+          "startMs": 66870,
+          "endMs": 68160,
+          "text": "pain"
+        }
+      ]
+    },
+    {
+      "text": "Listening to you harp on 'bout some",
+      "startMs": 68160,
+      "endMs": 71120,
+      "words": [
+        {
+          "startMs": 68160,
+          "endMs": 68940,
+          "text": "Listening "
+        },
+        {
+          "startMs": 68940,
+          "endMs": 69240,
+          "text": "to "
+        },
+        {
+          "startMs": 69240,
+          "endMs": 69590,
+          "text": "you "
+        },
+        {
+          "startMs": 69590,
+          "endMs": 69970,
+          "text": "harp "
+        },
+        {
+          "startMs": 69970,
+          "endMs": 70270,
+          "text": "on "
+        },
+        {
+          "startMs": 70270,
+          "endMs": 70630,
+          "text": "'bout "
+        },
+        {
+          "startMs": 70630,
+          "endMs": 71120,
+          "text": "some"
+        }
+      ]
+    },
+    {
+      "text": "New soulmate",
+      "startMs": 71120,
+      "endMs": 73600,
+      "words": [
+        {
+          "startMs": 71120,
+          "endMs": 71510,
+          "text": "New "
+        },
+        {
+          "startMs": 71960,
+          "endMs": 73600,
+          "text": "soulmate"
+        }
+      ]
+    },
+    {
+      "text": "She's so perfect",
+      "startMs": 73600,
+      "endMs": 74870,
+      "words": [
+        {
+          "startMs": 73600,
+          "endMs": 74090,
+          "text": "She's "
+        },
+        {
+          "startMs": 74090,
+          "endMs": 74390,
+          "text": "so "
+        },
+        {
+          "startMs": 74390,
+          "endMs": 74870,
+          "text": "perfect"
+        }
+      ]
+    },
+    {
+      "text": "Blah blah, blah",
+      "startMs": 75020,
+      "endMs": 75850,
+      "words": [
+        {
+          "startMs": 75020,
+          "endMs": 75320,
+          "text": "Blah "
+        },
+        {
+          "startMs": 75320,
+          "endMs": 75600,
+          "text": "blah, "
+        },
+        {
+          "startMs": 75600,
+          "endMs": 75850,
+          "text": "blah"
+        }
+      ]
+    },
+    {
+      "text": "Oh, how I wish, you'll wake up one day",
+      "startMs": 76150,
+      "endMs": 81880,
+      "words": [
+        {
+          "startMs": 76150,
+          "endMs": 76510,
+          "text": "Oh, "
+        },
+        {
+          "startMs": 76560,
+          "endMs": 76950,
+          "text": "how "
+        },
+        {
+          "startMs": 77120,
+          "endMs": 77510,
+          "text": "I "
+        },
+        {
+          "startMs": 77600,
+          "endMs": 78110,
+          "text": "wish, "
+        },
+        {
+          "startMs": 78640,
+          "endMs": 79100,
+          "text": "you'll "
+        },
+        {
+          "startMs": 79100,
+          "endMs": 79400,
+          "text": "wake "
+        },
+        {
+          "startMs": 79400,
+          "endMs": 79750,
+          "text": "up "
+        },
+        {
+          "startMs": 79880,
+          "endMs": 80270,
+          "text": "one "
+        },
+        {
+          "startMs": 80360,
+          "endMs": 81880,
+          "text": "day"
+        }
+      ]
+    },
+    {
+      "text": "Run to me, confess your love at least just let me say",
+      "startMs": 81880,
+      "endMs": 86200,
+      "words": [
+        {
+          "startMs": 81880,
+          "endMs": 82270,
+          "text": "Run "
+        },
+        {
+          "startMs": 82280,
+          "endMs": 82670,
+          "text": "to "
+        },
+        {
+          "startMs": 82670,
+          "endMs": 82950,
+          "text": "me, "
+        },
+        {
+          "startMs": 82950,
+          "endMs": 83640,
+          "text": "confess "
+        },
+        {
+          "startMs": 83640,
+          "endMs": 83960,
+          "text": "your "
+        },
+        {
+          "startMs": 83960,
+          "endMs": 84310,
+          "text": "love "
+        },
+        {
+          "startMs": 84360,
+          "endMs": 84750,
+          "text": "at "
+        },
+        {
+          "startMs": 84750,
+          "endMs": 85080,
+          "text": "least "
+        },
+        {
+          "startMs": 85080,
+          "endMs": 85400,
+          "text": "just "
+        },
+        {
+          "startMs": 85400,
+          "endMs": 85720,
+          "text": "let "
+        },
+        {
+          "startMs": 85720,
+          "endMs": 85900,
+          "text": "me "
+        },
+        {
+          "startMs": 85900,
+          "endMs": 86200,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "That",
+      "startMs": 86880,
+      "endMs": 87600,
+      "words": [
+        {
+          "startMs": 86880,
+          "endMs": 87600,
+          "text": "That"
+        }
+      ]
+    },
+    {
+      "text": "When I talk to you",
+      "startMs": 87600,
+      "endMs": 89990,
+      "words": [
+        {
+          "startMs": 87600,
+          "endMs": 87990,
+          "text": "When "
+        },
+        {
+          "startMs": 88120,
+          "endMs": 88510,
+          "text": "I "
+        },
+        {
+          "startMs": 88600,
+          "endMs": 88990,
+          "text": "talk "
+        },
+        {
+          "startMs": 89120,
+          "endMs": 89510,
+          "text": "to "
+        },
+        {
+          "startMs": 89600,
+          "endMs": 89990,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Oh, cupid walks right through",
+      "startMs": 89990,
+      "endMs": 92700,
+      "words": [
+        {
+          "startMs": 89990,
+          "endMs": 90350,
+          "text": "Oh, "
+        },
+        {
+          "startMs": 90350,
+          "endMs": 91230,
+          "text": "cupid "
+        },
+        {
+          "startMs": 91280,
+          "endMs": 91830,
+          "text": "walks "
+        },
+        {
+          "startMs": 91880,
+          "endMs": 92270,
+          "text": "right "
+        },
+        {
+          "startMs": 92320,
+          "endMs": 92700,
+          "text": "through"
+        }
+      ]
+    },
+    {
+      "text": "And shoots an arrow through my heart",
+      "startMs": 92700,
+      "endMs": 98160,
+      "words": [
+        {
+          "startMs": 92700,
+          "endMs": 93070,
+          "text": "And "
+        },
+        {
+          "startMs": 93070,
+          "endMs": 93620,
+          "text": "shoots "
+        },
+        {
+          "startMs": 93620,
+          "endMs": 93990,
+          "text": "an "
+        },
+        {
+          "startMs": 94120,
+          "endMs": 95030,
+          "text": "arrow "
+        },
+        {
+          "startMs": 95080,
+          "endMs": 95470,
+          "text": "through "
+        },
+        {
+          "startMs": 95480,
+          "endMs": 95870,
+          "text": "my "
+        },
+        {
+          "startMs": 95870,
+          "endMs": 98160,
+          "text": "heart"
+        }
+      ]
+    },
+    {
+      "text": "And I sound like a loon",
+      "startMs": 98160,
+      "endMs": 100980,
+      "words": [
+        {
+          "startMs": 98160,
+          "endMs": 98540,
+          "text": "And "
+        },
+        {
+          "startMs": 98540,
+          "endMs": 98910,
+          "text": "I "
+        },
+        {
+          "startMs": 99000,
+          "endMs": 99430,
+          "text": "sound "
+        },
+        {
+          "startMs": 99480,
+          "endMs": 99870,
+          "text": "like "
+        },
+        {
+          "startMs": 100080,
+          "endMs": 100470,
+          "text": "a "
+        },
+        {
+          "startMs": 100560,
+          "endMs": 100980,
+          "text": "loon"
+        }
+      ]
+    },
+    {
+      "text": "But don't you feel it too?",
+      "startMs": 100980,
+      "endMs": 103590,
+      "words": [
+        {
+          "startMs": 100980,
+          "endMs": 101310,
+          "text": "But "
+        },
+        {
+          "startMs": 101310,
+          "endMs": 101790,
+          "text": "don't "
+        },
+        {
+          "startMs": 101800,
+          "endMs": 102190,
+          "text": "you "
+        },
+        {
+          "startMs": 102280,
+          "endMs": 102670,
+          "text": "feel "
+        },
+        {
+          "startMs": 102840,
+          "endMs": 103300,
+          "text": "it "
+        },
+        {
+          "startMs": 103300,
+          "endMs": 103590,
+          "text": "too?"
+        }
+      ]
+    },
+    {
+      "text": "Confess I've loved you from the start",
+      "startMs": 103710,
+      "endMs": 107650,
+      "words": [
+        {
+          "startMs": 103710,
+          "endMs": 104470,
+          "text": "Confess "
+        },
+        {
+          "startMs": 104560,
+          "endMs": 105220,
+          "text": "I've "
+        },
+        {
+          "startMs": 105220,
+          "endMs": 105470,
+          "text": "loved "
+        },
+        {
+          "startMs": 105560,
+          "endMs": 105950,
+          "text": "you "
+        },
+        {
+          "startMs": 106080,
+          "endMs": 106460,
+          "text": "from "
+        },
+        {
+          "startMs": 106460,
+          "endMs": 106460,
+          "text": "the "
+        },
+        {
+          "startMs": 106460,
+          "endMs": 107650,
+          "text": "start"
+        }
+      ]
+    },
+    {
+      "startMs": 107650,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：小王努力不放弃",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：小王努力不放弃",
+          "startMs": 107650,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

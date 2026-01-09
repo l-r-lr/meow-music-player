@@ -1,0 +1,470 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 11560,
+      "text": "作曲：Hensonn",
+      "words": [
+        {
+          "text": "作曲：Hensonn",
+          "startMs": 0,
+          "endMs": 11560
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Between the time",
+      "startMs": 11560,
+      "endMs": 12880,
+      "words": [
+        {
+          "startMs": 11560,
+          "endMs": 12000,
+          "text": "Between "
+        },
+        {
+          "startMs": 12040,
+          "endMs": 12240,
+          "text": "the "
+        },
+        {
+          "startMs": 12240,
+          "endMs": 12880,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "And in your eyes I see stars aligned in my mind",
+      "startMs": 12880,
+      "endMs": 19220,
+      "words": [
+        {
+          "startMs": 12880,
+          "endMs": 13040,
+          "text": "And "
+        },
+        {
+          "startMs": 13040,
+          "endMs": 13320,
+          "text": "in "
+        },
+        {
+          "startMs": 13320,
+          "endMs": 13600,
+          "text": "your "
+        },
+        {
+          "startMs": 13600,
+          "endMs": 14400,
+          "text": "eyes "
+        },
+        {
+          "startMs": 15160,
+          "endMs": 15640,
+          "text": "I "
+        },
+        {
+          "startMs": 15640,
+          "endMs": 16240,
+          "text": "see "
+        },
+        {
+          "startMs": 16240,
+          "endMs": 16600,
+          "text": "stars "
+        },
+        {
+          "startMs": 16600,
+          "endMs": 17120,
+          "text": "aligned "
+        },
+        {
+          "startMs": 18000,
+          "endMs": 18040,
+          "text": "in "
+        },
+        {
+          "startMs": 18400,
+          "endMs": 18520,
+          "text": "my "
+        },
+        {
+          "startMs": 18600,
+          "endMs": 19220,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Under the stars we're free tonight",
+      "startMs": 58840,
+      "endMs": 62560,
+      "words": [
+        {
+          "startMs": 58840,
+          "endMs": 58880,
+          "text": "Under "
+        },
+        {
+          "startMs": 58880,
+          "endMs": 59280,
+          "text": "the "
+        },
+        {
+          "startMs": 59280,
+          "endMs": 60160,
+          "text": "stars "
+        },
+        {
+          "startMs": 60280,
+          "endMs": 60760,
+          "text": "we're "
+        },
+        {
+          "startMs": 60760,
+          "endMs": 61120,
+          "text": "free "
+        },
+        {
+          "startMs": 61120,
+          "endMs": 62560,
+          "text": "tonight"
+        }
+      ]
+    },
+    {
+      "text": "Your love's on fire burning so bright",
+      "startMs": 62560,
+      "endMs": 67300,
+      "words": [
+        {
+          "startMs": 62560,
+          "endMs": 63000,
+          "text": "Your "
+        },
+        {
+          "startMs": 63000,
+          "endMs": 63400,
+          "text": "love's "
+        },
+        {
+          "startMs": 63400,
+          "endMs": 63800,
+          "text": "on "
+        },
+        {
+          "startMs": 63800,
+          "endMs": 64720,
+          "text": "fire "
+        },
+        {
+          "startMs": 64800,
+          "endMs": 65640,
+          "text": "burning "
+        },
+        {
+          "startMs": 65640,
+          "endMs": 66000,
+          "text": "so "
+        },
+        {
+          "startMs": 66000,
+          "endMs": 67300,
+          "text": "bright"
+        }
+      ]
+    },
+    {
+      "text": "In this moment we belong",
+      "startMs": 67320,
+      "endMs": 71780,
+      "words": [
+        {
+          "startMs": 67320,
+          "endMs": 67880,
+          "text": "In "
+        },
+        {
+          "startMs": 67880,
+          "endMs": 68280,
+          "text": "this "
+        },
+        {
+          "startMs": 68280,
+          "endMs": 69240,
+          "text": "moment "
+        },
+        {
+          "startMs": 69360,
+          "endMs": 70160,
+          "text": "we "
+        },
+        {
+          "startMs": 70160,
+          "endMs": 71780,
+          "text": "belong"
+        }
+      ]
+    },
+    {
+      "text": "Dancing to the beat of a favorite song",
+      "startMs": 71840,
+      "endMs": 76060,
+      "words": [
+        {
+          "startMs": 71840,
+          "endMs": 72560,
+          "text": "Dancing "
+        },
+        {
+          "startMs": 72560,
+          "endMs": 72840,
+          "text": "to "
+        },
+        {
+          "startMs": 72840,
+          "endMs": 73160,
+          "text": "the "
+        },
+        {
+          "startMs": 73160,
+          "endMs": 73640,
+          "text": "beat "
+        },
+        {
+          "startMs": 73640,
+          "endMs": 74000,
+          "text": "of "
+        },
+        {
+          "startMs": 74000,
+          "endMs": 74280,
+          "text": "a "
+        },
+        {
+          "startMs": 74280,
+          "endMs": 75000,
+          "text": "favorite "
+        },
+        {
+          "startMs": 75000,
+          "endMs": 76060,
+          "text": "song"
+        }
+      ]
+    },
+    {
+      "text": "The night is ours",
+      "startMs": 114840,
+      "endMs": 116960,
+      "words": [
+        {
+          "startMs": 114840,
+          "endMs": 115080,
+          "text": "The "
+        },
+        {
+          "startMs": 115160,
+          "endMs": 115560,
+          "text": "night "
+        },
+        {
+          "startMs": 115560,
+          "endMs": 115920,
+          "text": "is "
+        },
+        {
+          "startMs": 115920,
+          "endMs": 116960,
+          "text": "ours"
+        }
+      ]
+    },
+    {
+      "text": "The night is ours",
+      "startMs": 116960,
+      "endMs": 119240,
+      "words": [
+        {
+          "startMs": 116960,
+          "endMs": 117320,
+          "text": "The "
+        },
+        {
+          "startMs": 117440,
+          "endMs": 117840,
+          "text": "night "
+        },
+        {
+          "startMs": 117840,
+          "endMs": 118280,
+          "text": "is "
+        },
+        {
+          "startMs": 118280,
+          "endMs": 119240,
+          "text": "ours"
+        }
+      ]
+    },
+    {
+      "text": "Our love and ours",
+      "startMs": 119240,
+      "endMs": 121040,
+      "words": [
+        {
+          "startMs": 119240,
+          "endMs": 119680,
+          "text": "Our "
+        },
+        {
+          "startMs": 119680,
+          "endMs": 120160,
+          "text": "love "
+        },
+        {
+          "startMs": 120360,
+          "endMs": 120560,
+          "text": "and "
+        },
+        {
+          "startMs": 120560,
+          "endMs": 121040,
+          "text": "ours"
+        }
+      ]
+    },
+    {
+      "text": "Seems like the desert flowers",
+      "startMs": 121040,
+      "endMs": 123760,
+      "words": [
+        {
+          "startMs": 121040,
+          "endMs": 121360,
+          "text": "Seems "
+        },
+        {
+          "startMs": 121360,
+          "endMs": 121680,
+          "text": "like "
+        },
+        {
+          "startMs": 121680,
+          "endMs": 121840,
+          "text": "the "
+        },
+        {
+          "startMs": 121960,
+          "endMs": 122680,
+          "text": "desert "
+        },
+        {
+          "startMs": 122680,
+          "endMs": 123760,
+          "text": "flowers"
+        }
+      ]
+    },
+    {
+      "text": "Forever here in your arms I'll stay",
+      "startMs": 123760,
+      "endMs": 128380,
+      "words": [
+        {
+          "startMs": 123760,
+          "endMs": 124960,
+          "text": "Forever "
+        },
+        {
+          "startMs": 124960,
+          "endMs": 125480,
+          "text": "here "
+        },
+        {
+          "startMs": 125720,
+          "endMs": 126080,
+          "text": "in "
+        },
+        {
+          "startMs": 126080,
+          "endMs": 126440,
+          "text": "your "
+        },
+        {
+          "startMs": 126440,
+          "endMs": 126840,
+          "text": "arms "
+        },
+        {
+          "startMs": 126840,
+          "endMs": 127280,
+          "text": "I'll "
+        },
+        {
+          "startMs": 127280,
+          "endMs": 128380,
+          "text": "stay"
+        }
+      ]
+    },
+    {
+      "text": "Under the stars we'll never fade away",
+      "startMs": 128720,
+      "endMs": 132900,
+      "words": [
+        {
+          "startMs": 128720,
+          "endMs": 129080,
+          "text": "Under "
+        },
+        {
+          "startMs": 129080,
+          "endMs": 129520,
+          "text": "the "
+        },
+        {
+          "startMs": 129520,
+          "endMs": 130080,
+          "text": "stars "
+        },
+        {
+          "startMs": 130080,
+          "endMs": 130400,
+          "text": "we'll "
+        },
+        {
+          "startMs": 130680,
+          "endMs": 130960,
+          "text": "never "
+        },
+        {
+          "startMs": 130960,
+          "endMs": 131760,
+          "text": "fade "
+        },
+        {
+          "startMs": 131760,
+          "endMs": 132900,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "startMs": 132900,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：coco",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：coco",
+          "startMs": 132900,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

@@ -1,0 +1,2134 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Kreaya",
+      "words": [
+        {
+          "text": "作曲：Kreaya",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作词：Kreaya",
+      "words": [
+        {
+          "text": "作词：Kreaya",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "The way it used to",
+      "startMs": 0,
+      "endMs": 2360,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 140,
+          "text": "The "
+        },
+        {
+          "startMs": 140,
+          "endMs": 320,
+          "text": "way "
+        },
+        {
+          "startMs": 320,
+          "endMs": 580,
+          "text": "it "
+        },
+        {
+          "startMs": 580,
+          "endMs": 830,
+          "text": "used "
+        },
+        {
+          "startMs": 1240,
+          "endMs": 2360,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Pillow cold the way it used to",
+      "startMs": 2360,
+      "endMs": 5520,
+      "words": [
+        {
+          "startMs": 2360,
+          "endMs": 2790,
+          "text": "Pillow "
+        },
+        {
+          "startMs": 2800,
+          "endMs": 3100,
+          "text": "cold "
+        },
+        {
+          "startMs": 3100,
+          "endMs": 3300,
+          "text": "the "
+        },
+        {
+          "startMs": 3300,
+          "endMs": 3500,
+          "text": "way "
+        },
+        {
+          "startMs": 3500,
+          "endMs": 3750,
+          "text": "it "
+        },
+        {
+          "startMs": 3750,
+          "endMs": 4030,
+          "text": "used "
+        },
+        {
+          "startMs": 4480,
+          "endMs": 5520,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Ain't got no one to talk to",
+      "startMs": 5520,
+      "endMs": 9280,
+      "words": [
+        {
+          "startMs": 5520,
+          "endMs": 6070,
+          "text": "Ain't "
+        },
+        {
+          "startMs": 6070,
+          "endMs": 6280,
+          "text": "got "
+        },
+        {
+          "startMs": 6280,
+          "endMs": 6500,
+          "text": "no "
+        },
+        {
+          "startMs": 6500,
+          "endMs": 6680,
+          "text": "one "
+        },
+        {
+          "startMs": 6680,
+          "endMs": 6860,
+          "text": "to "
+        },
+        {
+          "startMs": 6860,
+          "endMs": 7110,
+          "text": "talk "
+        },
+        {
+          "startMs": 7640,
+          "endMs": 9280,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Like I used to with you",
+      "startMs": 9280,
+      "endMs": 15630,
+      "words": [
+        {
+          "startMs": 9280,
+          "endMs": 9590,
+          "text": "Like "
+        },
+        {
+          "startMs": 9640,
+          "endMs": 9950,
+          "text": "I "
+        },
+        {
+          "startMs": 10040,
+          "endMs": 10430,
+          "text": "used "
+        },
+        {
+          "startMs": 10840,
+          "endMs": 11150,
+          "text": "to "
+        },
+        {
+          "startMs": 12840,
+          "endMs": 13150,
+          "text": "with "
+        },
+        {
+          "startMs": 13320,
+          "endMs": 15630,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Yeah the silence hits different like it used to",
+      "startMs": 17880,
+      "endMs": 26030,
+      "words": [
+        {
+          "startMs": 17880,
+          "endMs": 18120,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 18120,
+          "endMs": 18350,
+          "text": "the "
+        },
+        {
+          "startMs": 18350,
+          "endMs": 18670,
+          "text": "silence "
+        },
+        {
+          "startMs": 18800,
+          "endMs": 19230,
+          "text": "hits "
+        },
+        {
+          "startMs": 19230,
+          "endMs": 19470,
+          "text": "different "
+        },
+        {
+          "startMs": 19600,
+          "endMs": 19860,
+          "text": "like "
+        },
+        {
+          "startMs": 19860,
+          "endMs": 20110,
+          "text": "it "
+        },
+        {
+          "startMs": 20110,
+          "endMs": 20510,
+          "text": "used "
+        },
+        {
+          "startMs": 23720,
+          "endMs": 26030,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Sunlight hits the blind",
+      "startMs": 32560,
+      "endMs": 34240,
+      "words": [
+        {
+          "startMs": 32560,
+          "endMs": 33150,
+          "text": "Sunlight "
+        },
+        {
+          "startMs": 33150,
+          "endMs": 33310,
+          "text": "hits "
+        },
+        {
+          "startMs": 33310,
+          "endMs": 33520,
+          "text": "the "
+        },
+        {
+          "startMs": 33520,
+          "endMs": 34240,
+          "text": "blind"
+        }
+      ]
+    },
+    {
+      "text": "Same old view outside",
+      "startMs": 34240,
+      "endMs": 36400,
+      "words": [
+        {
+          "startMs": 34240,
+          "endMs": 34550,
+          "text": "Same "
+        },
+        {
+          "startMs": 34550,
+          "endMs": 34780,
+          "text": "old "
+        },
+        {
+          "startMs": 34780,
+          "endMs": 35020,
+          "text": "view "
+        },
+        {
+          "startMs": 35020,
+          "endMs": 36400,
+          "text": "outside"
+        }
+      ]
+    },
+    {
+      "text": "But the feeling's different deep down inside",
+      "startMs": 36400,
+      "endMs": 39280,
+      "words": [
+        {
+          "startMs": 36400,
+          "endMs": 36640,
+          "text": "But "
+        },
+        {
+          "startMs": 36640,
+          "endMs": 36870,
+          "text": "the "
+        },
+        {
+          "startMs": 36870,
+          "endMs": 37340,
+          "text": "feeling's "
+        },
+        {
+          "startMs": 37340,
+          "endMs": 37590,
+          "text": "different "
+        },
+        {
+          "startMs": 37600,
+          "endMs": 38070,
+          "text": "deep "
+        },
+        {
+          "startMs": 38080,
+          "endMs": 38380,
+          "text": "down "
+        },
+        {
+          "startMs": 38380,
+          "endMs": 39280,
+          "text": "inside"
+        }
+      ]
+    },
+    {
+      "text": "Reach across the sheets just empty air I find",
+      "startMs": 39280,
+      "endMs": 42480,
+      "words": [
+        {
+          "startMs": 39280,
+          "endMs": 39660,
+          "text": "Reach "
+        },
+        {
+          "startMs": 39660,
+          "endMs": 40030,
+          "text": "across "
+        },
+        {
+          "startMs": 40030,
+          "endMs": 40260,
+          "text": "the "
+        },
+        {
+          "startMs": 40260,
+          "endMs": 40590,
+          "text": "sheets "
+        },
+        {
+          "startMs": 40800,
+          "endMs": 41110,
+          "text": "just "
+        },
+        {
+          "startMs": 41110,
+          "endMs": 41510,
+          "text": "empty "
+        },
+        {
+          "startMs": 41510,
+          "endMs": 41670,
+          "text": "air "
+        },
+        {
+          "startMs": 41670,
+          "endMs": 41910,
+          "text": "I "
+        },
+        {
+          "startMs": 41910,
+          "endMs": 42480,
+          "text": "find"
+        }
+      ]
+    },
+    {
+      "text": "Remember breakfast talking clearing up my mind",
+      "startMs": 42480,
+      "endMs": 46040,
+      "words": [
+        {
+          "startMs": 42480,
+          "endMs": 42790,
+          "text": "Remember "
+        },
+        {
+          "startMs": 43000,
+          "endMs": 43700,
+          "text": "breakfast "
+        },
+        {
+          "startMs": 43700,
+          "endMs": 44310,
+          "text": "talking "
+        },
+        {
+          "startMs": 44310,
+          "endMs": 44860,
+          "text": "clearing "
+        },
+        {
+          "startMs": 44860,
+          "endMs": 45060,
+          "text": "up "
+        },
+        {
+          "startMs": 45060,
+          "endMs": 45310,
+          "text": "my "
+        },
+        {
+          "startMs": 45310,
+          "endMs": 46040,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Now it's just the quiet kettle makes a sound",
+      "startMs": 46040,
+      "endMs": 49320,
+      "words": [
+        {
+          "startMs": 46040,
+          "endMs": 46350,
+          "text": "Now "
+        },
+        {
+          "startMs": 46350,
+          "endMs": 46550,
+          "text": "it's "
+        },
+        {
+          "startMs": 46550,
+          "endMs": 46720,
+          "text": "just "
+        },
+        {
+          "startMs": 46720,
+          "endMs": 46950,
+          "text": "the "
+        },
+        {
+          "startMs": 46950,
+          "endMs": 47310,
+          "text": "quiet "
+        },
+        {
+          "startMs": 47720,
+          "endMs": 48260,
+          "text": "kettle "
+        },
+        {
+          "startMs": 48260,
+          "endMs": 48420,
+          "text": "makes "
+        },
+        {
+          "startMs": 48420,
+          "endMs": 48660,
+          "text": "a "
+        },
+        {
+          "startMs": 48660,
+          "endMs": 49320,
+          "text": "sound"
+        }
+      ]
+    },
+    {
+      "text": "Stare into the cup spinnin' thoughts around",
+      "startMs": 49320,
+      "endMs": 52720,
+      "words": [
+        {
+          "startMs": 49320,
+          "endMs": 49700,
+          "text": "Stare "
+        },
+        {
+          "startMs": 49700,
+          "endMs": 49950,
+          "text": "into "
+        },
+        {
+          "startMs": 50000,
+          "endMs": 50310,
+          "text": "the "
+        },
+        {
+          "startMs": 50310,
+          "endMs": 50630,
+          "text": "cup "
+        },
+        {
+          "startMs": 51000,
+          "endMs": 51590,
+          "text": "spinnin' "
+        },
+        {
+          "startMs": 51590,
+          "endMs": 51870,
+          "text": "thoughts "
+        },
+        {
+          "startMs": 51870,
+          "endMs": 52720,
+          "text": "around"
+        }
+      ]
+    },
+    {
+      "text": "Used to send a text like morning sleeping",
+      "startMs": 52720,
+      "endMs": 55360,
+      "words": [
+        {
+          "startMs": 52720,
+          "endMs": 53030,
+          "text": "Used "
+        },
+        {
+          "startMs": 53030,
+          "endMs": 53270,
+          "text": "to "
+        },
+        {
+          "startMs": 53270,
+          "endMs": 53430,
+          "text": "send "
+        },
+        {
+          "startMs": 53430,
+          "endMs": 53670,
+          "text": "a "
+        },
+        {
+          "startMs": 53670,
+          "endMs": 53990,
+          "text": "text "
+        },
+        {
+          "startMs": 54080,
+          "endMs": 54390,
+          "text": "like "
+        },
+        {
+          "startMs": 54400,
+          "endMs": 54830,
+          "text": "morning "
+        },
+        {
+          "startMs": 54830,
+          "endMs": 55360,
+          "text": "sleeping"
+        }
+      ]
+    },
+    {
+      "text": "Well now my phone screens dark",
+      "startMs": 55360,
+      "endMs": 57840,
+      "words": [
+        {
+          "startMs": 55360,
+          "endMs": 55630,
+          "text": "Well "
+        },
+        {
+          "startMs": 56120,
+          "endMs": 56380,
+          "text": "now "
+        },
+        {
+          "startMs": 56380,
+          "endMs": 56630,
+          "text": "my "
+        },
+        {
+          "startMs": 56630,
+          "endMs": 56910,
+          "text": "phone "
+        },
+        {
+          "startMs": 56910,
+          "endMs": 57390,
+          "text": "screens "
+        },
+        {
+          "startMs": 57390,
+          "endMs": 57840,
+          "text": "dark"
+        }
+      ]
+    },
+    {
+      "text": "Living in a shell my phone don't buzz",
+      "startMs": 57840,
+      "endMs": 59910,
+      "words": [
+        {
+          "startMs": 57840,
+          "endMs": 58300,
+          "text": "Living "
+        },
+        {
+          "startMs": 58300,
+          "endMs": 58480,
+          "text": "in "
+        },
+        {
+          "startMs": 58480,
+          "endMs": 58710,
+          "text": "a "
+        },
+        {
+          "startMs": 58710,
+          "endMs": 58940,
+          "text": "shell "
+        },
+        {
+          "startMs": 58940,
+          "endMs": 59190,
+          "text": "my "
+        },
+        {
+          "startMs": 59190,
+          "endMs": 59420,
+          "text": "phone "
+        },
+        {
+          "startMs": 59420,
+          "endMs": 59620,
+          "text": "don't "
+        },
+        {
+          "startMs": 59620,
+          "endMs": 59910,
+          "text": "buzz"
+        }
+      ]
+    },
+    {
+      "text": "The way it used to",
+      "startMs": 59910,
+      "endMs": 62400,
+      "words": [
+        {
+          "startMs": 59910,
+          "endMs": 60060,
+          "text": "The "
+        },
+        {
+          "startMs": 60060,
+          "endMs": 60240,
+          "text": "way "
+        },
+        {
+          "startMs": 60240,
+          "endMs": 60500,
+          "text": "it "
+        },
+        {
+          "startMs": 60500,
+          "endMs": 60790,
+          "text": "used "
+        },
+        {
+          "startMs": 61200,
+          "endMs": 62400,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Pillow cold the way it used to",
+      "startMs": 62400,
+      "endMs": 65800,
+      "words": [
+        {
+          "startMs": 62400,
+          "endMs": 62830,
+          "text": "Pillow "
+        },
+        {
+          "startMs": 62840,
+          "endMs": 63140,
+          "text": "cold "
+        },
+        {
+          "startMs": 63140,
+          "endMs": 63340,
+          "text": "the "
+        },
+        {
+          "startMs": 63340,
+          "endMs": 63560,
+          "text": "way "
+        },
+        {
+          "startMs": 63560,
+          "endMs": 63830,
+          "text": "it "
+        },
+        {
+          "startMs": 63830,
+          "endMs": 64150,
+          "text": "used "
+        },
+        {
+          "startMs": 64560,
+          "endMs": 65800,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Ain't got no one to talk to",
+      "startMs": 65800,
+      "endMs": 69640,
+      "words": [
+        {
+          "startMs": 65800,
+          "endMs": 66270,
+          "text": "Ain't "
+        },
+        {
+          "startMs": 66270,
+          "endMs": 66460,
+          "text": "got "
+        },
+        {
+          "startMs": 66460,
+          "endMs": 66680,
+          "text": "no "
+        },
+        {
+          "startMs": 66680,
+          "endMs": 66900,
+          "text": "one "
+        },
+        {
+          "startMs": 66900,
+          "endMs": 67100,
+          "text": "to "
+        },
+        {
+          "startMs": 67100,
+          "endMs": 67350,
+          "text": "talk "
+        },
+        {
+          "startMs": 67920,
+          "endMs": 69640,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Like I used to with you",
+      "startMs": 69640,
+      "endMs": 76150,
+      "words": [
+        {
+          "startMs": 69640,
+          "endMs": 69950,
+          "text": "Like "
+        },
+        {
+          "startMs": 70040,
+          "endMs": 70350,
+          "text": "I "
+        },
+        {
+          "startMs": 70440,
+          "endMs": 70870,
+          "text": "used "
+        },
+        {
+          "startMs": 71280,
+          "endMs": 71590,
+          "text": "to "
+        },
+        {
+          "startMs": 73360,
+          "endMs": 73670,
+          "text": "with "
+        },
+        {
+          "startMs": 73840,
+          "endMs": 76150,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Yeah the silence is different like it used to",
+      "startMs": 78400,
+      "endMs": 85160,
+      "words": [
+        {
+          "startMs": 78400,
+          "endMs": 78640,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 78640,
+          "endMs": 78870,
+          "text": "the "
+        },
+        {
+          "startMs": 78870,
+          "endMs": 79190,
+          "text": "silence "
+        },
+        {
+          "startMs": 79320,
+          "endMs": 79630,
+          "text": "is "
+        },
+        {
+          "startMs": 79680,
+          "endMs": 79990,
+          "text": "different "
+        },
+        {
+          "startMs": 80120,
+          "endMs": 80400,
+          "text": "like "
+        },
+        {
+          "startMs": 80400,
+          "endMs": 80670,
+          "text": "it "
+        },
+        {
+          "startMs": 80670,
+          "endMs": 81030,
+          "text": "used "
+        },
+        {
+          "startMs": 84200,
+          "endMs": 85160,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Nah ain't nothing like it used to",
+      "startMs": 85160,
+      "endMs": 88040,
+      "words": [
+        {
+          "startMs": 85160,
+          "endMs": 85550,
+          "text": "Nah "
+        },
+        {
+          "startMs": 85920,
+          "endMs": 86500,
+          "text": "ain't "
+        },
+        {
+          "startMs": 86500,
+          "endMs": 86790,
+          "text": "nothing "
+        },
+        {
+          "startMs": 86800,
+          "endMs": 87080,
+          "text": "like "
+        },
+        {
+          "startMs": 87080,
+          "endMs": 87350,
+          "text": "it "
+        },
+        {
+          "startMs": 87350,
+          "endMs": 87630,
+          "text": "used "
+        },
+        {
+          "startMs": 87680,
+          "endMs": 88040,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Turn the tv on just flicking channel screens",
+      "startMs": 88040,
+      "endMs": 91400,
+      "words": [
+        {
+          "startMs": 88040,
+          "endMs": 88320,
+          "text": "Turn "
+        },
+        {
+          "startMs": 88320,
+          "endMs": 88580,
+          "text": "the "
+        },
+        {
+          "startMs": 88580,
+          "endMs": 88870,
+          "text": "tv "
+        },
+        {
+          "startMs": 88960,
+          "endMs": 89270,
+          "text": "on "
+        },
+        {
+          "startMs": 89400,
+          "endMs": 89710,
+          "text": "just "
+        },
+        {
+          "startMs": 89840,
+          "endMs": 90270,
+          "text": "flicking "
+        },
+        {
+          "startMs": 90270,
+          "endMs": 90660,
+          "text": "channel "
+        },
+        {
+          "startMs": 90660,
+          "endMs": 91400,
+          "text": "screens"
+        }
+      ]
+    },
+    {
+      "text": "Nothing really catching blurry movie scenes",
+      "startMs": 91400,
+      "endMs": 94800,
+      "words": [
+        {
+          "startMs": 91400,
+          "endMs": 91830,
+          "text": "Nothing "
+        },
+        {
+          "startMs": 91840,
+          "endMs": 92150,
+          "text": "really "
+        },
+        {
+          "startMs": 92280,
+          "endMs": 93030,
+          "text": "catching "
+        },
+        {
+          "startMs": 93040,
+          "endMs": 93470,
+          "text": "blurry "
+        },
+        {
+          "startMs": 93480,
+          "endMs": 93910,
+          "text": "movie "
+        },
+        {
+          "startMs": 93920,
+          "endMs": 94800,
+          "text": "scenes"
+        }
+      ]
+    },
+    {
+      "text": "Used to argue bout the show we wanna see",
+      "startMs": 94800,
+      "endMs": 97760,
+      "words": [
+        {
+          "startMs": 94800,
+          "endMs": 95070,
+          "text": "Used "
+        },
+        {
+          "startMs": 95070,
+          "endMs": 95310,
+          "text": "to "
+        },
+        {
+          "startMs": 95310,
+          "endMs": 95790,
+          "text": "argue "
+        },
+        {
+          "startMs": 95790,
+          "endMs": 96030,
+          "text": "bout "
+        },
+        {
+          "startMs": 96120,
+          "endMs": 96430,
+          "text": "the "
+        },
+        {
+          "startMs": 96440,
+          "endMs": 96720,
+          "text": "show "
+        },
+        {
+          "startMs": 96720,
+          "endMs": 96980,
+          "text": "we "
+        },
+        {
+          "startMs": 96980,
+          "endMs": 97270,
+          "text": "wanna "
+        },
+        {
+          "startMs": 97320,
+          "endMs": 97760,
+          "text": "see"
+        }
+      ]
+    },
+    {
+      "text": "Now the remotes just sitting there next to me",
+      "startMs": 97760,
+      "endMs": 101520,
+      "words": [
+        {
+          "startMs": 97760,
+          "endMs": 98020,
+          "text": "Now "
+        },
+        {
+          "startMs": 98020,
+          "endMs": 98260,
+          "text": "the "
+        },
+        {
+          "startMs": 98260,
+          "endMs": 98870,
+          "text": "remotes "
+        },
+        {
+          "startMs": 98870,
+          "endMs": 99110,
+          "text": "just "
+        },
+        {
+          "startMs": 99110,
+          "endMs": 99500,
+          "text": "sitting "
+        },
+        {
+          "startMs": 99500,
+          "endMs": 99750,
+          "text": "there "
+        },
+        {
+          "startMs": 99800,
+          "endMs": 100230,
+          "text": "next "
+        },
+        {
+          "startMs": 100280,
+          "endMs": 100590,
+          "text": "to "
+        },
+        {
+          "startMs": 100680,
+          "endMs": 101520,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Put my jacket on maybe take a walk down",
+      "startMs": 101520,
+      "endMs": 104710,
+      "words": [
+        {
+          "startMs": 101520,
+          "endMs": 101780,
+          "text": "Put "
+        },
+        {
+          "startMs": 101780,
+          "endMs": 102030,
+          "text": "my "
+        },
+        {
+          "startMs": 102030,
+          "endMs": 102460,
+          "text": "jacket "
+        },
+        {
+          "startMs": 102460,
+          "endMs": 102710,
+          "text": "on "
+        },
+        {
+          "startMs": 103200,
+          "endMs": 103510,
+          "text": "maybe "
+        },
+        {
+          "startMs": 103600,
+          "endMs": 103860,
+          "text": "take "
+        },
+        {
+          "startMs": 103860,
+          "endMs": 104110,
+          "text": "a "
+        },
+        {
+          "startMs": 104110,
+          "endMs": 104430,
+          "text": "walk "
+        },
+        {
+          "startMs": 104480,
+          "endMs": 104710,
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "text": "The same old pavement where we used to talk",
+      "startMs": 104710,
+      "endMs": 108240,
+      "words": [
+        {
+          "startMs": 104710,
+          "endMs": 104900,
+          "text": "The "
+        },
+        {
+          "startMs": 104900,
+          "endMs": 105150,
+          "text": "same "
+        },
+        {
+          "startMs": 105320,
+          "endMs": 105670,
+          "text": "old "
+        },
+        {
+          "startMs": 105720,
+          "endMs": 106470,
+          "text": "pavement "
+        },
+        {
+          "startMs": 106600,
+          "endMs": 106840,
+          "text": "where "
+        },
+        {
+          "startMs": 106840,
+          "endMs": 107070,
+          "text": "we "
+        },
+        {
+          "startMs": 107070,
+          "endMs": 107260,
+          "text": "used "
+        },
+        {
+          "startMs": 107260,
+          "endMs": 107510,
+          "text": "to "
+        },
+        {
+          "startMs": 107510,
+          "endMs": 108240,
+          "text": "talk"
+        }
+      ]
+    },
+    {
+      "text": "See the corner store remember buying snacks",
+      "startMs": 108240,
+      "endMs": 110800,
+      "words": [
+        {
+          "startMs": 108240,
+          "endMs": 108500,
+          "text": "See "
+        },
+        {
+          "startMs": 108500,
+          "endMs": 108740,
+          "text": "the "
+        },
+        {
+          "startMs": 108740,
+          "endMs": 109070,
+          "text": "corner "
+        },
+        {
+          "startMs": 109070,
+          "endMs": 109380,
+          "text": "store "
+        },
+        {
+          "startMs": 109380,
+          "endMs": 109630,
+          "text": "remember "
+        },
+        {
+          "startMs": 109880,
+          "endMs": 110380,
+          "text": "buying "
+        },
+        {
+          "startMs": 110380,
+          "endMs": 110800,
+          "text": "snacks"
+        }
+      ]
+    },
+    {
+      "text": "Late night everything's the same photo bars",
+      "startMs": 110800,
+      "endMs": 113620,
+      "words": [
+        {
+          "startMs": 110800,
+          "endMs": 111150,
+          "text": "Late "
+        },
+        {
+          "startMs": 111160,
+          "endMs": 111550,
+          "text": "night "
+        },
+        {
+          "startMs": 111600,
+          "endMs": 112310,
+          "text": "everything's "
+        },
+        {
+          "startMs": 112310,
+          "endMs": 112500,
+          "text": "the "
+        },
+        {
+          "startMs": 112500,
+          "endMs": 112750,
+          "text": "same "
+        },
+        {
+          "startMs": 112880,
+          "endMs": 113420,
+          "text": "photo "
+        },
+        {
+          "startMs": 113420,
+          "endMs": 113620,
+          "text": "bars"
+        }
+      ]
+    },
+    {
+      "text": "The way it used to",
+      "startMs": 113620,
+      "endMs": 116200,
+      "words": [
+        {
+          "startMs": 113620,
+          "endMs": 113820,
+          "text": "The "
+        },
+        {
+          "startMs": 113820,
+          "endMs": 114020,
+          "text": "way "
+        },
+        {
+          "startMs": 114020,
+          "endMs": 114270,
+          "text": "it "
+        },
+        {
+          "startMs": 114270,
+          "endMs": 114590,
+          "text": "used "
+        },
+        {
+          "startMs": 115040,
+          "endMs": 116200,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Pillow call the way it used to",
+      "startMs": 116200,
+      "endMs": 119520,
+      "words": [
+        {
+          "startMs": 116200,
+          "endMs": 116630,
+          "text": "Pillow "
+        },
+        {
+          "startMs": 116640,
+          "endMs": 116940,
+          "text": "call "
+        },
+        {
+          "startMs": 116940,
+          "endMs": 117140,
+          "text": "the "
+        },
+        {
+          "startMs": 117140,
+          "endMs": 117360,
+          "text": "way "
+        },
+        {
+          "startMs": 117360,
+          "endMs": 117630,
+          "text": "it "
+        },
+        {
+          "startMs": 117630,
+          "endMs": 117910,
+          "text": "used "
+        },
+        {
+          "startMs": 118360,
+          "endMs": 119520,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Ain't got no one to talk to",
+      "startMs": 119520,
+      "endMs": 123440,
+      "words": [
+        {
+          "startMs": 119520,
+          "endMs": 120110,
+          "text": "Ain't "
+        },
+        {
+          "startMs": 120110,
+          "endMs": 120300,
+          "text": "got "
+        },
+        {
+          "startMs": 120300,
+          "endMs": 120500,
+          "text": "no "
+        },
+        {
+          "startMs": 120500,
+          "endMs": 120700,
+          "text": "one "
+        },
+        {
+          "startMs": 120700,
+          "endMs": 120900,
+          "text": "to "
+        },
+        {
+          "startMs": 120900,
+          "endMs": 121150,
+          "text": "talk "
+        },
+        {
+          "startMs": 121720,
+          "endMs": 123440,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Like I used to with you",
+      "startMs": 123440,
+      "endMs": 129910,
+      "words": [
+        {
+          "startMs": 123440,
+          "endMs": 123750,
+          "text": "Like "
+        },
+        {
+          "startMs": 123840,
+          "endMs": 124150,
+          "text": "I "
+        },
+        {
+          "startMs": 124240,
+          "endMs": 124630,
+          "text": "used "
+        },
+        {
+          "startMs": 125080,
+          "endMs": 125390,
+          "text": "to "
+        },
+        {
+          "startMs": 127200,
+          "endMs": 127510,
+          "text": "with "
+        },
+        {
+          "startMs": 127600,
+          "endMs": 129910,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Yeah the silence hits different like you",
+      "startMs": 132240,
+      "endMs": 136630,
+      "words": [
+        {
+          "startMs": 132240,
+          "endMs": 132480,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 132480,
+          "endMs": 132710,
+          "text": "the "
+        },
+        {
+          "startMs": 132710,
+          "endMs": 132990,
+          "text": "silence "
+        },
+        {
+          "startMs": 133120,
+          "endMs": 133550,
+          "text": "hits "
+        },
+        {
+          "startMs": 133550,
+          "endMs": 133790,
+          "text": "different "
+        },
+        {
+          "startMs": 133920,
+          "endMs": 134230,
+          "text": "like "
+        },
+        {
+          "startMs": 134320,
+          "endMs": 136630,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Nah ain't nothing like it used to",
+      "startMs": 138960,
+      "endMs": 141920,
+      "words": [
+        {
+          "startMs": 138960,
+          "endMs": 139350,
+          "text": "Nah "
+        },
+        {
+          "startMs": 139720,
+          "endMs": 140300,
+          "text": "ain't "
+        },
+        {
+          "startMs": 140300,
+          "endMs": 140590,
+          "text": "nothing "
+        },
+        {
+          "startMs": 140600,
+          "endMs": 140880,
+          "text": "like "
+        },
+        {
+          "startMs": 140880,
+          "endMs": 141150,
+          "text": "it "
+        },
+        {
+          "startMs": 141150,
+          "endMs": 141430,
+          "text": "used "
+        },
+        {
+          "startMs": 141480,
+          "endMs": 141920,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Maybe it's pathetic",
+      "startMs": 141920,
+      "endMs": 143520,
+      "words": [
+        {
+          "startMs": 141920,
+          "endMs": 142230,
+          "text": "Maybe "
+        },
+        {
+          "startMs": 142280,
+          "endMs": 142620,
+          "text": "it's "
+        },
+        {
+          "startMs": 142620,
+          "endMs": 143520,
+          "text": "pathetic"
+        }
+      ]
+    },
+    {
+      "text": "Holdin' onto space",
+      "startMs": 143520,
+      "endMs": 145240,
+      "words": [
+        {
+          "startMs": 143520,
+          "endMs": 144070,
+          "text": "Holdin' "
+        },
+        {
+          "startMs": 144070,
+          "endMs": 144460,
+          "text": "onto "
+        },
+        {
+          "startMs": 144460,
+          "endMs": 145240,
+          "text": "space"
+        }
+      ]
+    },
+    {
+      "text": "Thinking maybe somehow I'll see your face",
+      "startMs": 145240,
+      "endMs": 148600,
+      "words": [
+        {
+          "startMs": 145240,
+          "endMs": 145720,
+          "text": "Thinking "
+        },
+        {
+          "startMs": 145720,
+          "endMs": 145990,
+          "text": "maybe "
+        },
+        {
+          "startMs": 146080,
+          "endMs": 146830,
+          "text": "somehow "
+        },
+        {
+          "startMs": 147120,
+          "endMs": 147430,
+          "text": "I'll "
+        },
+        {
+          "startMs": 147430,
+          "endMs": 147620,
+          "text": "see "
+        },
+        {
+          "startMs": 147620,
+          "endMs": 147870,
+          "text": "your "
+        },
+        {
+          "startMs": 147870,
+          "endMs": 148600,
+          "text": "face"
+        }
+      ]
+    },
+    {
+      "text": "Walk back through the door",
+      "startMs": 148600,
+      "endMs": 150240,
+      "words": [
+        {
+          "startMs": 148600,
+          "endMs": 148940,
+          "text": "Walk "
+        },
+        {
+          "startMs": 148940,
+          "endMs": 149140,
+          "text": "back "
+        },
+        {
+          "startMs": 149140,
+          "endMs": 149320,
+          "text": "through "
+        },
+        {
+          "startMs": 149320,
+          "endMs": 149550,
+          "text": "the "
+        },
+        {
+          "startMs": 149550,
+          "endMs": 150240,
+          "text": "door"
+        }
+      ]
+    },
+    {
+      "text": "Say it ain't the end",
+      "startMs": 150240,
+      "endMs": 151960,
+      "words": [
+        {
+          "startMs": 150240,
+          "endMs": 150540,
+          "text": "Say "
+        },
+        {
+          "startMs": 150540,
+          "endMs": 150800,
+          "text": "it "
+        },
+        {
+          "startMs": 150800,
+          "endMs": 151030,
+          "text": "ain't "
+        },
+        {
+          "startMs": 151030,
+          "endMs": 151270,
+          "text": "the "
+        },
+        {
+          "startMs": 151270,
+          "endMs": 151960,
+          "text": "end"
+        }
+      ]
+    },
+    {
+      "text": "But I know that movie stopped can't pretend",
+      "startMs": 151960,
+      "endMs": 155320,
+      "words": [
+        {
+          "startMs": 151960,
+          "endMs": 152220,
+          "text": "But "
+        },
+        {
+          "startMs": 152220,
+          "endMs": 152420,
+          "text": "I "
+        },
+        {
+          "startMs": 152420,
+          "endMs": 152640,
+          "text": "know "
+        },
+        {
+          "startMs": 152640,
+          "endMs": 152900,
+          "text": "that "
+        },
+        {
+          "startMs": 152900,
+          "endMs": 153150,
+          "text": "movie "
+        },
+        {
+          "startMs": 153160,
+          "endMs": 153670,
+          "text": "stopped "
+        },
+        {
+          "startMs": 154040,
+          "endMs": 154420,
+          "text": "can't "
+        },
+        {
+          "startMs": 154420,
+          "endMs": 155320,
+          "text": "pretend"
+        }
+      ]
+    },
+    {
+      "text": "Didn't think an ending would hit me quite this hard",
+      "startMs": 155320,
+      "endMs": 160120,
+      "words": [
+        {
+          "startMs": 155320,
+          "endMs": 155790,
+          "text": "Didn't "
+        },
+        {
+          "startMs": 155790,
+          "endMs": 156000,
+          "text": "think "
+        },
+        {
+          "startMs": 156000,
+          "endMs": 156270,
+          "text": "an "
+        },
+        {
+          "startMs": 156270,
+          "endMs": 156660,
+          "text": "ending "
+        },
+        {
+          "startMs": 156660,
+          "endMs": 156910,
+          "text": "would "
+        },
+        {
+          "startMs": 156910,
+          "endMs": 157230,
+          "text": "hit "
+        },
+        {
+          "startMs": 157440,
+          "endMs": 157750,
+          "text": "me "
+        },
+        {
+          "startMs": 157800,
+          "endMs": 158230,
+          "text": "quite "
+        },
+        {
+          "startMs": 158520,
+          "endMs": 158830,
+          "text": "this "
+        },
+        {
+          "startMs": 159120,
+          "endMs": 160120,
+          "text": "hard"
+        }
+      ]
+    },
+    {
+      "text": "Just playing through the moments",
+      "startMs": 160120,
+      "endMs": 162080,
+      "words": [
+        {
+          "startMs": 160120,
+          "endMs": 160430,
+          "text": "Just "
+        },
+        {
+          "startMs": 160430,
+          "endMs": 160860,
+          "text": "playing "
+        },
+        {
+          "startMs": 160860,
+          "endMs": 161060,
+          "text": "through "
+        },
+        {
+          "startMs": 161060,
+          "endMs": 161310,
+          "text": "the "
+        },
+        {
+          "startMs": 161310,
+          "endMs": 162080,
+          "text": "moments"
+        }
+      ]
+    },
+    {
+      "text": "Living from the start of when it fell apart",
+      "startMs": 162080,
+      "endMs": 166620,
+      "words": [
+        {
+          "startMs": 162080,
+          "endMs": 162580,
+          "text": "Living "
+        },
+        {
+          "startMs": 162580,
+          "endMs": 162780,
+          "text": "from "
+        },
+        {
+          "startMs": 162780,
+          "endMs": 163020,
+          "text": "the "
+        },
+        {
+          "startMs": 163020,
+          "endMs": 163310,
+          "text": "start "
+        },
+        {
+          "startMs": 165240,
+          "endMs": 165500,
+          "text": "of "
+        },
+        {
+          "startMs": 165500,
+          "endMs": 165700,
+          "text": "when "
+        },
+        {
+          "startMs": 165700,
+          "endMs": 165940,
+          "text": "it "
+        },
+        {
+          "startMs": 165940,
+          "endMs": 166190,
+          "text": "fell "
+        },
+        {
+          "startMs": 166190,
+          "endMs": 166620,
+          "text": "apart"
+        }
+      ]
+    },
+    {
+      "text": "Phone don't buzz the way it used to",
+      "startMs": 166620,
+      "endMs": 170000,
+      "words": [
+        {
+          "startMs": 166620,
+          "endMs": 166820,
+          "text": "Phone "
+        },
+        {
+          "startMs": 166820,
+          "endMs": 167150,
+          "text": "don't "
+        },
+        {
+          "startMs": 167150,
+          "endMs": 167430,
+          "text": "buzz "
+        },
+        {
+          "startMs": 167430,
+          "endMs": 167620,
+          "text": "the "
+        },
+        {
+          "startMs": 167620,
+          "endMs": 167820,
+          "text": "way "
+        },
+        {
+          "startMs": 167820,
+          "endMs": 168070,
+          "text": "it "
+        },
+        {
+          "startMs": 168070,
+          "endMs": 168390,
+          "text": "used "
+        },
+        {
+          "startMs": 168800,
+          "endMs": 170000,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Pillow cold the way it used to",
+      "startMs": 170000,
+      "endMs": 173360,
+      "words": [
+        {
+          "startMs": 170000,
+          "endMs": 170430,
+          "text": "Pillow "
+        },
+        {
+          "startMs": 170440,
+          "endMs": 170740,
+          "text": "cold "
+        },
+        {
+          "startMs": 170740,
+          "endMs": 170960,
+          "text": "the "
+        },
+        {
+          "startMs": 170960,
+          "endMs": 171180,
+          "text": "way "
+        },
+        {
+          "startMs": 171180,
+          "endMs": 171430,
+          "text": "it "
+        },
+        {
+          "startMs": 171430,
+          "endMs": 171710,
+          "text": "used "
+        },
+        {
+          "startMs": 172160,
+          "endMs": 173360,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Ain't got no one to talk to like I used to with you",
+      "startMs": 173360,
+      "endMs": 183750,
+      "words": [
+        {
+          "startMs": 173360,
+          "endMs": 173870,
+          "text": "Ain't "
+        },
+        {
+          "startMs": 173870,
+          "endMs": 174080,
+          "text": "got "
+        },
+        {
+          "startMs": 174080,
+          "endMs": 174300,
+          "text": "no "
+        },
+        {
+          "startMs": 174300,
+          "endMs": 174500,
+          "text": "one "
+        },
+        {
+          "startMs": 174500,
+          "endMs": 174700,
+          "text": "to "
+        },
+        {
+          "startMs": 174700,
+          "endMs": 174950,
+          "text": "talk "
+        },
+        {
+          "startMs": 175520,
+          "endMs": 175830,
+          "text": "to "
+        },
+        {
+          "startMs": 177240,
+          "endMs": 177550,
+          "text": "like "
+        },
+        {
+          "startMs": 177640,
+          "endMs": 177950,
+          "text": "I "
+        },
+        {
+          "startMs": 178040,
+          "endMs": 178430,
+          "text": "used "
+        },
+        {
+          "startMs": 178880,
+          "endMs": 179190,
+          "text": "to "
+        },
+        {
+          "startMs": 180960,
+          "endMs": 181270,
+          "text": "with "
+        },
+        {
+          "startMs": 181440,
+          "endMs": 183750,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Yeah the silence hits different like you used to love",
+      "startMs": 186040,
+      "endMs": 193560,
+      "words": [
+        {
+          "startMs": 186040,
+          "endMs": 186280,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 186280,
+          "endMs": 186510,
+          "text": "the "
+        },
+        {
+          "startMs": 186510,
+          "endMs": 186790,
+          "text": "silence "
+        },
+        {
+          "startMs": 186920,
+          "endMs": 187310,
+          "text": "hits "
+        },
+        {
+          "startMs": 187320,
+          "endMs": 187630,
+          "text": "different "
+        },
+        {
+          "startMs": 187720,
+          "endMs": 187980,
+          "text": "like "
+        },
+        {
+          "startMs": 187980,
+          "endMs": 188230,
+          "text": "you "
+        },
+        {
+          "startMs": 188230,
+          "endMs": 188590,
+          "text": "used "
+        },
+        {
+          "startMs": 191880,
+          "endMs": 192190,
+          "text": "to "
+        },
+        {
+          "startMs": 192190,
+          "endMs": 193560,
+          "text": "love"
+        }
+      ]
+    },
+    {
+      "text": "Ain't nothing like it used to",
+      "startMs": 193560,
+      "endMs": 197590,
+      "words": [
+        {
+          "startMs": 193560,
+          "endMs": 194100,
+          "text": "Ain't "
+        },
+        {
+          "startMs": 194100,
+          "endMs": 194390,
+          "text": "nothing "
+        },
+        {
+          "startMs": 194400,
+          "endMs": 194700,
+          "text": "like "
+        },
+        {
+          "startMs": 194700,
+          "endMs": 194990,
+          "text": "it "
+        },
+        {
+          "startMs": 194990,
+          "endMs": 195230,
+          "text": "used "
+        },
+        {
+          "startMs": 195280,
+          "endMs": 197590,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "text": "Used to",
+      "startMs": 198320,
+      "endMs": 200990,
+      "words": [
+        {
+          "startMs": 198320,
+          "endMs": 198670,
+          "text": "Used "
+        },
+        {
+          "startMs": 198680,
+          "endMs": 200990,
+          "text": "to"
+        }
+      ]
+    },
+    {
+      "startMs": 200990,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：我要早睡",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：我要早睡",
+          "startMs": 200990,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

@@ -1,0 +1,2089 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 7600,
+      "text": "作曲：Noelle Scaggs,William Lindsay Cuming,Andrei Eremin",
+      "words": [
+        {
+          "text": "作曲：Noelle Scaggs,William Lindsay Cuming,Andrei Eremin",
+          "startMs": 0,
+          "endMs": 7600
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 7600,
+      "endMs": 15200,
+      "text": "作词：Noelle Scaggs,William Lindsay Cuming",
+      "words": [
+        {
+          "text": "作词：Noelle Scaggs,William Lindsay Cuming",
+          "startMs": 7600,
+          "endMs": 15200
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Looking in the rearview",
+      "startMs": 15200,
+      "endMs": 17580,
+      "words": [
+        {
+          "startMs": 15200,
+          "endMs": 15880,
+          "text": "Looking "
+        },
+        {
+          "startMs": 15880,
+          "endMs": 16080,
+          "text": "in "
+        },
+        {
+          "startMs": 16080,
+          "endMs": 16280,
+          "text": "the "
+        },
+        {
+          "startMs": 16280,
+          "endMs": 17580,
+          "text": "rearview"
+        }
+      ]
+    },
+    {
+      "text": "Never saw it creeping up this time",
+      "startMs": 18600,
+      "endMs": 21660,
+      "words": [
+        {
+          "startMs": 18600,
+          "endMs": 18840,
+          "text": "Never "
+        },
+        {
+          "startMs": 18840,
+          "endMs": 19080,
+          "text": "saw "
+        },
+        {
+          "startMs": 19080,
+          "endMs": 19240,
+          "text": "it "
+        },
+        {
+          "startMs": 19320,
+          "endMs": 19760,
+          "text": "creeping "
+        },
+        {
+          "startMs": 19760,
+          "endMs": 20120,
+          "text": "up "
+        },
+        {
+          "startMs": 20120,
+          "endMs": 20560,
+          "text": "this "
+        },
+        {
+          "startMs": 20560,
+          "endMs": 21660,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "Searching for a clear view",
+      "startMs": 22280,
+      "endMs": 24460,
+      "words": [
+        {
+          "startMs": 22280,
+          "endMs": 22720,
+          "text": "Searching "
+        },
+        {
+          "startMs": 22720,
+          "endMs": 22920,
+          "text": "for "
+        },
+        {
+          "startMs": 22920,
+          "endMs": 23080,
+          "text": "a "
+        },
+        {
+          "startMs": 23160,
+          "endMs": 23560,
+          "text": "clear "
+        },
+        {
+          "startMs": 23560,
+          "endMs": 24460,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "I should stop and rearrange my mind",
+      "startMs": 25160,
+      "endMs": 28580,
+      "words": [
+        {
+          "startMs": 25160,
+          "endMs": 25400,
+          "text": "I "
+        },
+        {
+          "startMs": 25440,
+          "endMs": 25720,
+          "text": "should "
+        },
+        {
+          "startMs": 25720,
+          "endMs": 25920,
+          "text": "stop "
+        },
+        {
+          "startMs": 25920,
+          "endMs": 26160,
+          "text": "and "
+        },
+        {
+          "startMs": 26160,
+          "endMs": 26960,
+          "text": "rearrange "
+        },
+        {
+          "startMs": 26960,
+          "endMs": 27400,
+          "text": "my "
+        },
+        {
+          "startMs": 27400,
+          "endMs": 28580,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Not looking in the rear view",
+      "startMs": 28760,
+      "endMs": 31300,
+      "words": [
+        {
+          "startMs": 28760,
+          "endMs": 29080,
+          "text": "Not "
+        },
+        {
+          "startMs": 29080,
+          "endMs": 29560,
+          "text": "looking "
+        },
+        {
+          "startMs": 29560,
+          "endMs": 29800,
+          "text": "in "
+        },
+        {
+          "startMs": 29800,
+          "endMs": 30000,
+          "text": "the "
+        },
+        {
+          "startMs": 30000,
+          "endMs": 30440,
+          "text": "rear "
+        },
+        {
+          "startMs": 30440,
+          "endMs": 31300,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "Never saw it creeping up this time",
+      "startMs": 32320,
+      "endMs": 35380,
+      "words": [
+        {
+          "startMs": 32320,
+          "endMs": 32560,
+          "text": "Never "
+        },
+        {
+          "startMs": 32560,
+          "endMs": 32800,
+          "text": "saw "
+        },
+        {
+          "startMs": 32800,
+          "endMs": 32920,
+          "text": "it "
+        },
+        {
+          "startMs": 33000,
+          "endMs": 33480,
+          "text": "creeping "
+        },
+        {
+          "startMs": 33480,
+          "endMs": 33840,
+          "text": "up "
+        },
+        {
+          "startMs": 33840,
+          "endMs": 34240,
+          "text": "this "
+        },
+        {
+          "startMs": 34240,
+          "endMs": 35380,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "Searching for a clear view",
+      "startMs": 35960,
+      "endMs": 38220,
+      "words": [
+        {
+          "startMs": 35960,
+          "endMs": 36400,
+          "text": "Searching "
+        },
+        {
+          "startMs": 36400,
+          "endMs": 36640,
+          "text": "for "
+        },
+        {
+          "startMs": 36640,
+          "endMs": 36800,
+          "text": "a "
+        },
+        {
+          "startMs": 36880,
+          "endMs": 37240,
+          "text": "clear "
+        },
+        {
+          "startMs": 37240,
+          "endMs": 38220,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "Drifting at the speed of light",
+      "startMs": 40280,
+      "endMs": 42580,
+      "words": [
+        {
+          "startMs": 40280,
+          "endMs": 40720,
+          "text": "Drifting "
+        },
+        {
+          "startMs": 40720,
+          "endMs": 40920,
+          "text": "at "
+        },
+        {
+          "startMs": 40920,
+          "endMs": 41160,
+          "text": "the "
+        },
+        {
+          "startMs": 41160,
+          "endMs": 41360,
+          "text": "speed "
+        },
+        {
+          "startMs": 41360,
+          "endMs": 41520,
+          "text": "of "
+        },
+        {
+          "startMs": 41600,
+          "endMs": 42580,
+          "text": "light"
+        }
+      ]
+    },
+    {
+      "text": "Darkness carries through the night",
+      "startMs": 43600,
+      "endMs": 45980,
+      "words": [
+        {
+          "startMs": 43600,
+          "endMs": 44120,
+          "text": "Darkness "
+        },
+        {
+          "startMs": 44120,
+          "endMs": 44600,
+          "text": "carries "
+        },
+        {
+          "startMs": 44600,
+          "endMs": 44840,
+          "text": "through "
+        },
+        {
+          "startMs": 44840,
+          "endMs": 44960,
+          "text": "the "
+        },
+        {
+          "startMs": 45040,
+          "endMs": 45980,
+          "text": "night"
+        }
+      ]
+    },
+    {
+      "text": "Never ending weight on my heart",
+      "startMs": 47400,
+      "endMs": 50020,
+      "words": [
+        {
+          "startMs": 47400,
+          "endMs": 47600,
+          "text": "Never "
+        },
+        {
+          "startMs": 47600,
+          "endMs": 48000,
+          "text": "ending "
+        },
+        {
+          "startMs": 48000,
+          "endMs": 48240,
+          "text": "weight "
+        },
+        {
+          "startMs": 48240,
+          "endMs": 48480,
+          "text": "on "
+        },
+        {
+          "startMs": 48480,
+          "endMs": 48920,
+          "text": "my "
+        },
+        {
+          "startMs": 49320,
+          "endMs": 50020,
+          "text": "heart"
+        }
+      ]
+    },
+    {
+      "text": "Don't know why I hold on",
+      "startMs": 50840,
+      "endMs": 54080,
+      "words": [
+        {
+          "startMs": 50840,
+          "endMs": 51440,
+          "text": "Don't "
+        },
+        {
+          "startMs": 51440,
+          "endMs": 51960,
+          "text": "know "
+        },
+        {
+          "startMs": 52000,
+          "endMs": 52360,
+          "text": "why "
+        },
+        {
+          "startMs": 52400,
+          "endMs": 52760,
+          "text": "I "
+        },
+        {
+          "startMs": 52760,
+          "endMs": 53120,
+          "text": "hold "
+        },
+        {
+          "startMs": 53120,
+          "endMs": 54080,
+          "text": "on"
+        }
+      ]
+    },
+    {
+      "text": "Drifting at the speed of light",
+      "startMs": 54080,
+      "endMs": 56300,
+      "words": [
+        {
+          "startMs": 54080,
+          "endMs": 54440,
+          "text": "Drifting "
+        },
+        {
+          "startMs": 54440,
+          "endMs": 54600,
+          "text": "at "
+        },
+        {
+          "startMs": 54600,
+          "endMs": 54880,
+          "text": "the "
+        },
+        {
+          "startMs": 54880,
+          "endMs": 55040,
+          "text": "speed "
+        },
+        {
+          "startMs": 55040,
+          "endMs": 55200,
+          "text": "of "
+        },
+        {
+          "startMs": 55320,
+          "endMs": 56300,
+          "text": "light"
+        }
+      ]
+    },
+    {
+      "text": "Slipping through the warning signs",
+      "startMs": 57280,
+      "endMs": 60220,
+      "words": [
+        {
+          "startMs": 57280,
+          "endMs": 57840,
+          "text": "Slipping "
+        },
+        {
+          "startMs": 57840,
+          "endMs": 58040,
+          "text": "through "
+        },
+        {
+          "startMs": 58040,
+          "endMs": 58280,
+          "text": "the "
+        },
+        {
+          "startMs": 58280,
+          "endMs": 58720,
+          "text": "warning "
+        },
+        {
+          "startMs": 58720,
+          "endMs": 60220,
+          "text": "signs"
+        }
+      ]
+    },
+    {
+      "text": "And never ending weight on my heart",
+      "startMs": 60520,
+      "endMs": 63900,
+      "words": [
+        {
+          "startMs": 60520,
+          "endMs": 60600,
+          "text": "And "
+        },
+        {
+          "startMs": 61080,
+          "endMs": 61320,
+          "text": "never "
+        },
+        {
+          "startMs": 61320,
+          "endMs": 61720,
+          "text": "ending "
+        },
+        {
+          "startMs": 61720,
+          "endMs": 61920,
+          "text": "weight "
+        },
+        {
+          "startMs": 61920,
+          "endMs": 62160,
+          "text": "on "
+        },
+        {
+          "startMs": 62160,
+          "endMs": 62600,
+          "text": "my "
+        },
+        {
+          "startMs": 63000,
+          "endMs": 63900,
+          "text": "heart"
+        }
+      ]
+    },
+    {
+      "text": "Don't know why I hold on",
+      "startMs": 64480,
+      "endMs": 67820,
+      "words": [
+        {
+          "startMs": 64480,
+          "endMs": 65200,
+          "text": "Don't "
+        },
+        {
+          "startMs": 65200,
+          "endMs": 65720,
+          "text": "know "
+        },
+        {
+          "startMs": 65720,
+          "endMs": 66080,
+          "text": "why "
+        },
+        {
+          "startMs": 66120,
+          "endMs": 66440,
+          "text": "I "
+        },
+        {
+          "startMs": 66440,
+          "endMs": 66800,
+          "text": "hold "
+        },
+        {
+          "startMs": 66800,
+          "endMs": 67820,
+          "text": "on"
+        }
+      ]
+    },
+    {
+      "text": "You're looking for the next thing",
+      "startMs": 68240,
+      "endMs": 70960,
+      "words": [
+        {
+          "startMs": 68240,
+          "endMs": 68600,
+          "text": "You're "
+        },
+        {
+          "startMs": 68600,
+          "endMs": 69000,
+          "text": "looking "
+        },
+        {
+          "startMs": 69000,
+          "endMs": 69240,
+          "text": "for "
+        },
+        {
+          "startMs": 69240,
+          "endMs": 69480,
+          "text": "the "
+        },
+        {
+          "startMs": 69480,
+          "endMs": 69760,
+          "text": "next "
+        },
+        {
+          "startMs": 69880,
+          "endMs": 70960,
+          "text": "thing"
+        }
+      ]
+    },
+    {
+      "text": "Looking for the next dream",
+      "startMs": 70960,
+      "endMs": 73520,
+      "words": [
+        {
+          "startMs": 70960,
+          "endMs": 71560,
+          "text": "Looking "
+        },
+        {
+          "startMs": 71560,
+          "endMs": 71800,
+          "text": "for "
+        },
+        {
+          "startMs": 71800,
+          "endMs": 72000,
+          "text": "the "
+        },
+        {
+          "startMs": 72000,
+          "endMs": 72320,
+          "text": "next "
+        },
+        {
+          "startMs": 72440,
+          "endMs": 73520,
+          "text": "dream"
+        }
+      ]
+    },
+    {
+      "text": "Looking for life",
+      "startMs": 73520,
+      "endMs": 75200,
+      "words": [
+        {
+          "startMs": 73520,
+          "endMs": 74160,
+          "text": "Looking "
+        },
+        {
+          "startMs": 74160,
+          "endMs": 74560,
+          "text": "for "
+        },
+        {
+          "startMs": 74560,
+          "endMs": 75200,
+          "text": "life"
+        }
+      ]
+    },
+    {
+      "text": "You're looking for the next thing",
+      "startMs": 75200,
+      "endMs": 77700,
+      "words": [
+        {
+          "startMs": 75200,
+          "endMs": 75480,
+          "text": "You're "
+        },
+        {
+          "startMs": 75480,
+          "endMs": 75880,
+          "text": "looking "
+        },
+        {
+          "startMs": 75880,
+          "endMs": 76120,
+          "text": "for "
+        },
+        {
+          "startMs": 76120,
+          "endMs": 76320,
+          "text": "the "
+        },
+        {
+          "startMs": 76320,
+          "endMs": 76640,
+          "text": "next "
+        },
+        {
+          "startMs": 76760,
+          "endMs": 77700,
+          "text": "thing"
+        }
+      ]
+    },
+    {
+      "text": "Looking for the next dream",
+      "startMs": 77800,
+      "endMs": 80260,
+      "words": [
+        {
+          "startMs": 77800,
+          "endMs": 78400,
+          "text": "Looking "
+        },
+        {
+          "startMs": 78400,
+          "endMs": 78640,
+          "text": "for "
+        },
+        {
+          "startMs": 78640,
+          "endMs": 78880,
+          "text": "the "
+        },
+        {
+          "startMs": 78880,
+          "endMs": 79160,
+          "text": "next "
+        },
+        {
+          "startMs": 79280,
+          "endMs": 80260,
+          "text": "dream"
+        }
+      ]
+    },
+    {
+      "text": "Looking for looking for life",
+      "startMs": 80400,
+      "endMs": 83220,
+      "words": [
+        {
+          "startMs": 80400,
+          "endMs": 80960,
+          "text": "Looking "
+        },
+        {
+          "startMs": 80960,
+          "endMs": 81280,
+          "text": "for "
+        },
+        {
+          "startMs": 81280,
+          "endMs": 81840,
+          "text": "looking "
+        },
+        {
+          "startMs": 81840,
+          "endMs": 82240,
+          "text": "for "
+        },
+        {
+          "startMs": 82240,
+          "endMs": 83220,
+          "text": "life"
+        }
+      ]
+    },
+    {
+      "text": "Looking in the rear view",
+      "startMs": 83840,
+      "endMs": 86180,
+      "words": [
+        {
+          "startMs": 83840,
+          "endMs": 84440,
+          "text": "Looking "
+        },
+        {
+          "startMs": 84440,
+          "endMs": 84640,
+          "text": "in "
+        },
+        {
+          "startMs": 84640,
+          "endMs": 84840,
+          "text": "the "
+        },
+        {
+          "startMs": 84840,
+          "endMs": 85280,
+          "text": "rear "
+        },
+        {
+          "startMs": 85280,
+          "endMs": 86180,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "Never saw it creeping up this time",
+      "startMs": 87160,
+      "endMs": 90100,
+      "words": [
+        {
+          "startMs": 87160,
+          "endMs": 87400,
+          "text": "Never "
+        },
+        {
+          "startMs": 87400,
+          "endMs": 87640,
+          "text": "saw "
+        },
+        {
+          "startMs": 87640,
+          "endMs": 87800,
+          "text": "it "
+        },
+        {
+          "startMs": 87880,
+          "endMs": 88320,
+          "text": "creeping "
+        },
+        {
+          "startMs": 88320,
+          "endMs": 88720,
+          "text": "up "
+        },
+        {
+          "startMs": 88720,
+          "endMs": 89120,
+          "text": "this "
+        },
+        {
+          "startMs": 89120,
+          "endMs": 90100,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "Searching for a clear view",
+      "startMs": 90840,
+      "endMs": 93020,
+      "words": [
+        {
+          "startMs": 90840,
+          "endMs": 91280,
+          "text": "Searching "
+        },
+        {
+          "startMs": 91280,
+          "endMs": 91480,
+          "text": "for "
+        },
+        {
+          "startMs": 91480,
+          "endMs": 91640,
+          "text": "a "
+        },
+        {
+          "startMs": 91720,
+          "endMs": 92120,
+          "text": "clear "
+        },
+        {
+          "startMs": 92120,
+          "endMs": 93020,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "I should stop and rearrange my mind",
+      "startMs": 93720,
+      "endMs": 97100,
+      "words": [
+        {
+          "startMs": 93720,
+          "endMs": 93960,
+          "text": "I "
+        },
+        {
+          "startMs": 94040,
+          "endMs": 94280,
+          "text": "should "
+        },
+        {
+          "startMs": 94280,
+          "endMs": 94480,
+          "text": "stop "
+        },
+        {
+          "startMs": 94480,
+          "endMs": 94760,
+          "text": "and "
+        },
+        {
+          "startMs": 94760,
+          "endMs": 95520,
+          "text": "rearrange "
+        },
+        {
+          "startMs": 95520,
+          "endMs": 95960,
+          "text": "my "
+        },
+        {
+          "startMs": 95960,
+          "endMs": 97100,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Not looking in the rear view",
+      "startMs": 97360,
+      "endMs": 99860,
+      "words": [
+        {
+          "startMs": 97360,
+          "endMs": 97600,
+          "text": "Not "
+        },
+        {
+          "startMs": 97600,
+          "endMs": 98120,
+          "text": "looking "
+        },
+        {
+          "startMs": 98120,
+          "endMs": 98360,
+          "text": "in "
+        },
+        {
+          "startMs": 98360,
+          "endMs": 98560,
+          "text": "the "
+        },
+        {
+          "startMs": 98560,
+          "endMs": 99000,
+          "text": "rear "
+        },
+        {
+          "startMs": 99000,
+          "endMs": 99860,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "Never saw it creeping up this time",
+      "startMs": 100880,
+      "endMs": 103940,
+      "words": [
+        {
+          "startMs": 100880,
+          "endMs": 101120,
+          "text": "Never "
+        },
+        {
+          "startMs": 101120,
+          "endMs": 101360,
+          "text": "saw "
+        },
+        {
+          "startMs": 101360,
+          "endMs": 101520,
+          "text": "it "
+        },
+        {
+          "startMs": 101600,
+          "endMs": 102040,
+          "text": "creeping "
+        },
+        {
+          "startMs": 102040,
+          "endMs": 102440,
+          "text": "up "
+        },
+        {
+          "startMs": 102440,
+          "endMs": 102840,
+          "text": "this "
+        },
+        {
+          "startMs": 102840,
+          "endMs": 103940,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "Searching for a clear view",
+      "startMs": 104560,
+      "endMs": 106780,
+      "words": [
+        {
+          "startMs": 104560,
+          "endMs": 105000,
+          "text": "Searching "
+        },
+        {
+          "startMs": 105000,
+          "endMs": 105200,
+          "text": "for "
+        },
+        {
+          "startMs": 105200,
+          "endMs": 105360,
+          "text": "a "
+        },
+        {
+          "startMs": 105440,
+          "endMs": 105840,
+          "text": "clear "
+        },
+        {
+          "startMs": 105840,
+          "endMs": 106780,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "I should stop and rearrange my mind",
+      "startMs": 107360,
+      "endMs": 110820,
+      "words": [
+        {
+          "startMs": 107360,
+          "endMs": 107640,
+          "text": "I "
+        },
+        {
+          "startMs": 107720,
+          "endMs": 108000,
+          "text": "should "
+        },
+        {
+          "startMs": 108000,
+          "endMs": 108200,
+          "text": "stop "
+        },
+        {
+          "startMs": 108200,
+          "endMs": 108440,
+          "text": "and "
+        },
+        {
+          "startMs": 108440,
+          "endMs": 109240,
+          "text": "rearrange "
+        },
+        {
+          "startMs": 109240,
+          "endMs": 109680,
+          "text": "my "
+        },
+        {
+          "startMs": 109680,
+          "endMs": 110820,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Drifting at the speed of light",
+      "startMs": 122560,
+      "endMs": 124980,
+      "words": [
+        {
+          "startMs": 122560,
+          "endMs": 123000,
+          "text": "Drifting "
+        },
+        {
+          "startMs": 123000,
+          "endMs": 123160,
+          "text": "at "
+        },
+        {
+          "startMs": 123160,
+          "endMs": 123440,
+          "text": "the "
+        },
+        {
+          "startMs": 123440,
+          "endMs": 123640,
+          "text": "speed "
+        },
+        {
+          "startMs": 123640,
+          "endMs": 123800,
+          "text": "of "
+        },
+        {
+          "startMs": 123880,
+          "endMs": 124980,
+          "text": "light"
+        }
+      ]
+    },
+    {
+      "text": "Darkness carries through the night",
+      "startMs": 125880,
+      "endMs": 128300,
+      "words": [
+        {
+          "startMs": 125880,
+          "endMs": 126400,
+          "text": "Darkness "
+        },
+        {
+          "startMs": 126400,
+          "endMs": 126880,
+          "text": "carries "
+        },
+        {
+          "startMs": 126880,
+          "endMs": 127120,
+          "text": "through "
+        },
+        {
+          "startMs": 127120,
+          "endMs": 127240,
+          "text": "the "
+        },
+        {
+          "startMs": 127320,
+          "endMs": 128300,
+          "text": "night"
+        }
+      ]
+    },
+    {
+      "text": "A never ending weight on my",
+      "startMs": 129120,
+      "endMs": 131700,
+      "words": [
+        {
+          "startMs": 129120,
+          "endMs": 129360,
+          "text": "A "
+        },
+        {
+          "startMs": 129680,
+          "endMs": 129880,
+          "text": "never "
+        },
+        {
+          "startMs": 129880,
+          "endMs": 130280,
+          "text": "ending "
+        },
+        {
+          "startMs": 130280,
+          "endMs": 130520,
+          "text": "weight "
+        },
+        {
+          "startMs": 130520,
+          "endMs": 130760,
+          "text": "on "
+        },
+        {
+          "startMs": 130760,
+          "endMs": 131700,
+          "text": "my"
+        }
+      ]
+    },
+    {
+      "text": "Drifting at the speed of light",
+      "startMs": 136240,
+      "endMs": 138580,
+      "words": [
+        {
+          "startMs": 136240,
+          "endMs": 136720,
+          "text": "Drifting "
+        },
+        {
+          "startMs": 136720,
+          "endMs": 136880,
+          "text": "at "
+        },
+        {
+          "startMs": 136880,
+          "endMs": 137160,
+          "text": "the "
+        },
+        {
+          "startMs": 137160,
+          "endMs": 137320,
+          "text": "speed "
+        },
+        {
+          "startMs": 137320,
+          "endMs": 137520,
+          "text": "of "
+        },
+        {
+          "startMs": 137600,
+          "endMs": 138580,
+          "text": "light"
+        }
+      ]
+    },
+    {
+      "text": "Slipping through the warning signs",
+      "startMs": 139480,
+      "endMs": 142540,
+      "words": [
+        {
+          "startMs": 139480,
+          "endMs": 140160,
+          "text": "Slipping "
+        },
+        {
+          "startMs": 140160,
+          "endMs": 140360,
+          "text": "through "
+        },
+        {
+          "startMs": 140360,
+          "endMs": 140560,
+          "text": "the "
+        },
+        {
+          "startMs": 140560,
+          "endMs": 141000,
+          "text": "warning "
+        },
+        {
+          "startMs": 141000,
+          "endMs": 142540,
+          "text": "signs"
+        }
+      ]
+    },
+    {
+      "text": "And never ending weight on my",
+      "startMs": 142800,
+      "endMs": 145420,
+      "words": [
+        {
+          "startMs": 142800,
+          "endMs": 142920,
+          "text": "And "
+        },
+        {
+          "startMs": 143360,
+          "endMs": 143600,
+          "text": "never "
+        },
+        {
+          "startMs": 143600,
+          "endMs": 144000,
+          "text": "ending "
+        },
+        {
+          "startMs": 144000,
+          "endMs": 144240,
+          "text": "weight "
+        },
+        {
+          "startMs": 144240,
+          "endMs": 144440,
+          "text": "on "
+        },
+        {
+          "startMs": 144440,
+          "endMs": 145420,
+          "text": "my"
+        }
+      ]
+    },
+    {
+      "text": "You're looking for the next thing",
+      "startMs": 150520,
+      "endMs": 153180,
+      "words": [
+        {
+          "startMs": 150520,
+          "endMs": 150880,
+          "text": "You're "
+        },
+        {
+          "startMs": 150880,
+          "endMs": 151280,
+          "text": "looking "
+        },
+        {
+          "startMs": 151280,
+          "endMs": 151520,
+          "text": "for "
+        },
+        {
+          "startMs": 151520,
+          "endMs": 151760,
+          "text": "the "
+        },
+        {
+          "startMs": 151760,
+          "endMs": 152080,
+          "text": "next "
+        },
+        {
+          "startMs": 152160,
+          "endMs": 153180,
+          "text": "thing"
+        }
+      ]
+    },
+    {
+      "text": "Looking for the next dream",
+      "startMs": 153200,
+      "endMs": 155800,
+      "words": [
+        {
+          "startMs": 153200,
+          "endMs": 153840,
+          "text": "Looking "
+        },
+        {
+          "startMs": 153840,
+          "endMs": 154080,
+          "text": "for "
+        },
+        {
+          "startMs": 154080,
+          "endMs": 154320,
+          "text": "the "
+        },
+        {
+          "startMs": 154320,
+          "endMs": 154640,
+          "text": "next "
+        },
+        {
+          "startMs": 154720,
+          "endMs": 155800,
+          "text": "dream"
+        }
+      ]
+    },
+    {
+      "text": "Looking for life",
+      "startMs": 155800,
+      "endMs": 157480,
+      "words": [
+        {
+          "startMs": 155800,
+          "endMs": 156440,
+          "text": "Looking "
+        },
+        {
+          "startMs": 156440,
+          "endMs": 156840,
+          "text": "for "
+        },
+        {
+          "startMs": 156840,
+          "endMs": 157480,
+          "text": "life"
+        }
+      ]
+    },
+    {
+      "text": "You're looking for the next thing",
+      "startMs": 157480,
+      "endMs": 160080,
+      "words": [
+        {
+          "startMs": 157480,
+          "endMs": 157760,
+          "text": "You're "
+        },
+        {
+          "startMs": 157760,
+          "endMs": 158160,
+          "text": "looking "
+        },
+        {
+          "startMs": 158160,
+          "endMs": 158400,
+          "text": "for "
+        },
+        {
+          "startMs": 158400,
+          "endMs": 158640,
+          "text": "the "
+        },
+        {
+          "startMs": 158640,
+          "endMs": 158960,
+          "text": "next "
+        },
+        {
+          "startMs": 159040,
+          "endMs": 160080,
+          "text": "thing"
+        }
+      ]
+    },
+    {
+      "text": "Looking for the next dream",
+      "startMs": 160080,
+      "endMs": 162500,
+      "words": [
+        {
+          "startMs": 160080,
+          "endMs": 160680,
+          "text": "Looking "
+        },
+        {
+          "startMs": 160680,
+          "endMs": 160920,
+          "text": "for "
+        },
+        {
+          "startMs": 160920,
+          "endMs": 161160,
+          "text": "the "
+        },
+        {
+          "startMs": 161160,
+          "endMs": 161440,
+          "text": "next "
+        },
+        {
+          "startMs": 161560,
+          "endMs": 162500,
+          "text": "dream"
+        }
+      ]
+    },
+    {
+      "text": "Looking for looking for",
+      "startMs": 162680,
+      "endMs": 164520,
+      "words": [
+        {
+          "startMs": 162680,
+          "endMs": 163280,
+          "text": "Looking "
+        },
+        {
+          "startMs": 163280,
+          "endMs": 163600,
+          "text": "for "
+        },
+        {
+          "startMs": 163600,
+          "endMs": 164120,
+          "text": "looking "
+        },
+        {
+          "startMs": 164120,
+          "endMs": 164520,
+          "text": "for"
+        }
+      ]
+    },
+    {
+      "text": "Looking for the next thing",
+      "startMs": 164520,
+      "endMs": 166240,
+      "words": [
+        {
+          "startMs": 164520,
+          "endMs": 165000,
+          "text": "Looking "
+        },
+        {
+          "startMs": 165000,
+          "endMs": 165240,
+          "text": "for "
+        },
+        {
+          "startMs": 165240,
+          "endMs": 165440,
+          "text": "the "
+        },
+        {
+          "startMs": 165440,
+          "endMs": 165760,
+          "text": "next "
+        },
+        {
+          "startMs": 165880,
+          "endMs": 166240,
+          "text": "thing"
+        }
+      ]
+    },
+    {
+      "text": "Next thing looking for the next dream",
+      "startMs": 166240,
+      "endMs": 168840,
+      "words": [
+        {
+          "startMs": 166240,
+          "endMs": 166520,
+          "text": "Next "
+        },
+        {
+          "startMs": 166760,
+          "endMs": 167040,
+          "text": "thing "
+        },
+        {
+          "startMs": 167040,
+          "endMs": 167560,
+          "text": "looking "
+        },
+        {
+          "startMs": 167560,
+          "endMs": 167800,
+          "text": "for "
+        },
+        {
+          "startMs": 167800,
+          "endMs": 168040,
+          "text": "the "
+        },
+        {
+          "startMs": 168040,
+          "endMs": 168320,
+          "text": "next "
+        },
+        {
+          "startMs": 168400,
+          "endMs": 168840,
+          "text": "dream"
+        }
+      ]
+    },
+    {
+      "text": "Next dream looking for life",
+      "startMs": 168840,
+      "endMs": 171120,
+      "words": [
+        {
+          "startMs": 168840,
+          "endMs": 169080,
+          "text": "Next "
+        },
+        {
+          "startMs": 169320,
+          "endMs": 169520,
+          "text": "dream "
+        },
+        {
+          "startMs": 169640,
+          "endMs": 170160,
+          "text": "looking "
+        },
+        {
+          "startMs": 170160,
+          "endMs": 170560,
+          "text": "for "
+        },
+        {
+          "startMs": 170560,
+          "endMs": 171120,
+          "text": "life"
+        }
+      ]
+    },
+    {
+      "text": "You're looking",
+      "startMs": 171120,
+      "endMs": 171880,
+      "words": [
+        {
+          "startMs": 171120,
+          "endMs": 171480,
+          "text": "You're "
+        },
+        {
+          "startMs": 171480,
+          "endMs": 171880,
+          "text": "looking"
+        }
+      ]
+    },
+    {
+      "text": "For the next thing",
+      "startMs": 171880,
+      "endMs": 173120,
+      "words": [
+        {
+          "startMs": 171880,
+          "endMs": 172120,
+          "text": "For "
+        },
+        {
+          "startMs": 172120,
+          "endMs": 172320,
+          "text": "the "
+        },
+        {
+          "startMs": 172320,
+          "endMs": 172640,
+          "text": "next "
+        },
+        {
+          "startMs": 172720,
+          "endMs": 173120,
+          "text": "thing"
+        }
+      ]
+    },
+    {
+      "text": "Next thing looking for the next dream",
+      "startMs": 173120,
+      "endMs": 175640,
+      "words": [
+        {
+          "startMs": 173120,
+          "endMs": 173400,
+          "text": "Next "
+        },
+        {
+          "startMs": 173600,
+          "endMs": 173800,
+          "text": "thing "
+        },
+        {
+          "startMs": 173880,
+          "endMs": 174400,
+          "text": "looking "
+        },
+        {
+          "startMs": 174400,
+          "endMs": 174640,
+          "text": "for "
+        },
+        {
+          "startMs": 174640,
+          "endMs": 174880,
+          "text": "the "
+        },
+        {
+          "startMs": 174880,
+          "endMs": 175160,
+          "text": "next "
+        },
+        {
+          "startMs": 175280,
+          "endMs": 175640,
+          "text": "dream"
+        }
+      ]
+    },
+    {
+      "text": "Next dream looking for",
+      "startMs": 175640,
+      "endMs": 177360,
+      "words": [
+        {
+          "startMs": 175640,
+          "endMs": 175920,
+          "text": "Next "
+        },
+        {
+          "startMs": 176160,
+          "endMs": 176320,
+          "text": "dream "
+        },
+        {
+          "startMs": 176440,
+          "endMs": 177000,
+          "text": "looking "
+        },
+        {
+          "startMs": 177000,
+          "endMs": 177360,
+          "text": "for"
+        }
+      ]
+    },
+    {
+      "text": "Looking for life",
+      "startMs": 177360,
+      "endMs": 179420,
+      "words": [
+        {
+          "startMs": 177360,
+          "endMs": 177840,
+          "text": "Looking "
+        },
+        {
+          "startMs": 177840,
+          "endMs": 178240,
+          "text": "for "
+        },
+        {
+          "startMs": 178240,
+          "endMs": 179420,
+          "text": "life"
+        }
+      ]
+    },
+    {
+      "text": "Looking in the rear view",
+      "startMs": 179760,
+      "endMs": 182220,
+      "words": [
+        {
+          "startMs": 179760,
+          "endMs": 180440,
+          "text": "Looking "
+        },
+        {
+          "startMs": 180440,
+          "endMs": 180640,
+          "text": "in "
+        },
+        {
+          "startMs": 180640,
+          "endMs": 180840,
+          "text": "the "
+        },
+        {
+          "startMs": 180840,
+          "endMs": 181280,
+          "text": "rear "
+        },
+        {
+          "startMs": 181280,
+          "endMs": 182220,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "Never saw it creeping up this time",
+      "startMs": 183200,
+      "endMs": 186140,
+      "words": [
+        {
+          "startMs": 183200,
+          "endMs": 183400,
+          "text": "Never "
+        },
+        {
+          "startMs": 183400,
+          "endMs": 183640,
+          "text": "saw "
+        },
+        {
+          "startMs": 183640,
+          "endMs": 183800,
+          "text": "it "
+        },
+        {
+          "startMs": 183880,
+          "endMs": 184320,
+          "text": "creeping "
+        },
+        {
+          "startMs": 184320,
+          "endMs": 184720,
+          "text": "up "
+        },
+        {
+          "startMs": 184720,
+          "endMs": 185120,
+          "text": "this "
+        },
+        {
+          "startMs": 185120,
+          "endMs": 186140,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "Searching for a clear view",
+      "startMs": 186840,
+      "endMs": 189060,
+      "words": [
+        {
+          "startMs": 186840,
+          "endMs": 187280,
+          "text": "Searching "
+        },
+        {
+          "startMs": 187280,
+          "endMs": 187480,
+          "text": "for "
+        },
+        {
+          "startMs": 187480,
+          "endMs": 187640,
+          "text": "a "
+        },
+        {
+          "startMs": 187720,
+          "endMs": 188120,
+          "text": "clear "
+        },
+        {
+          "startMs": 188120,
+          "endMs": 189060,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "I should stop and rearrange my mind not",
+      "startMs": 189720,
+      "endMs": 193560,
+      "words": [
+        {
+          "startMs": 189720,
+          "endMs": 189960,
+          "text": "I "
+        },
+        {
+          "startMs": 190040,
+          "endMs": 190280,
+          "text": "should "
+        },
+        {
+          "startMs": 190280,
+          "endMs": 190480,
+          "text": "stop "
+        },
+        {
+          "startMs": 190480,
+          "endMs": 190720,
+          "text": "and "
+        },
+        {
+          "startMs": 190720,
+          "endMs": 191560,
+          "text": "rearrange "
+        },
+        {
+          "startMs": 191560,
+          "endMs": 191960,
+          "text": "my "
+        },
+        {
+          "startMs": 191960,
+          "endMs": 192440,
+          "text": "mind "
+        },
+        {
+          "startMs": 193360,
+          "endMs": 193560,
+          "text": "not"
+        }
+      ]
+    },
+    {
+      "text": "Looking in the rear view",
+      "startMs": 193560,
+      "endMs": 195900,
+      "words": [
+        {
+          "startMs": 193560,
+          "endMs": 194120,
+          "text": "Looking "
+        },
+        {
+          "startMs": 194120,
+          "endMs": 194360,
+          "text": "in "
+        },
+        {
+          "startMs": 194360,
+          "endMs": 194560,
+          "text": "the "
+        },
+        {
+          "startMs": 194560,
+          "endMs": 195000,
+          "text": "rear "
+        },
+        {
+          "startMs": 195000,
+          "endMs": 195900,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "Never saw it creeping up this time",
+      "startMs": 196880,
+      "endMs": 199820,
+      "words": [
+        {
+          "startMs": 196880,
+          "endMs": 197120,
+          "text": "Never "
+        },
+        {
+          "startMs": 197120,
+          "endMs": 197360,
+          "text": "saw "
+        },
+        {
+          "startMs": 197360,
+          "endMs": 197520,
+          "text": "it "
+        },
+        {
+          "startMs": 197600,
+          "endMs": 198000,
+          "text": "creeping "
+        },
+        {
+          "startMs": 198000,
+          "endMs": 198440,
+          "text": "up "
+        },
+        {
+          "startMs": 198440,
+          "endMs": 198840,
+          "text": "this "
+        },
+        {
+          "startMs": 198840,
+          "endMs": 199820,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "Searching for a clear view",
+      "startMs": 200560,
+      "endMs": 202740,
+      "words": [
+        {
+          "startMs": 200560,
+          "endMs": 200960,
+          "text": "Searching "
+        },
+        {
+          "startMs": 200960,
+          "endMs": 201200,
+          "text": "for "
+        },
+        {
+          "startMs": 201200,
+          "endMs": 201360,
+          "text": "a "
+        },
+        {
+          "startMs": 201440,
+          "endMs": 201840,
+          "text": "clear "
+        },
+        {
+          "startMs": 201840,
+          "endMs": 202740,
+          "text": "view"
+        }
+      ]
+    },
+    {
+      "text": "I should stop and rearrange my mind",
+      "startMs": 203360,
+      "endMs": 206340,
+      "words": [
+        {
+          "startMs": 203360,
+          "endMs": 203640,
+          "text": "I "
+        },
+        {
+          "startMs": 203720,
+          "endMs": 204000,
+          "text": "should "
+        },
+        {
+          "startMs": 204000,
+          "endMs": 204200,
+          "text": "stop "
+        },
+        {
+          "startMs": 204200,
+          "endMs": 204440,
+          "text": "and "
+        },
+        {
+          "startMs": 204440,
+          "endMs": 205280,
+          "text": "rearrange "
+        },
+        {
+          "startMs": 205280,
+          "endMs": 205640,
+          "text": "my "
+        },
+        {
+          "startMs": 205640,
+          "endMs": 206340,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "I should stop and rearrange my mind",
+      "startMs": 217080,
+      "endMs": 220460,
+      "words": [
+        {
+          "startMs": 217080,
+          "endMs": 217360,
+          "text": "I "
+        },
+        {
+          "startMs": 217440,
+          "endMs": 217720,
+          "text": "should "
+        },
+        {
+          "startMs": 217720,
+          "endMs": 217920,
+          "text": "stop "
+        },
+        {
+          "startMs": 217920,
+          "endMs": 218160,
+          "text": "and "
+        },
+        {
+          "startMs": 218160,
+          "endMs": 218960,
+          "text": "rearrange "
+        },
+        {
+          "startMs": 218960,
+          "endMs": 219400,
+          "text": "my "
+        },
+        {
+          "startMs": 219400,
+          "endMs": 220460,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "I should stop and rearrange my",
+      "startMs": 230840,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 230840,
+          "endMs": 231080,
+          "text": "I "
+        },
+        {
+          "startMs": 231160,
+          "endMs": 231440,
+          "text": "should "
+        },
+        {
+          "startMs": 231440,
+          "endMs": 231640,
+          "text": "stop "
+        },
+        {
+          "startMs": 231640,
+          "endMs": 231840,
+          "text": "and "
+        },
+        {
+          "startMs": 231840,
+          "endMs": 232720,
+          "text": "rearrange "
+        },
+        {
+          "startMs": 232720,
+          "endMs": 233500,
+          "text": "my"
+        }
+      ]
+    }
+  ]
+}

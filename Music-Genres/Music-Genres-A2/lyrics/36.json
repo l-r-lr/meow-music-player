@@ -1,0 +1,621 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 15580,
+      "text": "作曲：EK",
+      "words": [
+        {
+          "text": "作曲：EK",
+          "startMs": 0,
+          "endMs": 15580
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 15580,
+      "endMs": 31160,
+      "text": "作词：EK",
+      "words": [
+        {
+          "text": "作词：EK",
+          "startMs": 15580,
+          "endMs": 31160
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "I surprise turn myself to a poster boy",
+      "startMs": 31160,
+      "endMs": 35440,
+      "words": [
+        {
+          "startMs": 31160,
+          "endMs": 31470,
+          "text": "I "
+        },
+        {
+          "startMs": 31470,
+          "endMs": 32070,
+          "text": "surprise "
+        },
+        {
+          "startMs": 32280,
+          "endMs": 32590,
+          "text": "turn "
+        },
+        {
+          "startMs": 32590,
+          "endMs": 33120,
+          "text": "myself "
+        },
+        {
+          "startMs": 33120,
+          "endMs": 33260,
+          "text": "to "
+        },
+        {
+          "startMs": 33260,
+          "endMs": 33430,
+          "text": "a "
+        },
+        {
+          "startMs": 33430,
+          "endMs": 33790,
+          "text": "poster "
+        },
+        {
+          "startMs": 33920,
+          "endMs": 35440,
+          "text": "boy"
+        }
+      ]
+    },
+    {
+      "text": "I destroy make myself turn two to four",
+      "startMs": 35440,
+      "endMs": 39880,
+      "words": [
+        {
+          "startMs": 35440,
+          "endMs": 35750,
+          "text": "I "
+        },
+        {
+          "startMs": 35750,
+          "endMs": 36550,
+          "text": "destroy "
+        },
+        {
+          "startMs": 36760,
+          "endMs": 37070,
+          "text": "make "
+        },
+        {
+          "startMs": 37070,
+          "endMs": 37620,
+          "text": "myself "
+        },
+        {
+          "startMs": 37620,
+          "endMs": 37870,
+          "text": "turn "
+        },
+        {
+          "startMs": 37880,
+          "endMs": 38060,
+          "text": "two "
+        },
+        {
+          "startMs": 38060,
+          "endMs": 38230,
+          "text": "to "
+        },
+        {
+          "startMs": 38400,
+          "endMs": 39880,
+          "text": "four"
+        }
+      ]
+    },
+    {
+      "text": "I know you want it",
+      "startMs": 39880,
+      "endMs": 41960,
+      "words": [
+        {
+          "startMs": 39880,
+          "endMs": 40180,
+          "text": "I "
+        },
+        {
+          "startMs": 40180,
+          "endMs": 40440,
+          "text": "know "
+        },
+        {
+          "startMs": 40440,
+          "endMs": 40710,
+          "text": "you "
+        },
+        {
+          "startMs": 40720,
+          "endMs": 41030,
+          "text": "want "
+        },
+        {
+          "startMs": 41120,
+          "endMs": 41960,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "But you ** got it",
+      "startMs": 41960,
+      "endMs": 45590,
+      "words": [
+        {
+          "startMs": 41960,
+          "endMs": 42260,
+          "text": "But "
+        },
+        {
+          "startMs": 42260,
+          "endMs": 42500,
+          "text": "you "
+        },
+        {
+          "startMs": 42500,
+          "endMs": 42900,
+          "text": "** "
+        },
+        {
+          "startMs": 42900,
+          "endMs": 43190,
+          "text": "got "
+        },
+        {
+          "startMs": 43280,
+          "endMs": 45590,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "I'm running out",
+      "startMs": 47200,
+      "endMs": 48560,
+      "words": [
+        {
+          "startMs": 47200,
+          "endMs": 47620,
+          "text": "I'm "
+        },
+        {
+          "startMs": 47620,
+          "endMs": 48070,
+          "text": "running "
+        },
+        {
+          "startMs": 48080,
+          "endMs": 48560,
+          "text": "out"
+        }
+      ]
+    },
+    {
+      "text": "Just to doubt that you think we're going out",
+      "startMs": 48560,
+      "endMs": 53080,
+      "words": [
+        {
+          "startMs": 48560,
+          "endMs": 48870,
+          "text": "Just "
+        },
+        {
+          "startMs": 48880,
+          "endMs": 49190,
+          "text": "to "
+        },
+        {
+          "startMs": 49190,
+          "endMs": 49550,
+          "text": "doubt "
+        },
+        {
+          "startMs": 49720,
+          "endMs": 50020,
+          "text": "that "
+        },
+        {
+          "startMs": 50020,
+          "endMs": 50300,
+          "text": "you "
+        },
+        {
+          "startMs": 50300,
+          "endMs": 50590,
+          "text": "think "
+        },
+        {
+          "startMs": 50590,
+          "endMs": 50870,
+          "text": "we're "
+        },
+        {
+          "startMs": 50870,
+          "endMs": 51110,
+          "text": "going "
+        },
+        {
+          "startMs": 52600,
+          "endMs": 53080,
+          "text": "out"
+        }
+      ]
+    },
+    {
+      "text": "You're so tough",
+      "startMs": 53080,
+      "endMs": 54200,
+      "words": [
+        {
+          "startMs": 53080,
+          "endMs": 53390,
+          "text": "You're "
+        },
+        {
+          "startMs": 53390,
+          "endMs": 53630,
+          "text": "so "
+        },
+        {
+          "startMs": 53640,
+          "endMs": 54200,
+          "text": "tough"
+        }
+      ]
+    },
+    {
+      "text": "You're so tough",
+      "startMs": 54200,
+      "endMs": 57360,
+      "words": [
+        {
+          "startMs": 54200,
+          "endMs": 54590,
+          "text": "You're "
+        },
+        {
+          "startMs": 54590,
+          "endMs": 54830,
+          "text": "so "
+        },
+        {
+          "startMs": 55040,
+          "endMs": 57360,
+          "text": "tough"
+        }
+      ]
+    },
+    {
+      "text": "You drive me drive me drive me crazy",
+      "startMs": 57360,
+      "endMs": 59840,
+      "words": [
+        {
+          "startMs": 57360,
+          "endMs": 57670,
+          "text": "You "
+        },
+        {
+          "startMs": 57670,
+          "endMs": 57900,
+          "text": "drive "
+        },
+        {
+          "startMs": 57900,
+          "endMs": 58190,
+          "text": "me "
+        },
+        {
+          "startMs": 58190,
+          "endMs": 58460,
+          "text": "drive "
+        },
+        {
+          "startMs": 58460,
+          "endMs": 58750,
+          "text": "me "
+        },
+        {
+          "startMs": 58750,
+          "endMs": 59020,
+          "text": "drive "
+        },
+        {
+          "startMs": 59020,
+          "endMs": 59310,
+          "text": "me "
+        },
+        {
+          "startMs": 59310,
+          "endMs": 59840,
+          "text": "crazy"
+        }
+      ]
+    },
+    {
+      "text": "Oh let me take care of my baby",
+      "startMs": 59840,
+      "endMs": 65250,
+      "words": [
+        {
+          "startMs": 59840,
+          "endMs": 60150,
+          "text": "Oh "
+        },
+        {
+          "startMs": 62160,
+          "endMs": 62440,
+          "text": "let "
+        },
+        {
+          "startMs": 62440,
+          "endMs": 62680,
+          "text": "me "
+        },
+        {
+          "startMs": 62680,
+          "endMs": 62950,
+          "text": "take "
+        },
+        {
+          "startMs": 62960,
+          "endMs": 63110,
+          "text": "care "
+        },
+        {
+          "startMs": 63110,
+          "endMs": 64310,
+          "text": "of "
+        },
+        {
+          "startMs": 64310,
+          "endMs": 64700,
+          "text": "my "
+        },
+        {
+          "startMs": 64700,
+          "endMs": 65250,
+          "text": "baby"
+        }
+      ]
+    },
+    {
+      "text": "Trash applause",
+      "startMs": 85200,
+      "endMs": 86320,
+      "words": [
+        {
+          "startMs": 85200,
+          "endMs": 85550,
+          "text": "Trash "
+        },
+        {
+          "startMs": 85550,
+          "endMs": 86320,
+          "text": "applause"
+        }
+      ]
+    },
+    {
+      "text": "Turn my stone to a poster boy",
+      "startMs": 86320,
+      "endMs": 89280,
+      "words": [
+        {
+          "startMs": 86320,
+          "endMs": 86620,
+          "text": "Turn "
+        },
+        {
+          "startMs": 86620,
+          "endMs": 86910,
+          "text": "my "
+        },
+        {
+          "startMs": 86910,
+          "endMs": 87200,
+          "text": "stone "
+        },
+        {
+          "startMs": 87200,
+          "endMs": 87380,
+          "text": "to "
+        },
+        {
+          "startMs": 87380,
+          "endMs": 87560,
+          "text": "a "
+        },
+        {
+          "startMs": 87560,
+          "endMs": 88070,
+          "text": "poster "
+        },
+        {
+          "startMs": 88070,
+          "endMs": 89280,
+          "text": "boy"
+        }
+      ]
+    },
+    {
+      "text": "The the the body store",
+      "startMs": 89280,
+      "endMs": 90840,
+      "words": [
+        {
+          "startMs": 89280,
+          "endMs": 89560,
+          "text": "The "
+        },
+        {
+          "startMs": 89560,
+          "endMs": 89700,
+          "text": "the "
+        },
+        {
+          "startMs": 89700,
+          "endMs": 89870,
+          "text": "the "
+        },
+        {
+          "startMs": 89870,
+          "endMs": 90310,
+          "text": "body "
+        },
+        {
+          "startMs": 90310,
+          "endMs": 90840,
+          "text": "store"
+        }
+      ]
+    },
+    {
+      "text": "Make myself turn to the floor",
+      "startMs": 90840,
+      "endMs": 93960,
+      "words": [
+        {
+          "startMs": 90840,
+          "endMs": 91150,
+          "text": "Make "
+        },
+        {
+          "startMs": 91150,
+          "endMs": 91680,
+          "text": "myself "
+        },
+        {
+          "startMs": 91680,
+          "endMs": 91950,
+          "text": "turn "
+        },
+        {
+          "startMs": 92000,
+          "endMs": 92260,
+          "text": "to "
+        },
+        {
+          "startMs": 92260,
+          "endMs": 92510,
+          "text": "the "
+        },
+        {
+          "startMs": 92510,
+          "endMs": 93960,
+          "text": "floor"
+        }
+      ]
+    },
+    {
+      "text": "I know you want it",
+      "startMs": 93960,
+      "endMs": 96160,
+      "words": [
+        {
+          "startMs": 93960,
+          "endMs": 94240,
+          "text": "I "
+        },
+        {
+          "startMs": 94240,
+          "endMs": 94480,
+          "text": "know "
+        },
+        {
+          "startMs": 94480,
+          "endMs": 94750,
+          "text": "you "
+        },
+        {
+          "startMs": 94760,
+          "endMs": 95070,
+          "text": "want "
+        },
+        {
+          "startMs": 95200,
+          "endMs": 96160,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "I know you ** got it running away",
+      "startMs": 96160,
+      "endMs": 100750,
+      "words": [
+        {
+          "startMs": 96160,
+          "endMs": 96340,
+          "text": "I "
+        },
+        {
+          "startMs": 96340,
+          "endMs": 96420,
+          "text": "know "
+        },
+        {
+          "startMs": 96420,
+          "endMs": 96580,
+          "text": "you "
+        },
+        {
+          "startMs": 96580,
+          "endMs": 96960,
+          "text": "** "
+        },
+        {
+          "startMs": 96960,
+          "endMs": 97230,
+          "text": "got "
+        },
+        {
+          "startMs": 97360,
+          "endMs": 97670,
+          "text": "it "
+        },
+        {
+          "startMs": 97840,
+          "endMs": 98480,
+          "text": "running "
+        },
+        {
+          "startMs": 98480,
+          "endMs": 100750,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "startMs": 100750,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：Yn",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：Yn",
+          "startMs": 100750,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

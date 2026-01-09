@@ -1,0 +1,1317 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Laufey,Spencer Stewart",
+      "words": [
+        {
+          "text": "作曲：Laufey,Spencer Stewart",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作词：Laufey,Spencer Stewart",
+      "words": [
+        {
+          "text": "作词：Laufey,Spencer Stewart",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "I don't need reminders of how you don't feel the same",
+      "startMs": 0,
+      "endMs": 3810,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 170,
+          "text": "I "
+        },
+        {
+          "startMs": 170,
+          "endMs": 440,
+          "text": "don't "
+        },
+        {
+          "startMs": 440,
+          "endMs": 690,
+          "text": "need "
+        },
+        {
+          "startMs": 700,
+          "endMs": 1530,
+          "text": "reminders "
+        },
+        {
+          "startMs": 1540,
+          "endMs": 1800,
+          "text": "of "
+        },
+        {
+          "startMs": 1800,
+          "endMs": 2050,
+          "text": "how "
+        },
+        {
+          "startMs": 2060,
+          "endMs": 2330,
+          "text": "you "
+        },
+        {
+          "startMs": 2330,
+          "endMs": 2620,
+          "text": "don't "
+        },
+        {
+          "startMs": 2620,
+          "endMs": 2850,
+          "text": "feel "
+        },
+        {
+          "startMs": 2860,
+          "endMs": 3130,
+          "text": "the "
+        },
+        {
+          "startMs": 3130,
+          "endMs": 3810,
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "text": "Oh the burning pain",
+      "startMs": 3820,
+      "endMs": 6370,
+      "words": [
+        {
+          "startMs": 3820,
+          "endMs": 4090,
+          "text": "Oh "
+        },
+        {
+          "startMs": 4100,
+          "endMs": 4370,
+          "text": "the "
+        },
+        {
+          "startMs": 4370,
+          "endMs": 5330,
+          "text": "burning "
+        },
+        {
+          "startMs": 5330,
+          "endMs": 6370,
+          "text": "pain"
+        }
+      ]
+    },
+    {
+      "text": "Listening to you harp on bout some new soulmate",
+      "startMs": 6380,
+      "endMs": 10730,
+      "words": [
+        {
+          "startMs": 6380,
+          "endMs": 6980,
+          "text": "Listening "
+        },
+        {
+          "startMs": 6980,
+          "endMs": 7210,
+          "text": "to "
+        },
+        {
+          "startMs": 7220,
+          "endMs": 7490,
+          "text": "you "
+        },
+        {
+          "startMs": 7490,
+          "endMs": 7800,
+          "text": "harp "
+        },
+        {
+          "startMs": 7800,
+          "endMs": 8010,
+          "text": "on "
+        },
+        {
+          "startMs": 8020,
+          "endMs": 8330,
+          "text": "bout "
+        },
+        {
+          "startMs": 8340,
+          "endMs": 8610,
+          "text": "some "
+        },
+        {
+          "startMs": 8740,
+          "endMs": 9010,
+          "text": "new "
+        },
+        {
+          "startMs": 9380,
+          "endMs": 10730,
+          "text": "soulmate"
+        }
+      ]
+    },
+    {
+      "text": "She's so perfect blah blah blah",
+      "startMs": 10740,
+      "endMs": 12690,
+      "words": [
+        {
+          "startMs": 10740,
+          "endMs": 11080,
+          "text": "She's "
+        },
+        {
+          "startMs": 11080,
+          "endMs": 11290,
+          "text": "so "
+        },
+        {
+          "startMs": 11300,
+          "endMs": 11650,
+          "text": "perfect "
+        },
+        {
+          "startMs": 11740,
+          "endMs": 12170,
+          "text": "blah "
+        },
+        {
+          "startMs": 12170,
+          "endMs": 12460,
+          "text": "blah "
+        },
+        {
+          "startMs": 12460,
+          "endMs": 12690,
+          "text": "blah"
+        }
+      ]
+    },
+    {
+      "text": "Oh how I wish you'll wake up one day",
+      "startMs": 12700,
+      "endMs": 16210,
+      "words": [
+        {
+          "startMs": 12700,
+          "endMs": 12970,
+          "text": "Oh "
+        },
+        {
+          "startMs": 13060,
+          "endMs": 13330,
+          "text": "how "
+        },
+        {
+          "startMs": 13540,
+          "endMs": 13810,
+          "text": "I "
+        },
+        {
+          "startMs": 13860,
+          "endMs": 14210,
+          "text": "wish "
+        },
+        {
+          "startMs": 14580,
+          "endMs": 14980,
+          "text": "you'll "
+        },
+        {
+          "startMs": 14980,
+          "endMs": 15170,
+          "text": "wake "
+        },
+        {
+          "startMs": 15180,
+          "endMs": 15450,
+          "text": "up "
+        },
+        {
+          "startMs": 15540,
+          "endMs": 15810,
+          "text": "one "
+        },
+        {
+          "startMs": 15940,
+          "endMs": 16210,
+          "text": "day"
+        }
+      ]
+    },
+    {
+      "text": "Run to me confess your love at let me say",
+      "startMs": 16220,
+      "endMs": 19370,
+      "words": [
+        {
+          "startMs": 16220,
+          "endMs": 16490,
+          "text": "Run "
+        },
+        {
+          "startMs": 16500,
+          "endMs": 16760,
+          "text": "to "
+        },
+        {
+          "startMs": 16760,
+          "endMs": 17010,
+          "text": "me "
+        },
+        {
+          "startMs": 17010,
+          "endMs": 17600,
+          "text": "confess "
+        },
+        {
+          "startMs": 17600,
+          "endMs": 17850,
+          "text": "your "
+        },
+        {
+          "startMs": 17860,
+          "endMs": 18130,
+          "text": "love "
+        },
+        {
+          "startMs": 18140,
+          "endMs": 18400,
+          "text": "at "
+        },
+        {
+          "startMs": 18400,
+          "endMs": 18650,
+          "text": "let "
+        },
+        {
+          "startMs": 18660,
+          "endMs": 18930,
+          "text": "me "
+        },
+        {
+          "startMs": 18940,
+          "endMs": 19370,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just say",
+      "startMs": 19380,
+      "endMs": 21530,
+      "words": [
+        {
+          "startMs": 19380,
+          "endMs": 19760,
+          "text": "Confess "
+        },
+        {
+          "startMs": 19760,
+          "endMs": 20010,
+          "text": "your "
+        },
+        {
+          "startMs": 20020,
+          "endMs": 20290,
+          "text": "love "
+        },
+        {
+          "startMs": 20340,
+          "endMs": 20610,
+          "text": "at "
+        },
+        {
+          "startMs": 20610,
+          "endMs": 20880,
+          "text": "least "
+        },
+        {
+          "startMs": 20880,
+          "endMs": 21130,
+          "text": "just "
+        },
+        {
+          "startMs": 21130,
+          "endMs": 21530,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at let me say",
+      "startMs": 21540,
+      "endMs": 23730,
+      "words": [
+        {
+          "startMs": 21540,
+          "endMs": 22000,
+          "text": "Confess "
+        },
+        {
+          "startMs": 22000,
+          "endMs": 22210,
+          "text": "your "
+        },
+        {
+          "startMs": 22500,
+          "endMs": 22770,
+          "text": "love "
+        },
+        {
+          "startMs": 22780,
+          "endMs": 22960,
+          "text": "at "
+        },
+        {
+          "startMs": 22960,
+          "endMs": 23080,
+          "text": "let "
+        },
+        {
+          "startMs": 23080,
+          "endMs": 23290,
+          "text": "me "
+        },
+        {
+          "startMs": 23300,
+          "endMs": 23730,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just I",
+      "startMs": 23740,
+      "endMs": 27120,
+      "words": [
+        {
+          "startMs": 23740,
+          "endMs": 24160,
+          "text": "Confess "
+        },
+        {
+          "startMs": 24160,
+          "endMs": 24370,
+          "text": "your "
+        },
+        {
+          "startMs": 24420,
+          "endMs": 24690,
+          "text": "love "
+        },
+        {
+          "startMs": 24700,
+          "endMs": 24970,
+          "text": "at "
+        },
+        {
+          "startMs": 24970,
+          "endMs": 25220,
+          "text": "least "
+        },
+        {
+          "startMs": 25220,
+          "endMs": 25450,
+          "text": "just "
+        },
+        {
+          "startMs": 26860,
+          "endMs": 27120,
+          "text": "I"
+        }
+      ]
+    },
+    {
+      "text": "At let me say",
+      "startMs": 27120,
+      "endMs": 28130,
+      "words": [
+        {
+          "startMs": 27120,
+          "endMs": 27260,
+          "text": "At "
+        },
+        {
+          "startMs": 27260,
+          "endMs": 27400,
+          "text": "let "
+        },
+        {
+          "startMs": 27400,
+          "endMs": 27650,
+          "text": "me "
+        },
+        {
+          "startMs": 27660,
+          "endMs": 28130,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just say",
+      "startMs": 28140,
+      "endMs": 30100,
+      "words": [
+        {
+          "startMs": 28140,
+          "endMs": 28480,
+          "text": "Confess "
+        },
+        {
+          "startMs": 28480,
+          "endMs": 28690,
+          "text": "your "
+        },
+        {
+          "startMs": 29020,
+          "endMs": 29180,
+          "text": "love "
+        },
+        {
+          "startMs": 29180,
+          "endMs": 29330,
+          "text": "at "
+        },
+        {
+          "startMs": 29330,
+          "endMs": 29600,
+          "text": "least "
+        },
+        {
+          "startMs": 29600,
+          "endMs": 29850,
+          "text": "just "
+        },
+        {
+          "startMs": 29900,
+          "endMs": 30100,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at let me say",
+      "startMs": 30100,
+      "endMs": 32650,
+      "words": [
+        {
+          "startMs": 30100,
+          "endMs": 30680,
+          "text": "Confess "
+        },
+        {
+          "startMs": 30680,
+          "endMs": 30890,
+          "text": "your "
+        },
+        {
+          "startMs": 31460,
+          "endMs": 31620,
+          "text": "love "
+        },
+        {
+          "startMs": 31620,
+          "endMs": 31660,
+          "text": "at "
+        },
+        {
+          "startMs": 31660,
+          "endMs": 31780,
+          "text": "let "
+        },
+        {
+          "startMs": 31780,
+          "endMs": 32010,
+          "text": "me "
+        },
+        {
+          "startMs": 32020,
+          "endMs": 32650,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just say",
+      "startMs": 32660,
+      "endMs": 34450,
+      "words": [
+        {
+          "startMs": 32660,
+          "endMs": 33050,
+          "text": "Confess "
+        },
+        {
+          "startMs": 33220,
+          "endMs": 33440,
+          "text": "your "
+        },
+        {
+          "startMs": 33440,
+          "endMs": 33540,
+          "text": "love "
+        },
+        {
+          "startMs": 33540,
+          "endMs": 33690,
+          "text": "at "
+        },
+        {
+          "startMs": 33690,
+          "endMs": 33960,
+          "text": "least "
+        },
+        {
+          "startMs": 33960,
+          "endMs": 34210,
+          "text": "just "
+        },
+        {
+          "startMs": 34210,
+          "endMs": 34450,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "That when I talk to you oh Cupid walks right through",
+      "startMs": 34780,
+      "endMs": 39370,
+      "words": [
+        {
+          "startMs": 34780,
+          "endMs": 35050,
+          "text": "That "
+        },
+        {
+          "startMs": 35380,
+          "endMs": 35650,
+          "text": "when "
+        },
+        {
+          "startMs": 35780,
+          "endMs": 36050,
+          "text": "I "
+        },
+        {
+          "startMs": 36180,
+          "endMs": 36450,
+          "text": "talk "
+        },
+        {
+          "startMs": 36540,
+          "endMs": 36810,
+          "text": "to "
+        },
+        {
+          "startMs": 36940,
+          "endMs": 37210,
+          "text": "you "
+        },
+        {
+          "startMs": 37220,
+          "endMs": 37490,
+          "text": "oh "
+        },
+        {
+          "startMs": 37490,
+          "endMs": 38210,
+          "text": "Cupid "
+        },
+        {
+          "startMs": 38300,
+          "endMs": 38690,
+          "text": "walks "
+        },
+        {
+          "startMs": 38740,
+          "endMs": 39010,
+          "text": "right "
+        },
+        {
+          "startMs": 39100,
+          "endMs": 39370,
+          "text": "through"
+        }
+      ]
+    },
+    {
+      "text": "And shoots an arrow through my heart",
+      "startMs": 39380,
+      "endMs": 43690,
+      "words": [
+        {
+          "startMs": 39380,
+          "endMs": 39650,
+          "text": "And "
+        },
+        {
+          "startMs": 39650,
+          "endMs": 40120,
+          "text": "shoots "
+        },
+        {
+          "startMs": 40120,
+          "endMs": 40370,
+          "text": "an "
+        },
+        {
+          "startMs": 40540,
+          "endMs": 40890,
+          "text": "arrow "
+        },
+        {
+          "startMs": 41300,
+          "endMs": 41570,
+          "text": "through "
+        },
+        {
+          "startMs": 41580,
+          "endMs": 41850,
+          "text": "my "
+        },
+        {
+          "startMs": 41850,
+          "endMs": 43690,
+          "text": "heart"
+        }
+      ]
+    },
+    {
+      "text": "And I sound like a loon but don't you feel it too",
+      "startMs": 43700,
+      "endMs": 48130,
+      "words": [
+        {
+          "startMs": 43700,
+          "endMs": 43970,
+          "text": "And "
+        },
+        {
+          "startMs": 44020,
+          "endMs": 44290,
+          "text": "I "
+        },
+        {
+          "startMs": 44420,
+          "endMs": 44730,
+          "text": "sound "
+        },
+        {
+          "startMs": 44860,
+          "endMs": 45130,
+          "text": "like "
+        },
+        {
+          "startMs": 45260,
+          "endMs": 45530,
+          "text": "a "
+        },
+        {
+          "startMs": 45620,
+          "endMs": 45930,
+          "text": "loon "
+        },
+        {
+          "startMs": 45940,
+          "endMs": 46210,
+          "text": "but "
+        },
+        {
+          "startMs": 46210,
+          "endMs": 46570,
+          "text": "don't "
+        },
+        {
+          "startMs": 46620,
+          "endMs": 46890,
+          "text": "you "
+        },
+        {
+          "startMs": 47020,
+          "endMs": 47290,
+          "text": "feel "
+        },
+        {
+          "startMs": 47460,
+          "endMs": 47730,
+          "text": "it "
+        },
+        {
+          "startMs": 47820,
+          "endMs": 48130,
+          "text": "too"
+        }
+      ]
+    },
+    {
+      "text": "Confess I loved you from the start",
+      "startMs": 48130,
+      "endMs": 50770,
+      "words": [
+        {
+          "startMs": 48130,
+          "endMs": 48690,
+          "text": "Confess "
+        },
+        {
+          "startMs": 48780,
+          "endMs": 49050,
+          "text": "I "
+        },
+        {
+          "startMs": 49180,
+          "endMs": 49570,
+          "text": "loved "
+        },
+        {
+          "startMs": 49620,
+          "endMs": 49890,
+          "text": "you "
+        },
+        {
+          "startMs": 49980,
+          "endMs": 50250,
+          "text": "from "
+        },
+        {
+          "startMs": 50300,
+          "endMs": 50570,
+          "text": "the "
+        },
+        {
+          "startMs": 50570,
+          "endMs": 50770,
+          "text": "start"
+        }
+      ]
+    },
+    {
+      "text": "Run to me confess your love at let me say",
+      "startMs": 51100,
+      "endMs": 54370,
+      "words": [
+        {
+          "startMs": 51100,
+          "endMs": 51370,
+          "text": "Run "
+        },
+        {
+          "startMs": 51380,
+          "endMs": 51640,
+          "text": "to "
+        },
+        {
+          "startMs": 51640,
+          "endMs": 51890,
+          "text": "me "
+        },
+        {
+          "startMs": 51900,
+          "endMs": 52520,
+          "text": "confess "
+        },
+        {
+          "startMs": 52520,
+          "endMs": 52730,
+          "text": "your "
+        },
+        {
+          "startMs": 52740,
+          "endMs": 53010,
+          "text": "love "
+        },
+        {
+          "startMs": 53060,
+          "endMs": 53320,
+          "text": "at "
+        },
+        {
+          "startMs": 53320,
+          "endMs": 53570,
+          "text": "let "
+        },
+        {
+          "startMs": 53580,
+          "endMs": 53850,
+          "text": "me "
+        },
+        {
+          "startMs": 53860,
+          "endMs": 54370,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just say",
+      "startMs": 54380,
+      "endMs": 56490,
+      "words": [
+        {
+          "startMs": 54380,
+          "endMs": 54720,
+          "text": "Confess "
+        },
+        {
+          "startMs": 54720,
+          "endMs": 54930,
+          "text": "your "
+        },
+        {
+          "startMs": 55220,
+          "endMs": 55380,
+          "text": "love "
+        },
+        {
+          "startMs": 55380,
+          "endMs": 55530,
+          "text": "at "
+        },
+        {
+          "startMs": 55530,
+          "endMs": 55780,
+          "text": "least "
+        },
+        {
+          "startMs": 55780,
+          "endMs": 56010,
+          "text": "just "
+        },
+        {
+          "startMs": 56020,
+          "endMs": 56490,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your at let me say",
+      "startMs": 56500,
+      "endMs": 58530,
+      "words": [
+        {
+          "startMs": 56500,
+          "endMs": 56840,
+          "text": "Confess "
+        },
+        {
+          "startMs": 56840,
+          "endMs": 57050,
+          "text": "your "
+        },
+        {
+          "startMs": 57420,
+          "endMs": 57680,
+          "text": "at "
+        },
+        {
+          "startMs": 57680,
+          "endMs": 57930,
+          "text": "let "
+        },
+        {
+          "startMs": 57940,
+          "endMs": 58210,
+          "text": "me "
+        },
+        {
+          "startMs": 58220,
+          "endMs": 58530,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least at",
+      "startMs": 58540,
+      "endMs": 61810,
+      "words": [
+        {
+          "startMs": 58540,
+          "endMs": 59080,
+          "text": "Confess "
+        },
+        {
+          "startMs": 59080,
+          "endMs": 59280,
+          "text": "your "
+        },
+        {
+          "startMs": 59280,
+          "endMs": 59530,
+          "text": "love "
+        },
+        {
+          "startMs": 59580,
+          "endMs": 59850,
+          "text": "at "
+        },
+        {
+          "startMs": 59900,
+          "endMs": 61140,
+          "text": "least "
+        },
+        {
+          "startMs": 61140,
+          "endMs": 61810,
+          "text": "at"
+        }
+      ]
+    },
+    {
+      "text": "At let me say",
+      "startMs": 61820,
+      "endMs": 63090,
+      "words": [
+        {
+          "startMs": 61820,
+          "endMs": 62080,
+          "text": "At "
+        },
+        {
+          "startMs": 62080,
+          "endMs": 62320,
+          "text": "let "
+        },
+        {
+          "startMs": 62320,
+          "endMs": 62570,
+          "text": "me "
+        },
+        {
+          "startMs": 62580,
+          "endMs": 63090,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just say",
+      "startMs": 63100,
+      "endMs": 65370,
+      "words": [
+        {
+          "startMs": 63100,
+          "endMs": 64000,
+          "text": "Confess "
+        },
+        {
+          "startMs": 64000,
+          "endMs": 64100,
+          "text": "your "
+        },
+        {
+          "startMs": 64100,
+          "endMs": 64140,
+          "text": "love "
+        },
+        {
+          "startMs": 64140,
+          "endMs": 64290,
+          "text": "at "
+        },
+        {
+          "startMs": 64290,
+          "endMs": 64560,
+          "text": "least "
+        },
+        {
+          "startMs": 64560,
+          "endMs": 64770,
+          "text": "just "
+        },
+        {
+          "startMs": 64770,
+          "endMs": 65370,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at let me say",
+      "startMs": 65380,
+      "endMs": 67450,
+      "words": [
+        {
+          "startMs": 65380,
+          "endMs": 66180,
+          "text": "Confess "
+        },
+        {
+          "startMs": 66180,
+          "endMs": 66300,
+          "text": "your "
+        },
+        {
+          "startMs": 66300,
+          "endMs": 66420,
+          "text": "love "
+        },
+        {
+          "startMs": 66420,
+          "endMs": 66540,
+          "text": "at "
+        },
+        {
+          "startMs": 66540,
+          "endMs": 66680,
+          "text": "let "
+        },
+        {
+          "startMs": 66680,
+          "endMs": 66930,
+          "text": "me "
+        },
+        {
+          "startMs": 66940,
+          "endMs": 67450,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just say",
+      "startMs": 67460,
+      "endMs": 69330,
+      "words": [
+        {
+          "startMs": 67460,
+          "endMs": 67970,
+          "text": "Confess "
+        },
+        {
+          "startMs": 68300,
+          "endMs": 68460,
+          "text": "your "
+        },
+        {
+          "startMs": 68460,
+          "endMs": 68520,
+          "text": "love "
+        },
+        {
+          "startMs": 68520,
+          "endMs": 68670,
+          "text": "at "
+        },
+        {
+          "startMs": 68670,
+          "endMs": 68900,
+          "text": "least "
+        },
+        {
+          "startMs": 68900,
+          "endMs": 69130,
+          "text": "just "
+        },
+        {
+          "startMs": 69130,
+          "endMs": 69330,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at let me say",
+      "startMs": 69420,
+      "endMs": 71570,
+      "words": [
+        {
+          "startMs": 69420,
+          "endMs": 69980,
+          "text": "Confess "
+        },
+        {
+          "startMs": 69980,
+          "endMs": 70200,
+          "text": "your "
+        },
+        {
+          "startMs": 70200,
+          "endMs": 70450,
+          "text": "love "
+        },
+        {
+          "startMs": 70500,
+          "endMs": 70770,
+          "text": "at "
+        },
+        {
+          "startMs": 70780,
+          "endMs": 71040,
+          "text": "let "
+        },
+        {
+          "startMs": 71040,
+          "endMs": 71290,
+          "text": "me "
+        },
+        {
+          "startMs": 71290,
+          "endMs": 71570,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just say",
+      "startMs": 71580,
+      "endMs": 73970,
+      "words": [
+        {
+          "startMs": 71580,
+          "endMs": 72160,
+          "text": "Confess "
+        },
+        {
+          "startMs": 72160,
+          "endMs": 72370,
+          "text": "your "
+        },
+        {
+          "startMs": 72380,
+          "endMs": 72650,
+          "text": "love "
+        },
+        {
+          "startMs": 72700,
+          "endMs": 72970,
+          "text": "at "
+        },
+        {
+          "startMs": 72970,
+          "endMs": 73220,
+          "text": "least "
+        },
+        {
+          "startMs": 73220,
+          "endMs": 73450,
+          "text": "just "
+        },
+        {
+          "startMs": 73460,
+          "endMs": 73970,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at let me say",
+      "startMs": 73980,
+      "endMs": 75970,
+      "words": [
+        {
+          "startMs": 73980,
+          "endMs": 74360,
+          "text": "Confess "
+        },
+        {
+          "startMs": 74360,
+          "endMs": 74570,
+          "text": "your "
+        },
+        {
+          "startMs": 74860,
+          "endMs": 75120,
+          "text": "love "
+        },
+        {
+          "startMs": 75120,
+          "endMs": 75260,
+          "text": "at "
+        },
+        {
+          "startMs": 75260,
+          "endMs": 75400,
+          "text": "let "
+        },
+        {
+          "startMs": 75400,
+          "endMs": 75650,
+          "text": "me "
+        },
+        {
+          "startMs": 75650,
+          "endMs": 75970,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "text": "Confess your love at least just say",
+      "startMs": 75980,
+      "endMs": 78620,
+      "words": [
+        {
+          "startMs": 75980,
+          "endMs": 76520,
+          "text": "Confess "
+        },
+        {
+          "startMs": 76520,
+          "endMs": 76730,
+          "text": "your "
+        },
+        {
+          "startMs": 76740,
+          "endMs": 77010,
+          "text": "love "
+        },
+        {
+          "startMs": 77060,
+          "endMs": 77330,
+          "text": "at "
+        },
+        {
+          "startMs": 77330,
+          "endMs": 77600,
+          "text": "least "
+        },
+        {
+          "startMs": 77600,
+          "endMs": 77840,
+          "text": "just "
+        },
+        {
+          "startMs": 77840,
+          "endMs": 78620,
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "startMs": 78620,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：小歪",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：小歪",
+          "startMs": 78620,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

@@ -1,0 +1,1309 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 25500,
+      "text": "作曲：Fariz Rizki",
+      "words": [
+        {
+          "text": "作曲：Fariz Rizki",
+          "startMs": 0,
+          "endMs": 25500
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 25500,
+      "endMs": 51000,
+      "text": "作词：Trent K Mondragon,Jonathan Castanon",
+      "words": [
+        {
+          "text": "作词：Trent K Mondragon,Jonathan Castanon",
+          "startMs": 25500,
+          "endMs": 51000
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "I'm on fire I need a rumor",
+      "startMs": 51000,
+      "endMs": 54280,
+      "words": [
+        {
+          "startMs": 51000,
+          "endMs": 51280,
+          "text": "I'm "
+        },
+        {
+          "startMs": 51280,
+          "endMs": 51320,
+          "text": "on "
+        },
+        {
+          "startMs": 51320,
+          "endMs": 52120,
+          "text": "fire "
+        },
+        {
+          "startMs": 52480,
+          "endMs": 52840,
+          "text": "I "
+        },
+        {
+          "startMs": 52840,
+          "endMs": 53040,
+          "text": "need "
+        },
+        {
+          "startMs": 53040,
+          "endMs": 53200,
+          "text": "a "
+        },
+        {
+          "startMs": 53480,
+          "endMs": 54280,
+          "text": "rumor"
+        }
+      ]
+    },
+    {
+      "text": "Yeah it's cold shooter",
+      "startMs": 54280,
+      "endMs": 56100,
+      "words": [
+        {
+          "startMs": 54280,
+          "endMs": 54480,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 54480,
+          "endMs": 54640,
+          "text": "it's "
+        },
+        {
+          "startMs": 54640,
+          "endMs": 54920,
+          "text": "cold "
+        },
+        {
+          "startMs": 55040,
+          "endMs": 56100,
+          "text": "shooter"
+        }
+      ]
+    },
+    {
+      "text": "I drive a veil of desire",
+      "startMs": 56160,
+      "endMs": 57920,
+      "words": [
+        {
+          "startMs": 56160,
+          "endMs": 56480,
+          "text": "I "
+        },
+        {
+          "startMs": 56520,
+          "endMs": 56680,
+          "text": "drive "
+        },
+        {
+          "startMs": 56680,
+          "endMs": 56920,
+          "text": "a "
+        },
+        {
+          "startMs": 56920,
+          "endMs": 57120,
+          "text": "veil "
+        },
+        {
+          "startMs": 57120,
+          "endMs": 57280,
+          "text": "of "
+        },
+        {
+          "startMs": 57280,
+          "endMs": 57920,
+          "text": "desire"
+        }
+      ]
+    },
+    {
+      "text": "I just take all of the high",
+      "startMs": 57920,
+      "endMs": 59760,
+      "words": [
+        {
+          "startMs": 57920,
+          "endMs": 58200,
+          "text": "I "
+        },
+        {
+          "startMs": 58200,
+          "endMs": 58440,
+          "text": "just "
+        },
+        {
+          "startMs": 58440,
+          "endMs": 58720,
+          "text": "take "
+        },
+        {
+          "startMs": 58720,
+          "endMs": 58960,
+          "text": "all "
+        },
+        {
+          "startMs": 58960,
+          "endMs": 59160,
+          "text": "of "
+        },
+        {
+          "startMs": 59160,
+          "endMs": 59400,
+          "text": "the "
+        },
+        {
+          "startMs": 59400,
+          "endMs": 59760,
+          "text": "high"
+        }
+      ]
+    },
+    {
+      "text": "Rip off your skull and your tires",
+      "startMs": 59760,
+      "endMs": 61600,
+      "words": [
+        {
+          "startMs": 59760,
+          "endMs": 60080,
+          "text": "Rip "
+        },
+        {
+          "startMs": 60080,
+          "endMs": 60200,
+          "text": "off "
+        },
+        {
+          "startMs": 60200,
+          "endMs": 60440,
+          "text": "your "
+        },
+        {
+          "startMs": 60560,
+          "endMs": 60760,
+          "text": "skull "
+        },
+        {
+          "startMs": 60760,
+          "endMs": 60960,
+          "text": "and "
+        },
+        {
+          "startMs": 60960,
+          "endMs": 61200,
+          "text": "your "
+        },
+        {
+          "startMs": 61200,
+          "endMs": 61600,
+          "text": "tires"
+        }
+      ]
+    },
+    {
+      "text": "I want your free will and everything in your fiber",
+      "startMs": 61600,
+      "endMs": 65740,
+      "words": [
+        {
+          "startMs": 61600,
+          "endMs": 61840,
+          "text": "I "
+        },
+        {
+          "startMs": 61840,
+          "endMs": 62080,
+          "text": "want "
+        },
+        {
+          "startMs": 62080,
+          "endMs": 62360,
+          "text": "your "
+        },
+        {
+          "startMs": 62360,
+          "endMs": 62800,
+          "text": "free "
+        },
+        {
+          "startMs": 62840,
+          "endMs": 62880,
+          "text": "will "
+        },
+        {
+          "startMs": 63360,
+          "endMs": 63600,
+          "text": "and "
+        },
+        {
+          "startMs": 63920,
+          "endMs": 64320,
+          "text": "everything "
+        },
+        {
+          "startMs": 64320,
+          "endMs": 64520,
+          "text": "in "
+        },
+        {
+          "startMs": 64520,
+          "endMs": 64760,
+          "text": "your "
+        },
+        {
+          "startMs": 64760,
+          "endMs": 65740,
+          "text": "fiber"
+        }
+      ]
+    },
+    {
+      "text": "My blood my bubble gum",
+      "startMs": 67600,
+      "endMs": 69160,
+      "words": [
+        {
+          "startMs": 67600,
+          "endMs": 67760,
+          "text": "My "
+        },
+        {
+          "startMs": 67800,
+          "endMs": 67960,
+          "text": "blood "
+        },
+        {
+          "startMs": 67960,
+          "endMs": 68240,
+          "text": "my "
+        },
+        {
+          "startMs": 68280,
+          "endMs": 68680,
+          "text": "bubble "
+        },
+        {
+          "startMs": 68680,
+          "endMs": 69160,
+          "text": "gum"
+        }
+      ]
+    },
+    {
+      "text": "I feel it in my tongue",
+      "startMs": 69160,
+      "endMs": 71000,
+      "words": [
+        {
+          "startMs": 69160,
+          "endMs": 69560,
+          "text": "I "
+        },
+        {
+          "startMs": 69560,
+          "endMs": 69840,
+          "text": "feel "
+        },
+        {
+          "startMs": 69840,
+          "endMs": 70080,
+          "text": "it "
+        },
+        {
+          "startMs": 70080,
+          "endMs": 70160,
+          "text": "in "
+        },
+        {
+          "startMs": 70160,
+          "endMs": 70480,
+          "text": "my "
+        },
+        {
+          "startMs": 70480,
+          "endMs": 71000,
+          "text": "tongue"
+        }
+      ]
+    },
+    {
+      "text": "Think I crash it that's my gun",
+      "startMs": 71000,
+      "endMs": 72720,
+      "words": [
+        {
+          "startMs": 71000,
+          "endMs": 71040,
+          "text": "Think "
+        },
+        {
+          "startMs": 71040,
+          "endMs": 71080,
+          "text": "I "
+        },
+        {
+          "startMs": 71480,
+          "endMs": 71520,
+          "text": "crash "
+        },
+        {
+          "startMs": 71640,
+          "endMs": 71680,
+          "text": "it "
+        },
+        {
+          "startMs": 71680,
+          "endMs": 72080,
+          "text": "that's "
+        },
+        {
+          "startMs": 72080,
+          "endMs": 72320,
+          "text": "my "
+        },
+        {
+          "startMs": 72320,
+          "endMs": 72720,
+          "text": "gun"
+        }
+      ]
+    },
+    {
+      "text": "Am I am I in love or am I off the **",
+      "startMs": 72720,
+      "endMs": 76200,
+      "words": [
+        {
+          "startMs": 72720,
+          "endMs": 73040,
+          "text": "Am "
+        },
+        {
+          "startMs": 73040,
+          "endMs": 73160,
+          "text": "I "
+        },
+        {
+          "startMs": 73160,
+          "endMs": 73480,
+          "text": "am "
+        },
+        {
+          "startMs": 73480,
+          "endMs": 73640,
+          "text": "I "
+        },
+        {
+          "startMs": 73880,
+          "endMs": 73920,
+          "text": "in "
+        },
+        {
+          "startMs": 73920,
+          "endMs": 74360,
+          "text": "love "
+        },
+        {
+          "startMs": 74440,
+          "endMs": 74520,
+          "text": "or "
+        },
+        {
+          "startMs": 74520,
+          "endMs": 74840,
+          "text": "am "
+        },
+        {
+          "startMs": 74840,
+          "endMs": 75080,
+          "text": "I "
+        },
+        {
+          "startMs": 75080,
+          "endMs": 75400,
+          "text": "off "
+        },
+        {
+          "startMs": 75440,
+          "endMs": 75760,
+          "text": "the "
+        },
+        {
+          "startMs": 75760,
+          "endMs": 76200,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Your girl said ** like a mug",
+      "startMs": 76200,
+      "endMs": 77920,
+      "words": [
+        {
+          "startMs": 76200,
+          "endMs": 76320,
+          "text": "Your "
+        },
+        {
+          "startMs": 76400,
+          "endMs": 76520,
+          "text": "girl "
+        },
+        {
+          "startMs": 76680,
+          "endMs": 76800,
+          "text": "said "
+        },
+        {
+          "startMs": 76880,
+          "endMs": 77120,
+          "text": "** "
+        },
+        {
+          "startMs": 77120,
+          "endMs": 77360,
+          "text": "like "
+        },
+        {
+          "startMs": 77360,
+          "endMs": 77600,
+          "text": "a "
+        },
+        {
+          "startMs": 77600,
+          "endMs": 77920,
+          "text": "mug"
+        }
+      ]
+    },
+    {
+      "text": "She want kisses over blunts",
+      "startMs": 77920,
+      "endMs": 80120,
+      "words": [
+        {
+          "startMs": 77920,
+          "endMs": 78240,
+          "text": "She "
+        },
+        {
+          "startMs": 78240,
+          "endMs": 78440,
+          "text": "want "
+        },
+        {
+          "startMs": 78440,
+          "endMs": 78960,
+          "text": "kisses "
+        },
+        {
+          "startMs": 78960,
+          "endMs": 79320,
+          "text": "over "
+        },
+        {
+          "startMs": 79400,
+          "endMs": 80120,
+          "text": "blunts"
+        }
+      ]
+    },
+    {
+      "text": "Rip the chains to your face",
+      "startMs": 80120,
+      "endMs": 81960,
+      "words": [
+        {
+          "startMs": 80120,
+          "endMs": 80160,
+          "text": "Rip "
+        },
+        {
+          "startMs": 80280,
+          "endMs": 80440,
+          "text": "the "
+        },
+        {
+          "startMs": 80520,
+          "endMs": 80760,
+          "text": "chains "
+        },
+        {
+          "startMs": 80760,
+          "endMs": 80960,
+          "text": "to "
+        },
+        {
+          "startMs": 80960,
+          "endMs": 81160,
+          "text": "your "
+        },
+        {
+          "startMs": 81160,
+          "endMs": 81960,
+          "text": "face"
+        }
+      ]
+    },
+    {
+      "text": "Bloodshots flow like a blade",
+      "startMs": 81960,
+      "endMs": 83680,
+      "words": [
+        {
+          "startMs": 81960,
+          "endMs": 82360,
+          "text": "Bloodshots "
+        },
+        {
+          "startMs": 82360,
+          "endMs": 82520,
+          "text": "flow "
+        },
+        {
+          "startMs": 82520,
+          "endMs": 82840,
+          "text": "like "
+        },
+        {
+          "startMs": 82840,
+          "endMs": 82960,
+          "text": "a "
+        },
+        {
+          "startMs": 83080,
+          "endMs": 83680,
+          "text": "blade"
+        }
+      ]
+    },
+    {
+      "text": "Swear they can't leave me race",
+      "startMs": 83680,
+      "endMs": 85400,
+      "words": [
+        {
+          "startMs": 83680,
+          "endMs": 83920,
+          "text": "Swear "
+        },
+        {
+          "startMs": 83920,
+          "endMs": 84160,
+          "text": "they "
+        },
+        {
+          "startMs": 84160,
+          "endMs": 84400,
+          "text": "can't "
+        },
+        {
+          "startMs": 84440,
+          "endMs": 84520,
+          "text": "leave "
+        },
+        {
+          "startMs": 84520,
+          "endMs": 84840,
+          "text": "me "
+        },
+        {
+          "startMs": 84840,
+          "endMs": 85400,
+          "text": "race"
+        }
+      ]
+    },
+    {
+      "text": "Suicide's a mistake",
+      "startMs": 85400,
+      "endMs": 87080,
+      "words": [
+        {
+          "startMs": 85400,
+          "endMs": 86280,
+          "text": "Suicide's "
+        },
+        {
+          "startMs": 86280,
+          "endMs": 86320,
+          "text": "a "
+        },
+        {
+          "startMs": 86360,
+          "endMs": 87080,
+          "text": "mistake"
+        }
+      ]
+    },
+    {
+      "text": "Just numbers chill on the race",
+      "startMs": 87080,
+      "endMs": 89160,
+      "words": [
+        {
+          "startMs": 87080,
+          "endMs": 87200,
+          "text": "Just "
+        },
+        {
+          "startMs": 87400,
+          "endMs": 87760,
+          "text": "numbers "
+        },
+        {
+          "startMs": 87880,
+          "endMs": 87960,
+          "text": "chill "
+        },
+        {
+          "startMs": 88080,
+          "endMs": 88200,
+          "text": "on "
+        },
+        {
+          "startMs": 88200,
+          "endMs": 88520,
+          "text": "the "
+        },
+        {
+          "startMs": 88520,
+          "endMs": 89160,
+          "text": "race"
+        }
+      ]
+    },
+    {
+      "text": "Push you off the edge",
+      "startMs": 89160,
+      "endMs": 91100,
+      "words": [
+        {
+          "startMs": 89160,
+          "endMs": 89440,
+          "text": "Push "
+        },
+        {
+          "startMs": 89440,
+          "endMs": 89760,
+          "text": "you "
+        },
+        {
+          "startMs": 89760,
+          "endMs": 90040,
+          "text": "off "
+        },
+        {
+          "startMs": 90040,
+          "endMs": 90360,
+          "text": "the "
+        },
+        {
+          "startMs": 90360,
+          "endMs": 91100,
+          "text": "edge"
+        }
+      ]
+    },
+    {
+      "text": "Don't get lost yeah",
+      "startMs": 94600,
+      "endMs": 96080,
+      "words": [
+        {
+          "startMs": 94600,
+          "endMs": 94840,
+          "text": "Don't "
+        },
+        {
+          "startMs": 94840,
+          "endMs": 95080,
+          "text": "get "
+        },
+        {
+          "startMs": 95080,
+          "endMs": 95440,
+          "text": "lost "
+        },
+        {
+          "startMs": 95440,
+          "endMs": 96080,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "You know the cost yeah",
+      "startMs": 96080,
+      "endMs": 97920,
+      "words": [
+        {
+          "startMs": 96080,
+          "endMs": 96440,
+          "text": "You "
+        },
+        {
+          "startMs": 96440,
+          "endMs": 96680,
+          "text": "know "
+        },
+        {
+          "startMs": 96680,
+          "endMs": 96880,
+          "text": "the "
+        },
+        {
+          "startMs": 96880,
+          "endMs": 97320,
+          "text": "cost "
+        },
+        {
+          "startMs": 97320,
+          "endMs": 97920,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "I hold my cross yeah",
+      "startMs": 97920,
+      "endMs": 99680,
+      "words": [
+        {
+          "startMs": 97920,
+          "endMs": 98240,
+          "text": "I "
+        },
+        {
+          "startMs": 98240,
+          "endMs": 98480,
+          "text": "hold "
+        },
+        {
+          "startMs": 98480,
+          "endMs": 98640,
+          "text": "my "
+        },
+        {
+          "startMs": 98720,
+          "endMs": 99120,
+          "text": "cross "
+        },
+        {
+          "startMs": 99120,
+          "endMs": 99680,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "I'm such a lost yeah",
+      "startMs": 99680,
+      "endMs": 101440,
+      "words": [
+        {
+          "startMs": 99680,
+          "endMs": 100040,
+          "text": "I'm "
+        },
+        {
+          "startMs": 100040,
+          "endMs": 100240,
+          "text": "such "
+        },
+        {
+          "startMs": 100240,
+          "endMs": 100520,
+          "text": "a "
+        },
+        {
+          "startMs": 100520,
+          "endMs": 100880,
+          "text": "lost "
+        },
+        {
+          "startMs": 100880,
+          "endMs": 101440,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "Just cut me off yeah",
+      "startMs": 101440,
+      "endMs": 103280,
+      "words": [
+        {
+          "startMs": 101440,
+          "endMs": 101840,
+          "text": "Just "
+        },
+        {
+          "startMs": 101840,
+          "endMs": 102080,
+          "text": "cut "
+        },
+        {
+          "startMs": 102080,
+          "endMs": 102320,
+          "text": "me "
+        },
+        {
+          "startMs": 102320,
+          "endMs": 102720,
+          "text": "off "
+        },
+        {
+          "startMs": 102720,
+          "endMs": 103280,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "I've had enough yeah",
+      "startMs": 103280,
+      "endMs": 105160,
+      "words": [
+        {
+          "startMs": 103280,
+          "endMs": 103680,
+          "text": "I've "
+        },
+        {
+          "startMs": 103680,
+          "endMs": 104040,
+          "text": "had "
+        },
+        {
+          "startMs": 104040,
+          "endMs": 104560,
+          "text": "enough "
+        },
+        {
+          "startMs": 104560,
+          "endMs": 105160,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "I'm outta luck yeah",
+      "startMs": 105160,
+      "endMs": 106960,
+      "words": [
+        {
+          "startMs": 105160,
+          "endMs": 105480,
+          "text": "I'm "
+        },
+        {
+          "startMs": 105720,
+          "endMs": 105880,
+          "text": "outta "
+        },
+        {
+          "startMs": 105880,
+          "endMs": 106320,
+          "text": "luck "
+        },
+        {
+          "startMs": 106320,
+          "endMs": 106960,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "I wanna run yeah",
+      "startMs": 106960,
+      "endMs": 108600,
+      "words": [
+        {
+          "startMs": 106960,
+          "endMs": 107160,
+          "text": "I "
+        },
+        {
+          "startMs": 107680,
+          "endMs": 107800,
+          "text": "wanna "
+        },
+        {
+          "startMs": 107800,
+          "endMs": 108080,
+          "text": "run "
+        },
+        {
+          "startMs": 108120,
+          "endMs": 108600,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "Time is fading",
+      "startMs": 108600,
+      "endMs": 111820,
+      "words": [
+        {
+          "startMs": 108600,
+          "endMs": 109160,
+          "text": "Time "
+        },
+        {
+          "startMs": 109920,
+          "endMs": 110520,
+          "text": "is "
+        },
+        {
+          "startMs": 110520,
+          "endMs": 111820,
+          "text": "fading"
+        }
+      ]
+    },
+    {
+      "text": "There is no escape",
+      "startMs": 113480,
+      "endMs": 116740,
+      "words": [
+        {
+          "startMs": 113480,
+          "endMs": 114080,
+          "text": "There "
+        },
+        {
+          "startMs": 114080,
+          "endMs": 114560,
+          "text": "is "
+        },
+        {
+          "startMs": 114560,
+          "endMs": 115040,
+          "text": "no "
+        },
+        {
+          "startMs": 115480,
+          "endMs": 116740,
+          "text": "escape"
+        }
+      ]
+    },
+    {
+      "text": "I'll run I'll run I'll run",
+      "startMs": 117080,
+      "endMs": 121920,
+      "words": [
+        {
+          "startMs": 117080,
+          "endMs": 117840,
+          "text": "I'll "
+        },
+        {
+          "startMs": 117840,
+          "endMs": 118280,
+          "text": "run "
+        },
+        {
+          "startMs": 118600,
+          "endMs": 119640,
+          "text": "I'll "
+        },
+        {
+          "startMs": 120920,
+          "endMs": 120960,
+          "text": "run "
+        },
+        {
+          "startMs": 121040,
+          "endMs": 121320,
+          "text": "I'll "
+        },
+        {
+          "startMs": 121520,
+          "endMs": 121920,
+          "text": "run"
+        }
+      ]
+    },
+    {
+      "text": "I'll run",
+      "startMs": 121920,
+      "endMs": 123340,
+      "words": [
+        {
+          "startMs": 121920,
+          "endMs": 122400,
+          "text": "I'll "
+        },
+        {
+          "startMs": 122400,
+          "endMs": 123340,
+          "text": "run"
+        }
+      ]
+    },
+    {
+      "text": "I'll run I'll run",
+      "startMs": 124400,
+      "endMs": 129460,
+      "words": [
+        {
+          "startMs": 124400,
+          "endMs": 125120,
+          "text": "I'll "
+        },
+        {
+          "startMs": 125120,
+          "endMs": 125440,
+          "text": "run "
+        },
+        {
+          "startMs": 125480,
+          "endMs": 128720,
+          "text": "I'll "
+        },
+        {
+          "startMs": 128880,
+          "endMs": 129460,
+          "text": "run"
+        }
+      ]
+    },
+    {
+      "text": "Feel the tension that lies beneath",
+      "startMs": 131760,
+      "endMs": 134440,
+      "words": [
+        {
+          "startMs": 131760,
+          "endMs": 132080,
+          "text": "Feel "
+        },
+        {
+          "startMs": 132080,
+          "endMs": 132320,
+          "text": "the "
+        },
+        {
+          "startMs": 132320,
+          "endMs": 132760,
+          "text": "tension "
+        },
+        {
+          "startMs": 132760,
+          "endMs": 133000,
+          "text": "that "
+        },
+        {
+          "startMs": 133000,
+          "endMs": 133400,
+          "text": "lies "
+        },
+        {
+          "startMs": 133400,
+          "endMs": 134440,
+          "text": "beneath"
+        }
+      ]
+    },
+    {
+      "text": "Hold your tongue don't cry just listen to me",
+      "startMs": 134440,
+      "endMs": 137920,
+      "words": [
+        {
+          "startMs": 134440,
+          "endMs": 134800,
+          "text": "Hold "
+        },
+        {
+          "startMs": 134800,
+          "endMs": 135040,
+          "text": "your "
+        },
+        {
+          "startMs": 135040,
+          "endMs": 135400,
+          "text": "tongue "
+        },
+        {
+          "startMs": 135440,
+          "endMs": 135960,
+          "text": "don't "
+        },
+        {
+          "startMs": 135960,
+          "endMs": 136360,
+          "text": "cry "
+        },
+        {
+          "startMs": 136360,
+          "endMs": 136640,
+          "text": "just "
+        },
+        {
+          "startMs": 136640,
+          "endMs": 137080,
+          "text": "listen "
+        },
+        {
+          "startMs": 137080,
+          "endMs": 137240,
+          "text": "to "
+        },
+        {
+          "startMs": 137240,
+          "endMs": 137920,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "You know my touch and your mind is so bittersweet",
+      "startMs": 137920,
+      "endMs": 141560,
+      "words": [
+        {
+          "startMs": 137920,
+          "endMs": 138240,
+          "text": "You "
+        },
+        {
+          "startMs": 138240,
+          "endMs": 138480,
+          "text": "know "
+        },
+        {
+          "startMs": 138480,
+          "endMs": 138640,
+          "text": "my "
+        },
+        {
+          "startMs": 138720,
+          "endMs": 139120,
+          "text": "touch "
+        },
+        {
+          "startMs": 139120,
+          "endMs": 139360,
+          "text": "and "
+        },
+        {
+          "startMs": 139360,
+          "endMs": 139600,
+          "text": "your "
+        },
+        {
+          "startMs": 139600,
+          "endMs": 139800,
+          "text": "mind "
+        },
+        {
+          "startMs": 139800,
+          "endMs": 140040,
+          "text": "is "
+        },
+        {
+          "startMs": 140040,
+          "endMs": 140280,
+          "text": "so "
+        },
+        {
+          "startMs": 140280,
+          "endMs": 141560,
+          "text": "bittersweet"
+        }
+      ]
+    },
+    {
+      "text": "Your hips don't lie come inside and follow my lead",
+      "startMs": 141560,
+      "endMs": 145060,
+      "words": [
+        {
+          "startMs": 141560,
+          "endMs": 141840,
+          "text": "Your "
+        },
+        {
+          "startMs": 141840,
+          "endMs": 142120,
+          "text": "hips "
+        },
+        {
+          "startMs": 142120,
+          "endMs": 142360,
+          "text": "don't "
+        },
+        {
+          "startMs": 142400,
+          "endMs": 142600,
+          "text": "lie "
+        },
+        {
+          "startMs": 142720,
+          "endMs": 142960,
+          "text": "come "
+        },
+        {
+          "startMs": 142960,
+          "endMs": 143600,
+          "text": "inside "
+        },
+        {
+          "startMs": 143640,
+          "endMs": 143880,
+          "text": "and "
+        },
+        {
+          "startMs": 143920,
+          "endMs": 144360,
+          "text": "follow "
+        },
+        {
+          "startMs": 144360,
+          "endMs": 144520,
+          "text": "my "
+        },
+        {
+          "startMs": 144520,
+          "endMs": 145060,
+          "text": "lead"
+        }
+      ]
+    },
+    {
+      "startMs": 145060,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：由也.",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：由也.",
+          "startMs": 145060,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 8900,
+      "text": "作曲：John Khell",
+      "words": [
+        {
+          "text": "作曲：John Khell",
+          "startMs": 0,
+          "endMs": 8900
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 8900,
+      "endMs": 17800,
+      "text": "作词：John Khell",
+      "words": [
+        {
+          "text": "作词：John Khell",
+          "startMs": 8900,
+          "endMs": 17800
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "I'm in love",
+      "startMs": 17800,
+      "endMs": 19220,
+      "words": [
+        {
+          "startMs": 17800,
+          "endMs": 18280,
+          "text": "I'm "
+        },
+        {
+          "startMs": 18400,
+          "endMs": 18440,
+          "text": "in "
+        },
+        {
+          "startMs": 18480,
+          "endMs": 19220,
+          "text": "love"
+        }
+      ]
+    },
+    {
+      "text": "How past lives couldn't ever come between us",
+      "startMs": 25800,
+      "endMs": 29960,
+      "words": [
+        {
+          "startMs": 25800,
+          "endMs": 26200,
+          "text": "How "
+        },
+        {
+          "startMs": 26320,
+          "endMs": 26920,
+          "text": "past "
+        },
+        {
+          "startMs": 27000,
+          "endMs": 27440,
+          "text": "lives "
+        },
+        {
+          "startMs": 27520,
+          "endMs": 27880,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 27880,
+          "endMs": 28280,
+          "text": "ever "
+        },
+        {
+          "startMs": 28280,
+          "endMs": 28520,
+          "text": "come "
+        },
+        {
+          "startMs": 28520,
+          "endMs": 29200,
+          "text": "between "
+        },
+        {
+          "startMs": 29200,
+          "endMs": 29960,
+          "text": "us"
+        }
+      ]
+    },
+    {
+      "text": "Sometimes the dreamers finally wake up",
+      "startMs": 29960,
+      "endMs": 33520,
+      "words": [
+        {
+          "startMs": 29960,
+          "endMs": 31040,
+          "text": "Sometimes "
+        },
+        {
+          "startMs": 31040,
+          "endMs": 31200,
+          "text": "the "
+        },
+        {
+          "startMs": 31320,
+          "endMs": 31760,
+          "text": "dreamers "
+        },
+        {
+          "startMs": 31760,
+          "endMs": 32240,
+          "text": "finally "
+        },
+        {
+          "startMs": 32240,
+          "endMs": 32680,
+          "text": "wake "
+        },
+        {
+          "startMs": 32680,
+          "endMs": 33520,
+          "text": "up"
+        }
+      ]
+    },
+    {
+      "text": "Don't wake me",
+      "startMs": 33520,
+      "endMs": 35000,
+      "words": [
+        {
+          "startMs": 33520,
+          "endMs": 34120,
+          "text": "Don't "
+        },
+        {
+          "startMs": 34120,
+          "endMs": 34520,
+          "text": "wake "
+        },
+        {
+          "startMs": 34520,
+          "endMs": 35000,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "I'm not dreaming",
+      "startMs": 35000,
+      "endMs": 37360,
+      "words": [
+        {
+          "startMs": 35000,
+          "endMs": 35480,
+          "text": "I'm "
+        },
+        {
+          "startMs": 35480,
+          "endMs": 35840,
+          "text": "not "
+        },
+        {
+          "startMs": 35960,
+          "endMs": 37360,
+          "text": "dreaming"
+        }
+      ]
+    },
+    {
+      "text": "Don't wake me",
+      "startMs": 37360,
+      "endMs": 38680,
+      "words": [
+        {
+          "startMs": 37360,
+          "endMs": 37880,
+          "text": "Don't "
+        },
+        {
+          "startMs": 37920,
+          "endMs": 38000,
+          "text": "wake "
+        },
+        {
+          "startMs": 38080,
+          "endMs": 38680,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "I'm not dreaming",
+      "startMs": 38680,
+      "endMs": 40860,
+      "words": [
+        {
+          "startMs": 38680,
+          "endMs": 39160,
+          "text": "I'm "
+        },
+        {
+          "startMs": 39160,
+          "endMs": 39560,
+          "text": "not "
+        },
+        {
+          "startMs": 39680,
+          "endMs": 40860,
+          "text": "dreaming"
+        }
+      ]
+    },
+    {
+      "text": "Du du du du du du du du",
+      "startMs": 51920,
+      "endMs": 54420,
+      "words": [
+        {
+          "startMs": 51920,
+          "endMs": 51960,
+          "text": "Du "
+        },
+        {
+          "startMs": 51960,
+          "endMs": 52000,
+          "text": "du "
+        },
+        {
+          "startMs": 52000,
+          "endMs": 52040,
+          "text": "du "
+        },
+        {
+          "startMs": 52040,
+          "endMs": 52080,
+          "text": "du "
+        },
+        {
+          "startMs": 52080,
+          "endMs": 52120,
+          "text": "du "
+        },
+        {
+          "startMs": 53760,
+          "endMs": 53800,
+          "text": "du "
+        },
+        {
+          "startMs": 53800,
+          "endMs": 53840,
+          "text": "du "
+        },
+        {
+          "startMs": 53880,
+          "endMs": 54420,
+          "text": "du"
+        }
+      ]
+    },
+    {
+      "text": "All the space couldn't ever come between us",
+      "startMs": 55240,
+      "endMs": 59280,
+      "words": [
+        {
+          "startMs": 55240,
+          "endMs": 55280,
+          "text": "All "
+        },
+        {
+          "startMs": 55760,
+          "endMs": 56040,
+          "text": "the "
+        },
+        {
+          "startMs": 56440,
+          "endMs": 56480,
+          "text": "space "
+        },
+        {
+          "startMs": 56840,
+          "endMs": 57200,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 57200,
+          "endMs": 57640,
+          "text": "ever "
+        },
+        {
+          "startMs": 57640,
+          "endMs": 57840,
+          "text": "come "
+        },
+        {
+          "startMs": 57840,
+          "endMs": 58520,
+          "text": "between "
+        },
+        {
+          "startMs": 58520,
+          "endMs": 59280,
+          "text": "us"
+        }
+      ]
+    },
+    {
+      "text": "Sometimes the dreamers finally wake up",
+      "startMs": 59280,
+      "endMs": 63000,
+      "words": [
+        {
+          "startMs": 59280,
+          "endMs": 60440,
+          "text": "Sometimes "
+        },
+        {
+          "startMs": 60520,
+          "endMs": 60760,
+          "text": "the "
+        },
+        {
+          "startMs": 60880,
+          "endMs": 61320,
+          "text": "dreamers "
+        },
+        {
+          "startMs": 61320,
+          "endMs": 61800,
+          "text": "finally "
+        },
+        {
+          "startMs": 61800,
+          "endMs": 62240,
+          "text": "wake "
+        },
+        {
+          "startMs": 62240,
+          "endMs": 63000,
+          "text": "up"
+        }
+      ]
+    },
+    {
+      "text": "Don't wake me",
+      "startMs": 63000,
+      "endMs": 64600,
+      "words": [
+        {
+          "startMs": 63000,
+          "endMs": 63680,
+          "text": "Don't "
+        },
+        {
+          "startMs": 63680,
+          "endMs": 63960,
+          "text": "wake "
+        },
+        {
+          "startMs": 64000,
+          "endMs": 64600,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "I'm not dreaming",
+      "startMs": 64600,
+      "endMs": 66620,
+      "words": [
+        {
+          "startMs": 64600,
+          "endMs": 65040,
+          "text": "I'm "
+        },
+        {
+          "startMs": 65040,
+          "endMs": 65280,
+          "text": "not "
+        },
+        {
+          "startMs": 65520,
+          "endMs": 66620,
+          "text": "dreaming"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna",
+      "startMs": 73520,
+      "endMs": 74740,
+      "words": [
+        {
+          "startMs": 73520,
+          "endMs": 73920,
+          "text": "I'm "
+        },
+        {
+          "startMs": 74200,
+          "endMs": 74740,
+          "text": "gonna"
+        }
+      ]
+    },
+    {
+      "startMs": 74740,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：疯猫本疯",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：疯猫本疯",
+          "startMs": 74740,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

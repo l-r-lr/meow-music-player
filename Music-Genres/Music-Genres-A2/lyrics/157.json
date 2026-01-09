@@ -1,0 +1,3181 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 210,
+      "text": "作曲：YINYUE YIANG",
+      "words": [
+        {
+          "text": "作曲：YINYUE YIANG",
+          "startMs": 0,
+          "endMs": 210
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 210,
+      "endMs": 420,
+      "text": "作词：YINYUE YIANG",
+      "words": [
+        {
+          "text": "作词：YINYUE YIANG",
+          "startMs": 210,
+          "endMs": 420
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "九月里来什么花得儿开",
+      "startMs": 420,
+      "endMs": 2090,
+      "words": [
+        {
+          "startMs": 420,
+          "endMs": 610,
+          "text": "九"
+        },
+        {
+          "startMs": 780,
+          "endMs": 940,
+          "text": "月"
+        },
+        {
+          "startMs": 940,
+          "endMs": 1090,
+          "text": "里"
+        },
+        {
+          "startMs": 1140,
+          "endMs": 1330,
+          "text": "来"
+        },
+        {
+          "startMs": 1380,
+          "endMs": 1500,
+          "text": "什"
+        },
+        {
+          "startMs": 1500,
+          "endMs": 1610,
+          "text": "么"
+        },
+        {
+          "startMs": 1660,
+          "endMs": 1800,
+          "text": "花"
+        },
+        {
+          "startMs": 1800,
+          "endMs": 1860,
+          "text": "得"
+        },
+        {
+          "startMs": 1860,
+          "endMs": 1940,
+          "text": "儿"
+        },
+        {
+          "startMs": 1940,
+          "endMs": 2090,
+          "text": "开"
+        }
+      ]
+    },
+    {
+      "text": "九月里开的是野菊花",
+      "startMs": 2380,
+      "endMs": 4090,
+      "words": [
+        {
+          "startMs": 2380,
+          "endMs": 2560,
+          "text": "九"
+        },
+        {
+          "startMs": 2560,
+          "endMs": 2730,
+          "text": "月"
+        },
+        {
+          "startMs": 2780,
+          "endMs": 2960,
+          "text": "里"
+        },
+        {
+          "startMs": 2960,
+          "endMs": 3130,
+          "text": "开"
+        },
+        {
+          "startMs": 3140,
+          "endMs": 3300,
+          "text": "的"
+        },
+        {
+          "startMs": 3300,
+          "endMs": 3450,
+          "text": "是"
+        },
+        {
+          "startMs": 3460,
+          "endMs": 3600,
+          "text": "野"
+        },
+        {
+          "startMs": 3600,
+          "endMs": 3730,
+          "text": "菊"
+        },
+        {
+          "startMs": 3900,
+          "endMs": 4090,
+          "text": "花"
+        }
+      ]
+    },
+    {
+      "text": "野菊花开为的谁人戴",
+      "startMs": 4420,
+      "endMs": 6090,
+      "words": [
+        {
+          "startMs": 4420,
+          "endMs": 4610,
+          "text": "野"
+        },
+        {
+          "startMs": 4740,
+          "endMs": 4920,
+          "text": "菊"
+        },
+        {
+          "startMs": 4920,
+          "endMs": 5090,
+          "text": "花"
+        },
+        {
+          "startMs": 5260,
+          "endMs": 5440,
+          "text": "开"
+        },
+        {
+          "startMs": 5440,
+          "endMs": 5580,
+          "text": "为"
+        },
+        {
+          "startMs": 5580,
+          "endMs": 5700,
+          "text": "的"
+        },
+        {
+          "startMs": 5700,
+          "endMs": 5820,
+          "text": "谁"
+        },
+        {
+          "startMs": 5820,
+          "endMs": 5940,
+          "text": "人"
+        },
+        {
+          "startMs": 5940,
+          "endMs": 6090,
+          "text": "戴"
+        }
+      ]
+    },
+    {
+      "text": "收割的乡亲戴起来",
+      "startMs": 6380,
+      "endMs": 8130,
+      "words": [
+        {
+          "startMs": 6380,
+          "endMs": 6560,
+          "text": "收"
+        },
+        {
+          "startMs": 6560,
+          "endMs": 6730,
+          "text": "割"
+        },
+        {
+          "startMs": 6780,
+          "endMs": 6960,
+          "text": "的"
+        },
+        {
+          "startMs": 6960,
+          "endMs": 7130,
+          "text": "乡"
+        },
+        {
+          "startMs": 7180,
+          "endMs": 7370,
+          "text": "亲"
+        },
+        {
+          "startMs": 7420,
+          "endMs": 7610,
+          "text": "戴"
+        },
+        {
+          "startMs": 7780,
+          "endMs": 7960,
+          "text": "起"
+        },
+        {
+          "startMs": 7960,
+          "endMs": 8130,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "text": "七不隆冬锵冬锵戴起来",
+      "startMs": 8380,
+      "endMs": 10090,
+      "words": [
+        {
+          "startMs": 8380,
+          "endMs": 8570,
+          "text": "七"
+        },
+        {
+          "startMs": 8580,
+          "endMs": 8700,
+          "text": "不"
+        },
+        {
+          "startMs": 8700,
+          "endMs": 8780,
+          "text": "隆"
+        },
+        {
+          "startMs": 8780,
+          "endMs": 8920,
+          "text": "冬"
+        },
+        {
+          "startMs": 8920,
+          "endMs": 9060,
+          "text": "锵"
+        },
+        {
+          "startMs": 9060,
+          "endMs": 9180,
+          "text": "冬"
+        },
+        {
+          "startMs": 9180,
+          "endMs": 9330,
+          "text": "锵"
+        },
+        {
+          "startMs": 9420,
+          "endMs": 9610,
+          "text": "戴"
+        },
+        {
+          "startMs": 9740,
+          "endMs": 9920,
+          "text": "起"
+        },
+        {
+          "startMs": 9920,
+          "endMs": 10090,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "text": "八不隆冬锵冬锵戴起来",
+      "startMs": 10380,
+      "endMs": 12090,
+      "words": [
+        {
+          "startMs": 10380,
+          "endMs": 10560,
+          "text": "八"
+        },
+        {
+          "startMs": 10560,
+          "endMs": 10700,
+          "text": "不"
+        },
+        {
+          "startMs": 10700,
+          "endMs": 10800,
+          "text": "隆"
+        },
+        {
+          "startMs": 10800,
+          "endMs": 10900,
+          "text": "冬"
+        },
+        {
+          "startMs": 10900,
+          "endMs": 11020,
+          "text": "锵"
+        },
+        {
+          "startMs": 11020,
+          "endMs": 11100,
+          "text": "冬"
+        },
+        {
+          "startMs": 11100,
+          "endMs": 11210,
+          "text": "锵"
+        },
+        {
+          "startMs": 11420,
+          "endMs": 11610,
+          "text": "戴"
+        },
+        {
+          "startMs": 11740,
+          "endMs": 11920,
+          "text": "起"
+        },
+        {
+          "startMs": 11920,
+          "endMs": 12090,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "text": "七不隆冬锵冬锵戴起来",
+      "startMs": 12380,
+      "endMs": 14090,
+      "words": [
+        {
+          "startMs": 12380,
+          "endMs": 12570,
+          "text": "七"
+        },
+        {
+          "startMs": 12580,
+          "endMs": 12700,
+          "text": "不"
+        },
+        {
+          "startMs": 12700,
+          "endMs": 12780,
+          "text": "隆"
+        },
+        {
+          "startMs": 12780,
+          "endMs": 12920,
+          "text": "冬"
+        },
+        {
+          "startMs": 12920,
+          "endMs": 13060,
+          "text": "锵"
+        },
+        {
+          "startMs": 13060,
+          "endMs": 13140,
+          "text": "冬"
+        },
+        {
+          "startMs": 13140,
+          "endMs": 13250,
+          "text": "锵"
+        },
+        {
+          "startMs": 13420,
+          "endMs": 13610,
+          "text": "戴"
+        },
+        {
+          "startMs": 13740,
+          "endMs": 13920,
+          "text": "起"
+        },
+        {
+          "startMs": 13920,
+          "endMs": 14090,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "text": "八不隆冬锵冬锵戴起来",
+      "startMs": 14420,
+      "endMs": 16090,
+      "words": [
+        {
+          "startMs": 14420,
+          "endMs": 14580,
+          "text": "八"
+        },
+        {
+          "startMs": 14580,
+          "endMs": 14700,
+          "text": "不"
+        },
+        {
+          "startMs": 14700,
+          "endMs": 14800,
+          "text": "隆"
+        },
+        {
+          "startMs": 14800,
+          "endMs": 14900,
+          "text": "冬"
+        },
+        {
+          "startMs": 14900,
+          "endMs": 15020,
+          "text": "锵"
+        },
+        {
+          "startMs": 15020,
+          "endMs": 15100,
+          "text": "冬"
+        },
+        {
+          "startMs": 15100,
+          "endMs": 15210,
+          "text": "锵"
+        },
+        {
+          "startMs": 15380,
+          "endMs": 15570,
+          "text": "戴"
+        },
+        {
+          "startMs": 15740,
+          "endMs": 15920,
+          "text": "起"
+        },
+        {
+          "startMs": 15920,
+          "endMs": 16090,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 16860,
+      "endMs": 18210,
+      "words": [
+        {
+          "startMs": 16860,
+          "endMs": 17040,
+          "text": "得"
+        },
+        {
+          "startMs": 17040,
+          "endMs": 17180,
+          "text": "儿"
+        },
+        {
+          "startMs": 17180,
+          "endMs": 17330,
+          "text": "赛"
+        },
+        {
+          "startMs": 17340,
+          "endMs": 17460,
+          "text": "得"
+        },
+        {
+          "startMs": 17460,
+          "endMs": 17500,
+          "text": "儿"
+        },
+        {
+          "startMs": 17500,
+          "endMs": 17540,
+          "text": "赛"
+        },
+        {
+          "startMs": 17540,
+          "endMs": 17650,
+          "text": "赛"
+        },
+        {
+          "startMs": 17660,
+          "endMs": 17800,
+          "text": "得"
+        },
+        {
+          "startMs": 17800,
+          "endMs": 17920,
+          "text": "儿"
+        },
+        {
+          "startMs": 17920,
+          "endMs": 18040,
+          "text": "锵"
+        },
+        {
+          "startMs": 18040,
+          "endMs": 18100,
+          "text": "冬"
+        },
+        {
+          "startMs": 18100,
+          "endMs": 18210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "赛得儿锵冬锵",
+      "startMs": 19340,
+      "endMs": 20210,
+      "words": [
+        {
+          "startMs": 19340,
+          "endMs": 19530,
+          "text": "赛"
+        },
+        {
+          "startMs": 19660,
+          "endMs": 19800,
+          "text": "得"
+        },
+        {
+          "startMs": 19800,
+          "endMs": 19900,
+          "text": "儿"
+        },
+        {
+          "startMs": 19900,
+          "endMs": 20020,
+          "text": "锵"
+        },
+        {
+          "startMs": 20020,
+          "endMs": 20100,
+          "text": "冬"
+        },
+        {
+          "startMs": 20100,
+          "endMs": 20210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 20900,
+      "endMs": 22210,
+      "words": [
+        {
+          "startMs": 20900,
+          "endMs": 21060,
+          "text": "得"
+        },
+        {
+          "startMs": 21060,
+          "endMs": 21160,
+          "text": "儿"
+        },
+        {
+          "startMs": 21160,
+          "endMs": 21220,
+          "text": "赛"
+        },
+        {
+          "startMs": 21220,
+          "endMs": 21260,
+          "text": "得"
+        },
+        {
+          "startMs": 21260,
+          "endMs": 21370,
+          "text": "儿"
+        },
+        {
+          "startMs": 21380,
+          "endMs": 21500,
+          "text": "赛"
+        },
+        {
+          "startMs": 21500,
+          "endMs": 21610,
+          "text": "赛"
+        },
+        {
+          "startMs": 21660,
+          "endMs": 21800,
+          "text": "得"
+        },
+        {
+          "startMs": 21800,
+          "endMs": 21920,
+          "text": "儿"
+        },
+        {
+          "startMs": 21920,
+          "endMs": 22040,
+          "text": "锵"
+        },
+        {
+          "startMs": 22040,
+          "endMs": 22100,
+          "text": "冬"
+        },
+        {
+          "startMs": 22100,
+          "endMs": 22210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "赛得儿锵冬锵",
+      "startMs": 23380,
+      "endMs": 24210,
+      "words": [
+        {
+          "startMs": 23380,
+          "endMs": 23570,
+          "text": "赛"
+        },
+        {
+          "startMs": 23660,
+          "endMs": 23800,
+          "text": "得"
+        },
+        {
+          "startMs": 23800,
+          "endMs": 23900,
+          "text": "儿"
+        },
+        {
+          "startMs": 23900,
+          "endMs": 23980,
+          "text": "锵"
+        },
+        {
+          "startMs": 23980,
+          "endMs": 24060,
+          "text": "冬"
+        },
+        {
+          "startMs": 24060,
+          "endMs": 24210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "冬月里来什么花得儿开",
+      "startMs": 24420,
+      "endMs": 26090,
+      "words": [
+        {
+          "startMs": 24420,
+          "endMs": 24610,
+          "text": "冬"
+        },
+        {
+          "startMs": 24740,
+          "endMs": 24920,
+          "text": "月"
+        },
+        {
+          "startMs": 24920,
+          "endMs": 25090,
+          "text": "里"
+        },
+        {
+          "startMs": 25260,
+          "endMs": 25440,
+          "text": "来"
+        },
+        {
+          "startMs": 25440,
+          "endMs": 25540,
+          "text": "什"
+        },
+        {
+          "startMs": 25540,
+          "endMs": 25650,
+          "text": "么"
+        },
+        {
+          "startMs": 25660,
+          "endMs": 25800,
+          "text": "花"
+        },
+        {
+          "startMs": 25800,
+          "endMs": 25860,
+          "text": "得"
+        },
+        {
+          "startMs": 25860,
+          "endMs": 25940,
+          "text": "儿"
+        },
+        {
+          "startMs": 25940,
+          "endMs": 26090,
+          "text": "开"
+        }
+      ]
+    },
+    {
+      "text": "冬月里开的是霜树花",
+      "startMs": 26380,
+      "endMs": 28090,
+      "words": [
+        {
+          "startMs": 26380,
+          "endMs": 26560,
+          "text": "冬"
+        },
+        {
+          "startMs": 26560,
+          "endMs": 26730,
+          "text": "月"
+        },
+        {
+          "startMs": 26740,
+          "endMs": 26920,
+          "text": "里"
+        },
+        {
+          "startMs": 26920,
+          "endMs": 27090,
+          "text": "开"
+        },
+        {
+          "startMs": 27140,
+          "endMs": 27300,
+          "text": "的"
+        },
+        {
+          "startMs": 27300,
+          "endMs": 27440,
+          "text": "是"
+        },
+        {
+          "startMs": 27440,
+          "endMs": 27610,
+          "text": "霜"
+        },
+        {
+          "startMs": 27740,
+          "endMs": 27920,
+          "text": "树"
+        },
+        {
+          "startMs": 27920,
+          "endMs": 28090,
+          "text": "花"
+        }
+      ]
+    },
+    {
+      "text": "霜树花开为的谁人戴",
+      "startMs": 28420,
+      "endMs": 29970,
+      "words": [
+        {
+          "startMs": 28420,
+          "endMs": 28610,
+          "text": "霜"
+        },
+        {
+          "startMs": 28780,
+          "endMs": 28960,
+          "text": "树"
+        },
+        {
+          "startMs": 28960,
+          "endMs": 29130,
+          "text": "花"
+        },
+        {
+          "startMs": 29260,
+          "endMs": 29450,
+          "text": "开"
+        },
+        {
+          "startMs": 29460,
+          "endMs": 29600,
+          "text": "为"
+        },
+        {
+          "startMs": 29600,
+          "endMs": 29680,
+          "text": "的"
+        },
+        {
+          "startMs": 29680,
+          "endMs": 29780,
+          "text": "谁"
+        },
+        {
+          "startMs": 29780,
+          "endMs": 29860,
+          "text": "人"
+        },
+        {
+          "startMs": 29860,
+          "endMs": 29970,
+          "text": "戴"
+        }
+      ]
+    },
+    {
+      "text": "在外的游子戴起来",
+      "startMs": 30460,
+      "endMs": 32130,
+      "words": [
+        {
+          "startMs": 30460,
+          "endMs": 30600,
+          "text": "在"
+        },
+        {
+          "startMs": 30600,
+          "endMs": 30730,
+          "text": "外"
+        },
+        {
+          "startMs": 30780,
+          "endMs": 30940,
+          "text": "的"
+        },
+        {
+          "startMs": 30940,
+          "endMs": 31020,
+          "text": "游"
+        },
+        {
+          "startMs": 31020,
+          "endMs": 31130,
+          "text": "子"
+        },
+        {
+          "startMs": 31420,
+          "endMs": 31610,
+          "text": "戴"
+        },
+        {
+          "startMs": 31780,
+          "endMs": 31960,
+          "text": "起"
+        },
+        {
+          "startMs": 31960,
+          "endMs": 32130,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "text": "九月里九重阳收呀收秋忙",
+      "startMs": 32660,
+      "endMs": 36130,
+      "words": [
+        {
+          "startMs": 32660,
+          "endMs": 32850,
+          "text": "九"
+        },
+        {
+          "startMs": 32980,
+          "endMs": 33170,
+          "text": "月"
+        },
+        {
+          "startMs": 33180,
+          "endMs": 33370,
+          "text": "里"
+        },
+        {
+          "startMs": 33460,
+          "endMs": 33650,
+          "text": "九"
+        },
+        {
+          "startMs": 33900,
+          "endMs": 34020,
+          "text": "重"
+        },
+        {
+          "startMs": 34020,
+          "endMs": 34130,
+          "text": "阳"
+        },
+        {
+          "startMs": 34460,
+          "endMs": 34650,
+          "text": "收"
+        },
+        {
+          "startMs": 34900,
+          "endMs": 35090,
+          "text": "呀"
+        },
+        {
+          "startMs": 35380,
+          "endMs": 35570,
+          "text": "收"
+        },
+        {
+          "startMs": 35660,
+          "endMs": 35850,
+          "text": "秋"
+        },
+        {
+          "startMs": 35940,
+          "endMs": 36130,
+          "text": "忙"
+        }
+      ]
+    },
+    {
+      "text": "谷子儿糜子儿铺满场",
+      "startMs": 36660,
+      "endMs": 39170,
+      "words": [
+        {
+          "startMs": 36660,
+          "endMs": 36850,
+          "text": "谷"
+        },
+        {
+          "startMs": 36940,
+          "endMs": 37130,
+          "text": "子"
+        },
+        {
+          "startMs": 37180,
+          "endMs": 37370,
+          "text": "儿"
+        },
+        {
+          "startMs": 37420,
+          "endMs": 37610,
+          "text": "糜"
+        },
+        {
+          "startMs": 37940,
+          "endMs": 38130,
+          "text": "子"
+        },
+        {
+          "startMs": 38140,
+          "endMs": 38330,
+          "text": "儿"
+        },
+        {
+          "startMs": 38460,
+          "endMs": 38650,
+          "text": "铺"
+        },
+        {
+          "startMs": 38940,
+          "endMs": 39060,
+          "text": "满"
+        },
+        {
+          "startMs": 39060,
+          "endMs": 39170,
+          "text": "场"
+        }
+      ]
+    },
+    {
+      "text": "红格丹丹太阳呀暖呀暖堂堂",
+      "startMs": 40420,
+      "endMs": 43890,
+      "words": [
+        {
+          "startMs": 40420,
+          "endMs": 40610,
+          "text": "红"
+        },
+        {
+          "startMs": 40660,
+          "endMs": 40780,
+          "text": "格"
+        },
+        {
+          "startMs": 40780,
+          "endMs": 40890,
+          "text": "丹"
+        },
+        {
+          "startMs": 41180,
+          "endMs": 41370,
+          "text": "丹"
+        },
+        {
+          "startMs": 41420,
+          "endMs": 41540,
+          "text": "太"
+        },
+        {
+          "startMs": 41540,
+          "endMs": 41650,
+          "text": "阳"
+        },
+        {
+          "startMs": 42140,
+          "endMs": 42330,
+          "text": "呀"
+        },
+        {
+          "startMs": 42460,
+          "endMs": 42650,
+          "text": "暖"
+        },
+        {
+          "startMs": 42940,
+          "endMs": 43130,
+          "text": "呀"
+        },
+        {
+          "startMs": 43420,
+          "endMs": 43610,
+          "text": "暖"
+        },
+        {
+          "startMs": 43660,
+          "endMs": 43780,
+          "text": "堂"
+        },
+        {
+          "startMs": 43780,
+          "endMs": 43890,
+          "text": "堂"
+        }
+      ]
+    },
+    {
+      "text": "新糜子儿喷鼻香香呀香满庄",
+      "startMs": 44660,
+      "endMs": 48090,
+      "words": [
+        {
+          "startMs": 44660,
+          "endMs": 44850,
+          "text": "新"
+        },
+        {
+          "startMs": 44900,
+          "endMs": 45020,
+          "text": "糜"
+        },
+        {
+          "startMs": 45020,
+          "endMs": 45130,
+          "text": "子"
+        },
+        {
+          "startMs": 45180,
+          "endMs": 45370,
+          "text": "儿"
+        },
+        {
+          "startMs": 45460,
+          "endMs": 45650,
+          "text": "喷"
+        },
+        {
+          "startMs": 45980,
+          "endMs": 46170,
+          "text": "鼻"
+        },
+        {
+          "startMs": 46420,
+          "endMs": 46610,
+          "text": "香"
+        },
+        {
+          "startMs": 46900,
+          "endMs": 47090,
+          "text": "香"
+        },
+        {
+          "startMs": 47140,
+          "endMs": 47330,
+          "text": "呀"
+        },
+        {
+          "startMs": 47380,
+          "endMs": 47570,
+          "text": "香"
+        },
+        {
+          "startMs": 47660,
+          "endMs": 47850,
+          "text": "满"
+        },
+        {
+          "startMs": 47900,
+          "endMs": 48090,
+          "text": "庄"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 48940,
+      "endMs": 50210,
+      "words": [
+        {
+          "startMs": 48940,
+          "endMs": 49060,
+          "text": "得"
+        },
+        {
+          "startMs": 49060,
+          "endMs": 49140,
+          "text": "儿"
+        },
+        {
+          "startMs": 49140,
+          "endMs": 49240,
+          "text": "赛"
+        },
+        {
+          "startMs": 49240,
+          "endMs": 49320,
+          "text": "得"
+        },
+        {
+          "startMs": 49320,
+          "endMs": 49420,
+          "text": "儿"
+        },
+        {
+          "startMs": 49420,
+          "endMs": 49500,
+          "text": "赛"
+        },
+        {
+          "startMs": 49500,
+          "endMs": 49610,
+          "text": "赛"
+        },
+        {
+          "startMs": 49660,
+          "endMs": 49800,
+          "text": "得"
+        },
+        {
+          "startMs": 49800,
+          "endMs": 49900,
+          "text": "儿"
+        },
+        {
+          "startMs": 49900,
+          "endMs": 49980,
+          "text": "锵"
+        },
+        {
+          "startMs": 49980,
+          "endMs": 50060,
+          "text": "冬"
+        },
+        {
+          "startMs": 50060,
+          "endMs": 50210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "赛得儿锵冬锵",
+      "startMs": 51420,
+      "endMs": 52130,
+      "words": [
+        {
+          "startMs": 51420,
+          "endMs": 51610,
+          "text": "赛"
+        },
+        {
+          "startMs": 51660,
+          "endMs": 51800,
+          "text": "得"
+        },
+        {
+          "startMs": 51800,
+          "endMs": 51900,
+          "text": "儿"
+        },
+        {
+          "startMs": 51900,
+          "endMs": 51980,
+          "text": "锵"
+        },
+        {
+          "startMs": 51980,
+          "endMs": 52020,
+          "text": "冬"
+        },
+        {
+          "startMs": 52020,
+          "endMs": 52130,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 52460,
+      "endMs": 54330,
+      "words": [
+        {
+          "startMs": 52460,
+          "endMs": 52580,
+          "text": "得"
+        },
+        {
+          "startMs": 52580,
+          "endMs": 52680,
+          "text": "儿"
+        },
+        {
+          "startMs": 52680,
+          "endMs": 52850,
+          "text": "赛"
+        },
+        {
+          "startMs": 52940,
+          "endMs": 53130,
+          "text": "得"
+        },
+        {
+          "startMs": 53180,
+          "endMs": 53370,
+          "text": "儿"
+        },
+        {
+          "startMs": 53380,
+          "endMs": 53500,
+          "text": "赛"
+        },
+        {
+          "startMs": 53500,
+          "endMs": 53610,
+          "text": "赛"
+        },
+        {
+          "startMs": 53660,
+          "endMs": 53800,
+          "text": "得"
+        },
+        {
+          "startMs": 53800,
+          "endMs": 53920,
+          "text": "儿"
+        },
+        {
+          "startMs": 53920,
+          "endMs": 54020,
+          "text": "锵"
+        },
+        {
+          "startMs": 54020,
+          "endMs": 54130,
+          "text": "冬"
+        },
+        {
+          "startMs": 54140,
+          "endMs": 54330,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "赛得儿锵冬锵",
+      "startMs": 55420,
+      "endMs": 56130,
+      "words": [
+        {
+          "startMs": 55420,
+          "endMs": 55610,
+          "text": "赛"
+        },
+        {
+          "startMs": 55660,
+          "endMs": 55800,
+          "text": "得"
+        },
+        {
+          "startMs": 55800,
+          "endMs": 55900,
+          "text": "儿"
+        },
+        {
+          "startMs": 55900,
+          "endMs": 55980,
+          "text": "锵"
+        },
+        {
+          "startMs": 55980,
+          "endMs": 56020,
+          "text": "冬"
+        },
+        {
+          "startMs": 56020,
+          "endMs": 56130,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 56420,
+      "endMs": 58210,
+      "words": [
+        {
+          "startMs": 56420,
+          "endMs": 56580,
+          "text": "得"
+        },
+        {
+          "startMs": 56580,
+          "endMs": 56680,
+          "text": "儿"
+        },
+        {
+          "startMs": 56680,
+          "endMs": 56810,
+          "text": "赛"
+        },
+        {
+          "startMs": 56900,
+          "endMs": 57060,
+          "text": "得"
+        },
+        {
+          "startMs": 57060,
+          "endMs": 57210,
+          "text": "儿"
+        },
+        {
+          "startMs": 57380,
+          "endMs": 57500,
+          "text": "赛"
+        },
+        {
+          "startMs": 57500,
+          "endMs": 57610,
+          "text": "赛"
+        },
+        {
+          "startMs": 57620,
+          "endMs": 57740,
+          "text": "得"
+        },
+        {
+          "startMs": 57740,
+          "endMs": 57850,
+          "text": "儿"
+        },
+        {
+          "startMs": 57860,
+          "endMs": 58020,
+          "text": "锵"
+        },
+        {
+          "startMs": 58020,
+          "endMs": 58100,
+          "text": "冬"
+        },
+        {
+          "startMs": 58100,
+          "endMs": 58210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "锵锵锵锵",
+      "startMs": 59060,
+      "endMs": 59370,
+      "words": [
+        {
+          "startMs": 59060,
+          "endMs": 59180,
+          "text": "锵"
+        },
+        {
+          "startMs": 59180,
+          "endMs": 59220,
+          "text": "锵"
+        },
+        {
+          "startMs": 59220,
+          "endMs": 59260,
+          "text": "锵"
+        },
+        {
+          "startMs": 59260,
+          "endMs": 59370,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 60420,
+      "endMs": 62210,
+      "words": [
+        {
+          "startMs": 60420,
+          "endMs": 60560,
+          "text": "得"
+        },
+        {
+          "startMs": 60560,
+          "endMs": 60660,
+          "text": "儿"
+        },
+        {
+          "startMs": 60660,
+          "endMs": 60800,
+          "text": "赛"
+        },
+        {
+          "startMs": 60800,
+          "endMs": 60970,
+          "text": "得"
+        },
+        {
+          "startMs": 61020,
+          "endMs": 61210,
+          "text": "儿"
+        },
+        {
+          "startMs": 61380,
+          "endMs": 61500,
+          "text": "赛"
+        },
+        {
+          "startMs": 61500,
+          "endMs": 61610,
+          "text": "赛"
+        },
+        {
+          "startMs": 61660,
+          "endMs": 61800,
+          "text": "得"
+        },
+        {
+          "startMs": 61800,
+          "endMs": 61900,
+          "text": "儿"
+        },
+        {
+          "startMs": 61900,
+          "endMs": 62020,
+          "text": "锵"
+        },
+        {
+          "startMs": 62020,
+          "endMs": 62100,
+          "text": "冬"
+        },
+        {
+          "startMs": 62100,
+          "endMs": 62210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "锵锵锵锵",
+      "startMs": 62700,
+      "endMs": 63010,
+      "words": [
+        {
+          "startMs": 62700,
+          "endMs": 62820,
+          "text": "锵"
+        },
+        {
+          "startMs": 62820,
+          "endMs": 62860,
+          "text": "锵"
+        },
+        {
+          "startMs": 62860,
+          "endMs": 62900,
+          "text": "锵"
+        },
+        {
+          "startMs": 62900,
+          "endMs": 63010,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "冬月里来什么花得儿开",
+      "startMs": 64380,
+      "endMs": 65850,
+      "words": [
+        {
+          "startMs": 64380,
+          "endMs": 64570,
+          "text": "冬"
+        },
+        {
+          "startMs": 64780,
+          "endMs": 64940,
+          "text": "月"
+        },
+        {
+          "startMs": 64940,
+          "endMs": 65090,
+          "text": "里"
+        },
+        {
+          "startMs": 65260,
+          "endMs": 65420,
+          "text": "来"
+        },
+        {
+          "startMs": 65420,
+          "endMs": 65500,
+          "text": "什"
+        },
+        {
+          "startMs": 65500,
+          "endMs": 65560,
+          "text": "么"
+        },
+        {
+          "startMs": 65560,
+          "endMs": 65620,
+          "text": "花"
+        },
+        {
+          "startMs": 65620,
+          "endMs": 65660,
+          "text": "得"
+        },
+        {
+          "startMs": 65660,
+          "endMs": 65720,
+          "text": "儿"
+        },
+        {
+          "startMs": 65720,
+          "endMs": 65850,
+          "text": "开"
+        }
+      ]
+    },
+    {
+      "text": "冬月里开的是霜树花",
+      "startMs": 66380,
+      "endMs": 68050,
+      "words": [
+        {
+          "startMs": 66380,
+          "endMs": 66560,
+          "text": "冬"
+        },
+        {
+          "startMs": 66560,
+          "endMs": 66730,
+          "text": "月"
+        },
+        {
+          "startMs": 66740,
+          "endMs": 66920,
+          "text": "里"
+        },
+        {
+          "startMs": 66920,
+          "endMs": 67090,
+          "text": "开"
+        },
+        {
+          "startMs": 67140,
+          "endMs": 67300,
+          "text": "的"
+        },
+        {
+          "startMs": 67300,
+          "endMs": 67440,
+          "text": "是"
+        },
+        {
+          "startMs": 67440,
+          "endMs": 67610,
+          "text": "霜"
+        },
+        {
+          "startMs": 67740,
+          "endMs": 67900,
+          "text": "树"
+        },
+        {
+          "startMs": 67900,
+          "endMs": 68050,
+          "text": "花"
+        }
+      ]
+    },
+    {
+      "text": "霜树花开为的谁人戴",
+      "startMs": 68420,
+      "endMs": 69970,
+      "words": [
+        {
+          "startMs": 68420,
+          "endMs": 68610,
+          "text": "霜"
+        },
+        {
+          "startMs": 68740,
+          "endMs": 68920,
+          "text": "树"
+        },
+        {
+          "startMs": 68920,
+          "endMs": 69090,
+          "text": "花"
+        },
+        {
+          "startMs": 69260,
+          "endMs": 69440,
+          "text": "开"
+        },
+        {
+          "startMs": 69440,
+          "endMs": 69580,
+          "text": "为"
+        },
+        {
+          "startMs": 69580,
+          "endMs": 69680,
+          "text": "的"
+        },
+        {
+          "startMs": 69680,
+          "endMs": 69780,
+          "text": "谁"
+        },
+        {
+          "startMs": 69780,
+          "endMs": 69860,
+          "text": "人"
+        },
+        {
+          "startMs": 69860,
+          "endMs": 69970,
+          "text": "戴"
+        }
+      ]
+    },
+    {
+      "text": "盼归的游子戴起来",
+      "startMs": 70380,
+      "endMs": 72090,
+      "words": [
+        {
+          "startMs": 70380,
+          "endMs": 70560,
+          "text": "盼"
+        },
+        {
+          "startMs": 70560,
+          "endMs": 70730,
+          "text": "归"
+        },
+        {
+          "startMs": 70740,
+          "endMs": 70920,
+          "text": "的"
+        },
+        {
+          "startMs": 70920,
+          "endMs": 71020,
+          "text": "游"
+        },
+        {
+          "startMs": 71020,
+          "endMs": 71130,
+          "text": "子"
+        },
+        {
+          "startMs": 71420,
+          "endMs": 71610,
+          "text": "戴"
+        },
+        {
+          "startMs": 71740,
+          "endMs": 71920,
+          "text": "起"
+        },
+        {
+          "startMs": 71920,
+          "endMs": 72090,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 72780,
+      "endMs": 74210,
+      "words": [
+        {
+          "startMs": 72780,
+          "endMs": 72960,
+          "text": "得"
+        },
+        {
+          "startMs": 72960,
+          "endMs": 73130,
+          "text": "儿"
+        },
+        {
+          "startMs": 73140,
+          "endMs": 73260,
+          "text": "赛"
+        },
+        {
+          "startMs": 73260,
+          "endMs": 73320,
+          "text": "得"
+        },
+        {
+          "startMs": 73320,
+          "endMs": 73420,
+          "text": "儿"
+        },
+        {
+          "startMs": 73420,
+          "endMs": 73500,
+          "text": "赛"
+        },
+        {
+          "startMs": 73500,
+          "endMs": 73610,
+          "text": "赛"
+        },
+        {
+          "startMs": 73620,
+          "endMs": 73800,
+          "text": "得"
+        },
+        {
+          "startMs": 73800,
+          "endMs": 73920,
+          "text": "儿"
+        },
+        {
+          "startMs": 73920,
+          "endMs": 74020,
+          "text": "锵"
+        },
+        {
+          "startMs": 74020,
+          "endMs": 74100,
+          "text": "冬"
+        },
+        {
+          "startMs": 74100,
+          "endMs": 74210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 74900,
+      "endMs": 76210,
+      "words": [
+        {
+          "startMs": 74900,
+          "endMs": 75090,
+          "text": "得"
+        },
+        {
+          "startMs": 75140,
+          "endMs": 75280,
+          "text": "儿"
+        },
+        {
+          "startMs": 75280,
+          "endMs": 75340,
+          "text": "赛"
+        },
+        {
+          "startMs": 75340,
+          "endMs": 75420,
+          "text": "得"
+        },
+        {
+          "startMs": 75420,
+          "endMs": 75500,
+          "text": "儿"
+        },
+        {
+          "startMs": 75500,
+          "endMs": 75540,
+          "text": "赛"
+        },
+        {
+          "startMs": 75540,
+          "endMs": 75580,
+          "text": "赛"
+        },
+        {
+          "startMs": 75580,
+          "endMs": 75620,
+          "text": "得"
+        },
+        {
+          "startMs": 75620,
+          "endMs": 75730,
+          "text": "儿"
+        },
+        {
+          "startMs": 75860,
+          "endMs": 76020,
+          "text": "锵"
+        },
+        {
+          "startMs": 76020,
+          "endMs": 76100,
+          "text": "冬"
+        },
+        {
+          "startMs": 76100,
+          "endMs": 76210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 76620,
+      "endMs": 78210,
+      "words": [
+        {
+          "startMs": 76620,
+          "endMs": 76740,
+          "text": "得"
+        },
+        {
+          "startMs": 76740,
+          "endMs": 76840,
+          "text": "儿"
+        },
+        {
+          "startMs": 76840,
+          "endMs": 76940,
+          "text": "赛"
+        },
+        {
+          "startMs": 76940,
+          "endMs": 77050,
+          "text": "得"
+        },
+        {
+          "startMs": 77100,
+          "endMs": 77290,
+          "text": "儿"
+        },
+        {
+          "startMs": 77380,
+          "endMs": 77500,
+          "text": "赛"
+        },
+        {
+          "startMs": 77500,
+          "endMs": 77610,
+          "text": "赛"
+        },
+        {
+          "startMs": 77620,
+          "endMs": 77780,
+          "text": "得"
+        },
+        {
+          "startMs": 77780,
+          "endMs": 77920,
+          "text": "儿"
+        },
+        {
+          "startMs": 77920,
+          "endMs": 78040,
+          "text": "锵"
+        },
+        {
+          "startMs": 78040,
+          "endMs": 78100,
+          "text": "冬"
+        },
+        {
+          "startMs": 78100,
+          "endMs": 78210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 79260,
+      "endMs": 80290,
+      "words": [
+        {
+          "startMs": 79260,
+          "endMs": 79420,
+          "text": "得"
+        },
+        {
+          "startMs": 79420,
+          "endMs": 79500,
+          "text": "儿"
+        },
+        {
+          "startMs": 79500,
+          "endMs": 79610,
+          "text": "赛"
+        },
+        {
+          "startMs": 79620,
+          "endMs": 79740,
+          "text": "得"
+        },
+        {
+          "startMs": 79740,
+          "endMs": 79850,
+          "text": "儿"
+        },
+        {
+          "startMs": 79860,
+          "endMs": 79980,
+          "text": "赛"
+        },
+        {
+          "startMs": 79980,
+          "endMs": 80020,
+          "text": "赛"
+        },
+        {
+          "startMs": 80020,
+          "endMs": 80060,
+          "text": "得"
+        },
+        {
+          "startMs": 80060,
+          "endMs": 80100,
+          "text": "儿"
+        },
+        {
+          "startMs": 80100,
+          "endMs": 80140,
+          "text": "锵"
+        },
+        {
+          "startMs": 80140,
+          "endMs": 80180,
+          "text": "冬"
+        },
+        {
+          "startMs": 80180,
+          "endMs": 80290,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "九月里稻浪涌处处好风光",
+      "startMs": 80380,
+      "endMs": 83890,
+      "words": [
+        {
+          "startMs": 80380,
+          "endMs": 80500,
+          "text": "九"
+        },
+        {
+          "startMs": 80500,
+          "endMs": 80610,
+          "text": "月"
+        },
+        {
+          "startMs": 80900,
+          "endMs": 81090,
+          "text": "里"
+        },
+        {
+          "startMs": 81380,
+          "endMs": 81570,
+          "text": "稻"
+        },
+        {
+          "startMs": 81660,
+          "endMs": 81850,
+          "text": "浪"
+        },
+        {
+          "startMs": 81940,
+          "endMs": 82130,
+          "text": "涌"
+        },
+        {
+          "startMs": 82460,
+          "endMs": 82580,
+          "text": "处"
+        },
+        {
+          "startMs": 82580,
+          "endMs": 82690,
+          "text": "处"
+        },
+        {
+          "startMs": 83420,
+          "endMs": 83610,
+          "text": "好"
+        },
+        {
+          "startMs": 83660,
+          "endMs": 83780,
+          "text": "风"
+        },
+        {
+          "startMs": 83780,
+          "endMs": 83890,
+          "text": "光"
+        }
+      ]
+    },
+    {
+      "text": "庄稼随着人心长户户粮满仓",
+      "startMs": 84620,
+      "endMs": 87570,
+      "words": [
+        {
+          "startMs": 84620,
+          "endMs": 84740,
+          "text": "庄"
+        },
+        {
+          "startMs": 84740,
+          "endMs": 84850,
+          "text": "稼"
+        },
+        {
+          "startMs": 84900,
+          "endMs": 85090,
+          "text": "随"
+        },
+        {
+          "startMs": 85140,
+          "endMs": 85330,
+          "text": "着"
+        },
+        {
+          "startMs": 85380,
+          "endMs": 85570,
+          "text": "人"
+        },
+        {
+          "startMs": 85620,
+          "endMs": 85810,
+          "text": "心"
+        },
+        {
+          "startMs": 85900,
+          "endMs": 86090,
+          "text": "长"
+        },
+        {
+          "startMs": 86100,
+          "endMs": 86220,
+          "text": "户"
+        },
+        {
+          "startMs": 86220,
+          "endMs": 86330,
+          "text": "户"
+        },
+        {
+          "startMs": 86420,
+          "endMs": 86610,
+          "text": "粮"
+        },
+        {
+          "startMs": 86940,
+          "endMs": 87130,
+          "text": "满"
+        },
+        {
+          "startMs": 87380,
+          "endMs": 87570,
+          "text": "仓"
+        }
+      ]
+    },
+    {
+      "text": "春种秋收天地恩",
+      "startMs": 88380,
+      "endMs": 91570,
+      "words": [
+        {
+          "startMs": 88380,
+          "endMs": 88570,
+          "text": "春"
+        },
+        {
+          "startMs": 88860,
+          "endMs": 89050,
+          "text": "种"
+        },
+        {
+          "startMs": 89420,
+          "endMs": 89610,
+          "text": "秋"
+        },
+        {
+          "startMs": 90380,
+          "endMs": 90570,
+          "text": "收"
+        },
+        {
+          "startMs": 91140,
+          "endMs": 91260,
+          "text": "天"
+        },
+        {
+          "startMs": 91260,
+          "endMs": 91370,
+          "text": "地"
+        },
+        {
+          "startMs": 91380,
+          "endMs": 91570,
+          "text": "恩"
+        }
+      ]
+    },
+    {
+      "text": "五谷丰登万年长",
+      "startMs": 92620,
+      "endMs": 95530,
+      "words": [
+        {
+          "startMs": 92620,
+          "endMs": 92740,
+          "text": "五"
+        },
+        {
+          "startMs": 92740,
+          "endMs": 92850,
+          "text": "谷"
+        },
+        {
+          "startMs": 94780,
+          "endMs": 94900,
+          "text": "丰"
+        },
+        {
+          "startMs": 94900,
+          "endMs": 94940,
+          "text": "登"
+        },
+        {
+          "startMs": 94940,
+          "endMs": 95050,
+          "text": "万"
+        },
+        {
+          "startMs": 95100,
+          "endMs": 95290,
+          "text": "年"
+        },
+        {
+          "startMs": 95340,
+          "endMs": 95530,
+          "text": "长"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 96860,
+      "endMs": 98210,
+      "words": [
+        {
+          "startMs": 96860,
+          "endMs": 97040,
+          "text": "得"
+        },
+        {
+          "startMs": 97040,
+          "endMs": 97180,
+          "text": "儿"
+        },
+        {
+          "startMs": 97180,
+          "endMs": 97260,
+          "text": "赛"
+        },
+        {
+          "startMs": 97260,
+          "endMs": 97300,
+          "text": "得"
+        },
+        {
+          "startMs": 97300,
+          "endMs": 97380,
+          "text": "儿"
+        },
+        {
+          "startMs": 97380,
+          "endMs": 97480,
+          "text": "赛"
+        },
+        {
+          "startMs": 97480,
+          "endMs": 97610,
+          "text": "赛"
+        },
+        {
+          "startMs": 97660,
+          "endMs": 97800,
+          "text": "得"
+        },
+        {
+          "startMs": 97800,
+          "endMs": 97920,
+          "text": "儿"
+        },
+        {
+          "startMs": 97920,
+          "endMs": 98020,
+          "text": "锵"
+        },
+        {
+          "startMs": 98020,
+          "endMs": 98080,
+          "text": "冬"
+        },
+        {
+          "startMs": 98080,
+          "endMs": 98210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 98340,
+      "endMs": 100210,
+      "words": [
+        {
+          "startMs": 98340,
+          "endMs": 98460,
+          "text": "得"
+        },
+        {
+          "startMs": 98460,
+          "endMs": 98570,
+          "text": "儿"
+        },
+        {
+          "startMs": 98780,
+          "endMs": 98940,
+          "text": "赛"
+        },
+        {
+          "startMs": 98940,
+          "endMs": 99090,
+          "text": "得"
+        },
+        {
+          "startMs": 99100,
+          "endMs": 99290,
+          "text": "儿"
+        },
+        {
+          "startMs": 99340,
+          "endMs": 99480,
+          "text": "赛"
+        },
+        {
+          "startMs": 99480,
+          "endMs": 99610,
+          "text": "赛"
+        },
+        {
+          "startMs": 99620,
+          "endMs": 99780,
+          "text": "得"
+        },
+        {
+          "startMs": 99780,
+          "endMs": 99900,
+          "text": "儿"
+        },
+        {
+          "startMs": 99900,
+          "endMs": 100000,
+          "text": "锵"
+        },
+        {
+          "startMs": 100000,
+          "endMs": 100080,
+          "text": "冬"
+        },
+        {
+          "startMs": 100080,
+          "endMs": 100210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 100940,
+      "endMs": 102210,
+      "words": [
+        {
+          "startMs": 100940,
+          "endMs": 101120,
+          "text": "得"
+        },
+        {
+          "startMs": 101120,
+          "endMs": 101240,
+          "text": "儿"
+        },
+        {
+          "startMs": 101240,
+          "endMs": 101320,
+          "text": "赛"
+        },
+        {
+          "startMs": 101320,
+          "endMs": 101420,
+          "text": "得"
+        },
+        {
+          "startMs": 101420,
+          "endMs": 101500,
+          "text": "儿"
+        },
+        {
+          "startMs": 101500,
+          "endMs": 101540,
+          "text": "赛"
+        },
+        {
+          "startMs": 101540,
+          "endMs": 101640,
+          "text": "赛"
+        },
+        {
+          "startMs": 101640,
+          "endMs": 101780,
+          "text": "得"
+        },
+        {
+          "startMs": 101780,
+          "endMs": 101920,
+          "text": "儿"
+        },
+        {
+          "startMs": 101920,
+          "endMs": 102020,
+          "text": "锵"
+        },
+        {
+          "startMs": 102020,
+          "endMs": 102080,
+          "text": "冬"
+        },
+        {
+          "startMs": 102080,
+          "endMs": 102210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 102340,
+      "endMs": 104210,
+      "words": [
+        {
+          "startMs": 102340,
+          "endMs": 102530,
+          "text": "得"
+        },
+        {
+          "startMs": 102540,
+          "endMs": 102730,
+          "text": "儿"
+        },
+        {
+          "startMs": 102780,
+          "endMs": 102920,
+          "text": "赛"
+        },
+        {
+          "startMs": 102920,
+          "endMs": 103050,
+          "text": "得"
+        },
+        {
+          "startMs": 103100,
+          "endMs": 103290,
+          "text": "儿"
+        },
+        {
+          "startMs": 103340,
+          "endMs": 103460,
+          "text": "赛"
+        },
+        {
+          "startMs": 103460,
+          "endMs": 103570,
+          "text": "赛"
+        },
+        {
+          "startMs": 103620,
+          "endMs": 103780,
+          "text": "得"
+        },
+        {
+          "startMs": 103780,
+          "endMs": 103880,
+          "text": "儿"
+        },
+        {
+          "startMs": 103880,
+          "endMs": 103980,
+          "text": "锵"
+        },
+        {
+          "startMs": 103980,
+          "endMs": 104080,
+          "text": "冬"
+        },
+        {
+          "startMs": 104080,
+          "endMs": 104210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "冬月里来什么花得儿开",
+      "startMs": 104860,
+      "endMs": 106090,
+      "words": [
+        {
+          "startMs": 104860,
+          "endMs": 104980,
+          "text": "冬"
+        },
+        {
+          "startMs": 104980,
+          "endMs": 105080,
+          "text": "月"
+        },
+        {
+          "startMs": 105080,
+          "endMs": 105250,
+          "text": "里"
+        },
+        {
+          "startMs": 105260,
+          "endMs": 105440,
+          "text": "来"
+        },
+        {
+          "startMs": 105440,
+          "endMs": 105580,
+          "text": "什"
+        },
+        {
+          "startMs": 105580,
+          "endMs": 105700,
+          "text": "么"
+        },
+        {
+          "startMs": 105700,
+          "endMs": 105820,
+          "text": "花"
+        },
+        {
+          "startMs": 105820,
+          "endMs": 105900,
+          "text": "得"
+        },
+        {
+          "startMs": 105900,
+          "endMs": 105960,
+          "text": "儿"
+        },
+        {
+          "startMs": 105960,
+          "endMs": 106090,
+          "text": "开"
+        }
+      ]
+    },
+    {
+      "text": "冬月里开的是霜树花",
+      "startMs": 106380,
+      "endMs": 108090,
+      "words": [
+        {
+          "startMs": 106380,
+          "endMs": 106560,
+          "text": "冬"
+        },
+        {
+          "startMs": 106560,
+          "endMs": 106730,
+          "text": "月"
+        },
+        {
+          "startMs": 106740,
+          "endMs": 106920,
+          "text": "里"
+        },
+        {
+          "startMs": 106920,
+          "endMs": 107090,
+          "text": "开"
+        },
+        {
+          "startMs": 107140,
+          "endMs": 107300,
+          "text": "的"
+        },
+        {
+          "startMs": 107300,
+          "endMs": 107440,
+          "text": "是"
+        },
+        {
+          "startMs": 107440,
+          "endMs": 107610,
+          "text": "霜"
+        },
+        {
+          "startMs": 107740,
+          "endMs": 107920,
+          "text": "树"
+        },
+        {
+          "startMs": 107920,
+          "endMs": 108090,
+          "text": "花"
+        }
+      ]
+    },
+    {
+      "text": "霜树花开为的谁人戴",
+      "startMs": 108420,
+      "endMs": 110090,
+      "words": [
+        {
+          "startMs": 108420,
+          "endMs": 108610,
+          "text": "霜"
+        },
+        {
+          "startMs": 108780,
+          "endMs": 108960,
+          "text": "树"
+        },
+        {
+          "startMs": 108960,
+          "endMs": 109130,
+          "text": "花"
+        },
+        {
+          "startMs": 109260,
+          "endMs": 109450,
+          "text": "开"
+        },
+        {
+          "startMs": 109460,
+          "endMs": 109600,
+          "text": "为"
+        },
+        {
+          "startMs": 109600,
+          "endMs": 109700,
+          "text": "的"
+        },
+        {
+          "startMs": 109700,
+          "endMs": 109800,
+          "text": "谁"
+        },
+        {
+          "startMs": 109800,
+          "endMs": 109920,
+          "text": "人"
+        },
+        {
+          "startMs": 109920,
+          "endMs": 110090,
+          "text": "戴"
+        }
+      ]
+    },
+    {
+      "text": "在外的游子戴起来",
+      "startMs": 110380,
+      "endMs": 112130,
+      "words": [
+        {
+          "startMs": 110380,
+          "endMs": 110560,
+          "text": "在"
+        },
+        {
+          "startMs": 110560,
+          "endMs": 110730,
+          "text": "外"
+        },
+        {
+          "startMs": 110780,
+          "endMs": 110940,
+          "text": "的"
+        },
+        {
+          "startMs": 110940,
+          "endMs": 111020,
+          "text": "游"
+        },
+        {
+          "startMs": 111020,
+          "endMs": 111130,
+          "text": "子"
+        },
+        {
+          "startMs": 111420,
+          "endMs": 111610,
+          "text": "戴"
+        },
+        {
+          "startMs": 111740,
+          "endMs": 111930,
+          "text": "起"
+        },
+        {
+          "startMs": 111940,
+          "endMs": 112130,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 112940,
+      "endMs": 114210,
+      "words": [
+        {
+          "startMs": 112940,
+          "endMs": 113080,
+          "text": "得"
+        },
+        {
+          "startMs": 113080,
+          "endMs": 113160,
+          "text": "儿"
+        },
+        {
+          "startMs": 113160,
+          "endMs": 113260,
+          "text": "赛"
+        },
+        {
+          "startMs": 113260,
+          "endMs": 113340,
+          "text": "得"
+        },
+        {
+          "startMs": 113340,
+          "endMs": 113420,
+          "text": "儿"
+        },
+        {
+          "startMs": 113420,
+          "endMs": 113500,
+          "text": "赛"
+        },
+        {
+          "startMs": 113500,
+          "endMs": 113610,
+          "text": "赛"
+        },
+        {
+          "startMs": 113620,
+          "endMs": 113740,
+          "text": "得"
+        },
+        {
+          "startMs": 113740,
+          "endMs": 113850,
+          "text": "儿"
+        },
+        {
+          "startMs": 113900,
+          "endMs": 114040,
+          "text": "锵"
+        },
+        {
+          "startMs": 114040,
+          "endMs": 114100,
+          "text": "冬"
+        },
+        {
+          "startMs": 114100,
+          "endMs": 114210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 114380,
+      "endMs": 116210,
+      "words": [
+        {
+          "startMs": 114380,
+          "endMs": 114560,
+          "text": "得"
+        },
+        {
+          "startMs": 114560,
+          "endMs": 114730,
+          "text": "儿"
+        },
+        {
+          "startMs": 114740,
+          "endMs": 114930,
+          "text": "赛"
+        },
+        {
+          "startMs": 115140,
+          "endMs": 115300,
+          "text": "得"
+        },
+        {
+          "startMs": 115300,
+          "endMs": 115400,
+          "text": "儿"
+        },
+        {
+          "startMs": 115400,
+          "endMs": 115480,
+          "text": "赛"
+        },
+        {
+          "startMs": 115480,
+          "endMs": 115610,
+          "text": "赛"
+        },
+        {
+          "startMs": 115620,
+          "endMs": 115780,
+          "text": "得"
+        },
+        {
+          "startMs": 115780,
+          "endMs": 115900,
+          "text": "儿"
+        },
+        {
+          "startMs": 115900,
+          "endMs": 116020,
+          "text": "锵"
+        },
+        {
+          "startMs": 116020,
+          "endMs": 116100,
+          "text": "冬"
+        },
+        {
+          "startMs": 116100,
+          "endMs": 116210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 116940,
+      "endMs": 118210,
+      "words": [
+        {
+          "startMs": 116940,
+          "endMs": 117080,
+          "text": "得"
+        },
+        {
+          "startMs": 117080,
+          "endMs": 117140,
+          "text": "儿"
+        },
+        {
+          "startMs": 117140,
+          "endMs": 117220,
+          "text": "赛"
+        },
+        {
+          "startMs": 117220,
+          "endMs": 117320,
+          "text": "得"
+        },
+        {
+          "startMs": 117320,
+          "endMs": 117400,
+          "text": "儿"
+        },
+        {
+          "startMs": 117400,
+          "endMs": 117460,
+          "text": "赛"
+        },
+        {
+          "startMs": 117460,
+          "endMs": 117570,
+          "text": "赛"
+        },
+        {
+          "startMs": 117620,
+          "endMs": 117740,
+          "text": "得"
+        },
+        {
+          "startMs": 117740,
+          "endMs": 117850,
+          "text": "儿"
+        },
+        {
+          "startMs": 117900,
+          "endMs": 118040,
+          "text": "锵"
+        },
+        {
+          "startMs": 118040,
+          "endMs": 118100,
+          "text": "冬"
+        },
+        {
+          "startMs": 118100,
+          "endMs": 118210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "得儿赛得儿赛赛得儿锵冬锵",
+      "startMs": 118500,
+      "endMs": 120210,
+      "words": [
+        {
+          "startMs": 118500,
+          "endMs": 118620,
+          "text": "得"
+        },
+        {
+          "startMs": 118620,
+          "endMs": 118730,
+          "text": "儿"
+        },
+        {
+          "startMs": 118780,
+          "endMs": 118970,
+          "text": "赛"
+        },
+        {
+          "startMs": 119140,
+          "endMs": 119300,
+          "text": "得"
+        },
+        {
+          "startMs": 119300,
+          "endMs": 119400,
+          "text": "儿"
+        },
+        {
+          "startMs": 119400,
+          "endMs": 119480,
+          "text": "赛"
+        },
+        {
+          "startMs": 119480,
+          "endMs": 119610,
+          "text": "赛"
+        },
+        {
+          "startMs": 119620,
+          "endMs": 119780,
+          "text": "得"
+        },
+        {
+          "startMs": 119780,
+          "endMs": 119920,
+          "text": "儿"
+        },
+        {
+          "startMs": 119920,
+          "endMs": 120040,
+          "text": "锵"
+        },
+        {
+          "startMs": 120040,
+          "endMs": 120100,
+          "text": "冬"
+        },
+        {
+          "startMs": 120100,
+          "endMs": 120210,
+          "text": "锵"
+        }
+      ]
+    },
+    {
+      "text": "冬月里来什么花得儿开",
+      "startMs": 120460,
+      "endMs": 122050,
+      "words": [
+        {
+          "startMs": 120460,
+          "endMs": 120650,
+          "text": "冬"
+        },
+        {
+          "startMs": 120780,
+          "endMs": 120960,
+          "text": "月"
+        },
+        {
+          "startMs": 120960,
+          "endMs": 121130,
+          "text": "里"
+        },
+        {
+          "startMs": 121260,
+          "endMs": 121420,
+          "text": "来"
+        },
+        {
+          "startMs": 121420,
+          "endMs": 121500,
+          "text": "什"
+        },
+        {
+          "startMs": 121500,
+          "endMs": 121610,
+          "text": "么"
+        },
+        {
+          "startMs": 121660,
+          "endMs": 121820,
+          "text": "花"
+        },
+        {
+          "startMs": 121820,
+          "endMs": 121900,
+          "text": "得"
+        },
+        {
+          "startMs": 121900,
+          "endMs": 121940,
+          "text": "儿"
+        },
+        {
+          "startMs": 121940,
+          "endMs": 122050,
+          "text": "开"
+        }
+      ]
+    },
+    {
+      "text": "冬月里开的是霜树花",
+      "startMs": 122380,
+      "endMs": 124170,
+      "words": [
+        {
+          "startMs": 122380,
+          "endMs": 122570,
+          "text": "冬"
+        },
+        {
+          "startMs": 122580,
+          "endMs": 122760,
+          "text": "月"
+        },
+        {
+          "startMs": 122760,
+          "endMs": 122920,
+          "text": "里"
+        },
+        {
+          "startMs": 122920,
+          "endMs": 123090,
+          "text": "开"
+        },
+        {
+          "startMs": 123140,
+          "endMs": 123300,
+          "text": "的"
+        },
+        {
+          "startMs": 123300,
+          "endMs": 123440,
+          "text": "是"
+        },
+        {
+          "startMs": 123440,
+          "endMs": 123610,
+          "text": "霜"
+        },
+        {
+          "startMs": 123740,
+          "endMs": 123930,
+          "text": "树"
+        },
+        {
+          "startMs": 123980,
+          "endMs": 124170,
+          "text": "花"
+        }
+      ]
+    },
+    {
+      "text": "霜树花开为的谁人戴",
+      "startMs": 124740,
+      "endMs": 126010,
+      "words": [
+        {
+          "startMs": 124740,
+          "endMs": 124860,
+          "text": "霜"
+        },
+        {
+          "startMs": 124860,
+          "endMs": 124960,
+          "text": "树"
+        },
+        {
+          "startMs": 124960,
+          "endMs": 125130,
+          "text": "花"
+        },
+        {
+          "startMs": 125260,
+          "endMs": 125420,
+          "text": "开"
+        },
+        {
+          "startMs": 125420,
+          "endMs": 125500,
+          "text": "为"
+        },
+        {
+          "startMs": 125500,
+          "endMs": 125610,
+          "text": "的"
+        },
+        {
+          "startMs": 125660,
+          "endMs": 125820,
+          "text": "谁"
+        },
+        {
+          "startMs": 125820,
+          "endMs": 125900,
+          "text": "人"
+        },
+        {
+          "startMs": 125900,
+          "endMs": 126010,
+          "text": "戴"
+        }
+      ]
+    },
+    {
+      "text": "团圆的家人戴起来",
+      "startMs": 126380,
+      "endMs": 130130,
+      "words": [
+        {
+          "startMs": 126380,
+          "endMs": 126500,
+          "text": "团"
+        },
+        {
+          "startMs": 126500,
+          "endMs": 126610,
+          "text": "圆"
+        },
+        {
+          "startMs": 126780,
+          "endMs": 126960,
+          "text": "的"
+        },
+        {
+          "startMs": 126960,
+          "endMs": 127130,
+          "text": "家"
+        },
+        {
+          "startMs": 127180,
+          "endMs": 127370,
+          "text": "人"
+        },
+        {
+          "startMs": 127420,
+          "endMs": 127610,
+          "text": "戴"
+        },
+        {
+          "startMs": 127740,
+          "endMs": 127930,
+          "text": "起"
+        },
+        {
+          "startMs": 127940,
+          "endMs": 130130,
+          "text": "来"
+        }
+      ]
+    },
+    {
+      "startMs": 130130,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：Hurryma",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：Hurryma",
+          "startMs": 130130,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

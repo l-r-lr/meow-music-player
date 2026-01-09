@@ -1,0 +1,1139 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 8410,
+      "text": "作曲：DJ阿峰",
+      "words": [
+        {
+          "text": "作曲：DJ阿峰",
+          "startMs": 0,
+          "endMs": 8410
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 8410,
+      "endMs": 16820,
+      "text": "作词：DJ阿峰",
+      "words": [
+        {
+          "text": "作词：DJ阿峰",
+          "startMs": 8410,
+          "endMs": 16820
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Oh I don't wanna lose",
+      "startMs": 16820,
+      "endMs": 20570,
+      "words": [
+        {
+          "startMs": 16820,
+          "endMs": 17140,
+          "text": "Oh "
+        },
+        {
+          "startMs": 17140,
+          "endMs": 17450,
+          "text": "I "
+        },
+        {
+          "startMs": 17450,
+          "endMs": 17780,
+          "text": "don't "
+        },
+        {
+          "startMs": 17780,
+          "endMs": 18130,
+          "text": "wanna "
+        },
+        {
+          "startMs": 18220,
+          "endMs": 20570,
+          "text": "lose"
+        }
+      ]
+    },
+    {
+      "text": "You you",
+      "startMs": 22580,
+      "endMs": 22890,
+      "words": [
+        {
+          "startMs": 22580,
+          "endMs": 22780,
+          "text": "You "
+        },
+        {
+          "startMs": 22780,
+          "endMs": 22890,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Oh I don't wanna lose",
+      "startMs": 26060,
+      "endMs": 30010,
+      "words": [
+        {
+          "startMs": 26060,
+          "endMs": 26380,
+          "text": "Oh "
+        },
+        {
+          "startMs": 26380,
+          "endMs": 26690,
+          "text": "I "
+        },
+        {
+          "startMs": 26690,
+          "endMs": 27020,
+          "text": "don't "
+        },
+        {
+          "startMs": 27020,
+          "endMs": 27330,
+          "text": "wanna "
+        },
+        {
+          "startMs": 27460,
+          "endMs": 30010,
+          "text": "lose"
+        }
+      ]
+    },
+    {
+      "text": "You you",
+      "startMs": 31820,
+      "endMs": 32210,
+      "words": [
+        {
+          "startMs": 31820,
+          "endMs": 32020,
+          "text": "You "
+        },
+        {
+          "startMs": 32020,
+          "endMs": 32210,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "She told me that I shouldn't worry",
+      "startMs": 35260,
+      "endMs": 39060,
+      "words": [
+        {
+          "startMs": 35260,
+          "endMs": 35610,
+          "text": "She "
+        },
+        {
+          "startMs": 35610,
+          "endMs": 35900,
+          "text": "told "
+        },
+        {
+          "startMs": 35900,
+          "endMs": 36200,
+          "text": "me "
+        },
+        {
+          "startMs": 36200,
+          "endMs": 36480,
+          "text": "that "
+        },
+        {
+          "startMs": 36480,
+          "endMs": 36770,
+          "text": "I "
+        },
+        {
+          "startMs": 36770,
+          "endMs": 37730,
+          "text": "shouldn't "
+        },
+        {
+          "startMs": 37820,
+          "endMs": 39060,
+          "text": "worry"
+        }
+      ]
+    },
+    {
+      "text": "Everybody's hurting",
+      "startMs": 39060,
+      "endMs": 41380,
+      "words": [
+        {
+          "startMs": 39060,
+          "endMs": 40300,
+          "text": "Everybody's "
+        },
+        {
+          "startMs": 40300,
+          "endMs": 41380,
+          "text": "hurting"
+        }
+      ]
+    },
+    {
+      "text": "Someone else has it worse",
+      "startMs": 41380,
+      "endMs": 44260,
+      "words": [
+        {
+          "startMs": 41380,
+          "endMs": 42290,
+          "text": "Someone "
+        },
+        {
+          "startMs": 42500,
+          "endMs": 43050,
+          "text": "else "
+        },
+        {
+          "startMs": 43100,
+          "endMs": 43420,
+          "text": "has "
+        },
+        {
+          "startMs": 43420,
+          "endMs": 43730,
+          "text": "it "
+        },
+        {
+          "startMs": 43730,
+          "endMs": 44260,
+          "text": "worse"
+        }
+      ]
+    },
+    {
+      "text": "Has it worse please don't hurt me",
+      "startMs": 44260,
+      "endMs": 48260,
+      "words": [
+        {
+          "startMs": 44260,
+          "endMs": 44580,
+          "text": "Has "
+        },
+        {
+          "startMs": 44580,
+          "endMs": 44890,
+          "text": "it "
+        },
+        {
+          "startMs": 44890,
+          "endMs": 45370,
+          "text": "worse "
+        },
+        {
+          "startMs": 45860,
+          "endMs": 46450,
+          "text": "please "
+        },
+        {
+          "startMs": 46460,
+          "endMs": 46970,
+          "text": "don't "
+        },
+        {
+          "startMs": 47060,
+          "endMs": 47530,
+          "text": "hurt "
+        },
+        {
+          "startMs": 47660,
+          "endMs": 48260,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Even if it hurts me",
+      "startMs": 48260,
+      "endMs": 50580,
+      "words": [
+        {
+          "startMs": 48260,
+          "endMs": 48610,
+          "text": "Even "
+        },
+        {
+          "startMs": 48860,
+          "endMs": 49180,
+          "text": "if "
+        },
+        {
+          "startMs": 49180,
+          "endMs": 49490,
+          "text": "it "
+        },
+        {
+          "startMs": 49490,
+          "endMs": 49890,
+          "text": "hurts "
+        },
+        {
+          "startMs": 49980,
+          "endMs": 50580,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Someone else has it worse has it worse",
+      "startMs": 50580,
+      "endMs": 56650,
+      "words": [
+        {
+          "startMs": 50580,
+          "endMs": 51530,
+          "text": "Someone "
+        },
+        {
+          "startMs": 51700,
+          "endMs": 52250,
+          "text": "else "
+        },
+        {
+          "startMs": 52300,
+          "endMs": 52640,
+          "text": "has "
+        },
+        {
+          "startMs": 52640,
+          "endMs": 52970,
+          "text": "it "
+        },
+        {
+          "startMs": 52970,
+          "endMs": 53410,
+          "text": "worse "
+        },
+        {
+          "startMs": 53500,
+          "endMs": 53820,
+          "text": "has "
+        },
+        {
+          "startMs": 53820,
+          "endMs": 54130,
+          "text": "it "
+        },
+        {
+          "startMs": 54130,
+          "endMs": 56650,
+          "text": "worse"
+        }
+      ]
+    },
+    {
+      "text": "They say love is dead",
+      "startMs": 56900,
+      "endMs": 58900,
+      "words": [
+        {
+          "startMs": 56900,
+          "endMs": 57200,
+          "text": "They "
+        },
+        {
+          "startMs": 57200,
+          "endMs": 57480,
+          "text": "say "
+        },
+        {
+          "startMs": 57480,
+          "endMs": 57780,
+          "text": "love "
+        },
+        {
+          "startMs": 57780,
+          "endMs": 58090,
+          "text": "is "
+        },
+        {
+          "startMs": 58090,
+          "endMs": 58900,
+          "text": "dead"
+        }
+      ]
+    },
+    {
+      "text": "But you stay in my head",
+      "startMs": 58900,
+      "endMs": 61420,
+      "words": [
+        {
+          "startMs": 58900,
+          "endMs": 59220,
+          "text": "But "
+        },
+        {
+          "startMs": 59220,
+          "endMs": 59530,
+          "text": "you "
+        },
+        {
+          "startMs": 59530,
+          "endMs": 59880,
+          "text": "stay "
+        },
+        {
+          "startMs": 59880,
+          "endMs": 60160,
+          "text": "in "
+        },
+        {
+          "startMs": 60160,
+          "endMs": 60450,
+          "text": "my "
+        },
+        {
+          "startMs": 60450,
+          "endMs": 61420,
+          "text": "head"
+        }
+      ]
+    },
+    {
+      "text": "Twenty four seven twenty four",
+      "startMs": 61420,
+      "endMs": 65020,
+      "words": [
+        {
+          "startMs": 61420,
+          "endMs": 62050,
+          "text": "Twenty "
+        },
+        {
+          "startMs": 62060,
+          "endMs": 62410,
+          "text": "four "
+        },
+        {
+          "startMs": 62620,
+          "endMs": 63210,
+          "text": "seven "
+        },
+        {
+          "startMs": 63780,
+          "endMs": 64370,
+          "text": "twenty "
+        },
+        {
+          "startMs": 64380,
+          "endMs": 65020,
+          "text": "four"
+        }
+      ]
+    },
+    {
+      "text": "Anything I have is yours when we argue what's it for",
+      "startMs": 65020,
+      "endMs": 70780,
+      "words": [
+        {
+          "startMs": 65020,
+          "endMs": 65370,
+          "text": "Anything "
+        },
+        {
+          "startMs": 65860,
+          "endMs": 66180,
+          "text": "I "
+        },
+        {
+          "startMs": 66180,
+          "endMs": 66460,
+          "text": "have "
+        },
+        {
+          "startMs": 66460,
+          "endMs": 66770,
+          "text": "is "
+        },
+        {
+          "startMs": 66770,
+          "endMs": 67130,
+          "text": "yours "
+        },
+        {
+          "startMs": 67300,
+          "endMs": 67600,
+          "text": "when "
+        },
+        {
+          "startMs": 67600,
+          "endMs": 67890,
+          "text": "we "
+        },
+        {
+          "startMs": 67890,
+          "endMs": 68530,
+          "text": "argue "
+        },
+        {
+          "startMs": 68530,
+          "endMs": 68780,
+          "text": "what's "
+        },
+        {
+          "startMs": 68780,
+          "endMs": 69050,
+          "text": "it "
+        },
+        {
+          "startMs": 69050,
+          "endMs": 70780,
+          "text": "for"
+        }
+      ]
+    },
+    {
+      "text": "What's it for",
+      "startMs": 70780,
+      "endMs": 72220,
+      "words": [
+        {
+          "startMs": 70780,
+          "endMs": 71100,
+          "text": "What's "
+        },
+        {
+          "startMs": 71100,
+          "endMs": 71370,
+          "text": "it "
+        },
+        {
+          "startMs": 71370,
+          "endMs": 72220,
+          "text": "for"
+        }
+      ]
+    },
+    {
+      "text": "Oh I don't wanna lose",
+      "startMs": 72220,
+      "endMs": 76130,
+      "words": [
+        {
+          "startMs": 72220,
+          "endMs": 72540,
+          "text": "Oh "
+        },
+        {
+          "startMs": 72540,
+          "endMs": 72850,
+          "text": "I "
+        },
+        {
+          "startMs": 72850,
+          "endMs": 73180,
+          "text": "don't "
+        },
+        {
+          "startMs": 73180,
+          "endMs": 73490,
+          "text": "wanna "
+        },
+        {
+          "startMs": 73620,
+          "endMs": 76130,
+          "text": "lose"
+        }
+      ]
+    },
+    {
+      "text": "You you",
+      "startMs": 77980,
+      "endMs": 78370,
+      "words": [
+        {
+          "startMs": 77980,
+          "endMs": 78180,
+          "text": "You "
+        },
+        {
+          "startMs": 78180,
+          "endMs": 78370,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "Oh I don't wanna lose",
+      "startMs": 81460,
+      "endMs": 85370,
+      "words": [
+        {
+          "startMs": 81460,
+          "endMs": 81780,
+          "text": "Oh "
+        },
+        {
+          "startMs": 81780,
+          "endMs": 82090,
+          "text": "I "
+        },
+        {
+          "startMs": 82090,
+          "endMs": 82420,
+          "text": "don't "
+        },
+        {
+          "startMs": 82420,
+          "endMs": 82730,
+          "text": "wanna "
+        },
+        {
+          "startMs": 82820,
+          "endMs": 85370,
+          "text": "lose"
+        }
+      ]
+    },
+    {
+      "text": "You you",
+      "startMs": 87220,
+      "endMs": 87610,
+      "words": [
+        {
+          "startMs": 87220,
+          "endMs": 87420,
+          "text": "You "
+        },
+        {
+          "startMs": 87420,
+          "endMs": 87610,
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "text": "She told me that I shouldn't worry",
+      "startMs": 90660,
+      "endMs": 94460,
+      "words": [
+        {
+          "startMs": 90660,
+          "endMs": 91010,
+          "text": "She "
+        },
+        {
+          "startMs": 91010,
+          "endMs": 91300,
+          "text": "told "
+        },
+        {
+          "startMs": 91300,
+          "endMs": 91600,
+          "text": "me "
+        },
+        {
+          "startMs": 91600,
+          "endMs": 91880,
+          "text": "that "
+        },
+        {
+          "startMs": 91880,
+          "endMs": 92170,
+          "text": "I "
+        },
+        {
+          "startMs": 92170,
+          "endMs": 93170,
+          "text": "shouldn't "
+        },
+        {
+          "startMs": 93220,
+          "endMs": 94460,
+          "text": "worry"
+        }
+      ]
+    },
+    {
+      "text": "Everybody's hurting",
+      "startMs": 94460,
+      "endMs": 96780,
+      "words": [
+        {
+          "startMs": 94460,
+          "endMs": 95740,
+          "text": "Everybody's "
+        },
+        {
+          "startMs": 95740,
+          "endMs": 96780,
+          "text": "hurting"
+        }
+      ]
+    },
+    {
+      "text": "Someone else has it worse",
+      "startMs": 96780,
+      "endMs": 99660,
+      "words": [
+        {
+          "startMs": 96780,
+          "endMs": 97690,
+          "text": "Someone "
+        },
+        {
+          "startMs": 97900,
+          "endMs": 98450,
+          "text": "else "
+        },
+        {
+          "startMs": 98500,
+          "endMs": 98820,
+          "text": "has "
+        },
+        {
+          "startMs": 98820,
+          "endMs": 99130,
+          "text": "it "
+        },
+        {
+          "startMs": 99130,
+          "endMs": 99660,
+          "text": "worse"
+        }
+      ]
+    },
+    {
+      "text": "As it was please don't hurt me",
+      "startMs": 99660,
+      "endMs": 103660,
+      "words": [
+        {
+          "startMs": 99660,
+          "endMs": 99980,
+          "text": "As "
+        },
+        {
+          "startMs": 99980,
+          "endMs": 100260,
+          "text": "it "
+        },
+        {
+          "startMs": 100260,
+          "endMs": 100570,
+          "text": "was "
+        },
+        {
+          "startMs": 101260,
+          "endMs": 101890,
+          "text": "please "
+        },
+        {
+          "startMs": 101890,
+          "endMs": 102370,
+          "text": "don't "
+        },
+        {
+          "startMs": 102460,
+          "endMs": 102970,
+          "text": "hurt "
+        },
+        {
+          "startMs": 103060,
+          "endMs": 103660,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Even if it hurts me",
+      "startMs": 103660,
+      "endMs": 105980,
+      "words": [
+        {
+          "startMs": 103660,
+          "endMs": 104010,
+          "text": "Even "
+        },
+        {
+          "startMs": 104260,
+          "endMs": 104580,
+          "text": "if "
+        },
+        {
+          "startMs": 104580,
+          "endMs": 104890,
+          "text": "it "
+        },
+        {
+          "startMs": 104890,
+          "endMs": 105290,
+          "text": "hurts "
+        },
+        {
+          "startMs": 105380,
+          "endMs": 105980,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Someone else has it worse has it worse",
+      "startMs": 105980,
+      "endMs": 111810,
+      "words": [
+        {
+          "startMs": 105980,
+          "endMs": 106930,
+          "text": "Someone "
+        },
+        {
+          "startMs": 107140,
+          "endMs": 107650,
+          "text": "else "
+        },
+        {
+          "startMs": 107740,
+          "endMs": 108060,
+          "text": "has "
+        },
+        {
+          "startMs": 108060,
+          "endMs": 108340,
+          "text": "it "
+        },
+        {
+          "startMs": 108340,
+          "endMs": 108650,
+          "text": "worse "
+        },
+        {
+          "startMs": 108900,
+          "endMs": 109220,
+          "text": "has "
+        },
+        {
+          "startMs": 109220,
+          "endMs": 109530,
+          "text": "it "
+        },
+        {
+          "startMs": 109530,
+          "endMs": 111810,
+          "text": "worse"
+        }
+      ]
+    },
+    {
+      "text": "They say love is dead",
+      "startMs": 112300,
+      "endMs": 114300,
+      "words": [
+        {
+          "startMs": 112300,
+          "endMs": 112600,
+          "text": "They "
+        },
+        {
+          "startMs": 112600,
+          "endMs": 112880,
+          "text": "say "
+        },
+        {
+          "startMs": 112880,
+          "endMs": 113180,
+          "text": "love "
+        },
+        {
+          "startMs": 113180,
+          "endMs": 113490,
+          "text": "is "
+        },
+        {
+          "startMs": 113490,
+          "endMs": 114300,
+          "text": "dead"
+        }
+      ]
+    },
+    {
+      "text": "But you stay in my head",
+      "startMs": 114300,
+      "endMs": 116820,
+      "words": [
+        {
+          "startMs": 114300,
+          "endMs": 114620,
+          "text": "But "
+        },
+        {
+          "startMs": 114620,
+          "endMs": 114930,
+          "text": "you "
+        },
+        {
+          "startMs": 114930,
+          "endMs": 115260,
+          "text": "stay "
+        },
+        {
+          "startMs": 115260,
+          "endMs": 115540,
+          "text": "in "
+        },
+        {
+          "startMs": 115540,
+          "endMs": 115850,
+          "text": "my "
+        },
+        {
+          "startMs": 115850,
+          "endMs": 116820,
+          "text": "head"
+        }
+      ]
+    },
+    {
+      "text": "Twenty four seven twenty four",
+      "startMs": 116820,
+      "endMs": 120420,
+      "words": [
+        {
+          "startMs": 116820,
+          "endMs": 117440,
+          "text": "Twenty "
+        },
+        {
+          "startMs": 117440,
+          "endMs": 117770,
+          "text": "four "
+        },
+        {
+          "startMs": 118020,
+          "endMs": 118530,
+          "text": "seven "
+        },
+        {
+          "startMs": 119140,
+          "endMs": 119740,
+          "text": "twenty "
+        },
+        {
+          "startMs": 119740,
+          "endMs": 120420,
+          "text": "four"
+        }
+      ]
+    },
+    {
+      "text": "Anything I have is yours when we argue what's it for",
+      "startMs": 120420,
+      "endMs": 126180,
+      "words": [
+        {
+          "startMs": 120420,
+          "endMs": 120770,
+          "text": "Anything "
+        },
+        {
+          "startMs": 121260,
+          "endMs": 121580,
+          "text": "I "
+        },
+        {
+          "startMs": 121580,
+          "endMs": 121860,
+          "text": "have "
+        },
+        {
+          "startMs": 121860,
+          "endMs": 122170,
+          "text": "is "
+        },
+        {
+          "startMs": 122170,
+          "endMs": 122490,
+          "text": "yours "
+        },
+        {
+          "startMs": 122700,
+          "endMs": 123000,
+          "text": "when "
+        },
+        {
+          "startMs": 123000,
+          "endMs": 123290,
+          "text": "we "
+        },
+        {
+          "startMs": 123290,
+          "endMs": 123930,
+          "text": "argue "
+        },
+        {
+          "startMs": 123930,
+          "endMs": 124180,
+          "text": "what's "
+        },
+        {
+          "startMs": 124180,
+          "endMs": 124450,
+          "text": "it "
+        },
+        {
+          "startMs": 124450,
+          "endMs": 126180,
+          "text": "for"
+        }
+      ]
+    },
+    {
+      "text": "What's it for",
+      "startMs": 126180,
+      "endMs": 127620,
+      "words": [
+        {
+          "startMs": 126180,
+          "endMs": 126500,
+          "text": "What's "
+        },
+        {
+          "startMs": 126500,
+          "endMs": 126770,
+          "text": "it "
+        },
+        {
+          "startMs": 126770,
+          "endMs": 127620,
+          "text": "for"
+        }
+      ]
+    },
+    {
+      "text": "Oh I don't wanna lose",
+      "startMs": 127620,
+      "endMs": 131570,
+      "words": [
+        {
+          "startMs": 127620,
+          "endMs": 127940,
+          "text": "Oh "
+        },
+        {
+          "startMs": 127940,
+          "endMs": 128250,
+          "text": "I "
+        },
+        {
+          "startMs": 128250,
+          "endMs": 128580,
+          "text": "don't "
+        },
+        {
+          "startMs": 128580,
+          "endMs": 128890,
+          "text": "wanna "
+        },
+        {
+          "startMs": 129060,
+          "endMs": 131570,
+          "text": "lose"
+        }
+      ]
+    },
+    {
+      "text": "You",
+      "startMs": 133380,
+      "endMs": 135700,
+      "words": [
+        {
+          "startMs": 133380,
+          "endMs": 135700,
+          "text": "You"
+        }
+      ]
+    },
+    {
+      "text": "You oh I don't wanna lose",
+      "startMs": 135700,
+      "endMs": 140770,
+      "words": [
+        {
+          "startMs": 135700,
+          "endMs": 136050,
+          "text": "You "
+        },
+        {
+          "startMs": 136860,
+          "endMs": 137180,
+          "text": "oh "
+        },
+        {
+          "startMs": 137180,
+          "endMs": 137490,
+          "text": "I "
+        },
+        {
+          "startMs": 137490,
+          "endMs": 137820,
+          "text": "don't "
+        },
+        {
+          "startMs": 137820,
+          "endMs": 138130,
+          "text": "wanna "
+        },
+        {
+          "startMs": 138260,
+          "endMs": 140770,
+          "text": "lose"
+        }
+      ]
+    },
+    {
+      "text": "You",
+      "startMs": 142620,
+      "endMs": 144900,
+      "words": [
+        {
+          "startMs": 142620,
+          "endMs": 144900,
+          "text": "You"
+        }
+      ]
+    },
+    {
+      "text": "You",
+      "startMs": 144900,
+      "endMs": 147250,
+      "words": [
+        {
+          "startMs": 144900,
+          "endMs": 147250,
+          "text": "You"
+        }
+      ]
+    },
+    {
+      "startMs": 147250,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：Ceiba",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：Ceiba",
+          "startMs": 147250,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

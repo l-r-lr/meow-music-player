@@ -1,0 +1,531 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 290,
+      "text": "作曲：Rauli Yadith,Daniel Smith,John Olie",
+      "words": [
+        {
+          "text": "作曲：Rauli Yadith,Daniel Smith,John Olie",
+          "startMs": 0,
+          "endMs": 290
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 290,
+      "endMs": 580,
+      "text": "作词：Rauli Yadith,Daniel Smith,John Olie",
+      "words": [
+        {
+          "text": "作词：Rauli Yadith,Daniel Smith,John Olie",
+          "startMs": 290,
+          "endMs": 580
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "é DJ moleque bom",
+      "startMs": 580,
+      "endMs": 2310,
+      "words": [
+        {
+          "startMs": 580,
+          "endMs": 580,
+          "text": "é "
+        },
+        {
+          "startMs": 580,
+          "endMs": 1190,
+          "text": "DJ "
+        },
+        {
+          "startMs": 1190,
+          "endMs": 2020,
+          "text": "moleque "
+        },
+        {
+          "startMs": 2020,
+          "endMs": 2310,
+          "text": "bom"
+        }
+      ]
+    },
+    {
+      "text": "Ele tem experiência",
+      "startMs": 2360,
+      "endMs": 4590,
+      "words": [
+        {
+          "startMs": 2360,
+          "endMs": 2790,
+          "text": "Ele "
+        },
+        {
+          "startMs": 2840,
+          "endMs": 3300,
+          "text": "tem "
+        },
+        {
+          "startMs": 3300,
+          "endMs": 3740,
+          "text": "experi"
+        },
+        {
+          "startMs": 3740,
+          "endMs": 3740,
+          "text": "ê"
+        },
+        {
+          "startMs": 3740,
+          "endMs": 4590,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorrência",
+      "startMs": 4590,
+      "endMs": 6710,
+      "words": [
+        {
+          "startMs": 4590,
+          "endMs": 5370,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 5370,
+          "endMs": 5660,
+          "text": "a "
+        },
+        {
+          "startMs": 5660,
+          "endMs": 6150,
+          "text": "concorr"
+        },
+        {
+          "startMs": 6150,
+          "endMs": 6150,
+          "text": "ê"
+        },
+        {
+          "startMs": 6150,
+          "endMs": 6710,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "é DJ moleque é DJ moleque bom",
+      "startMs": 6720,
+      "endMs": 10110,
+      "words": [
+        {
+          "startMs": 6720,
+          "endMs": 6720,
+          "text": "é "
+        },
+        {
+          "startMs": 6720,
+          "endMs": 7390,
+          "text": "DJ "
+        },
+        {
+          "startMs": 7390,
+          "endMs": 8350,
+          "text": "moleque "
+        },
+        {
+          "startMs": 8350,
+          "endMs": 8350,
+          "text": "é "
+        },
+        {
+          "startMs": 8560,
+          "endMs": 8990,
+          "text": "DJ "
+        },
+        {
+          "startMs": 8990,
+          "endMs": 9780,
+          "text": "moleque "
+        },
+        {
+          "startMs": 9780,
+          "endMs": 10110,
+          "text": "bom"
+        }
+      ]
+    },
+    {
+      "text": "Ele tem experiência",
+      "startMs": 10160,
+      "endMs": 12350,
+      "words": [
+        {
+          "startMs": 10160,
+          "endMs": 10590,
+          "text": "Ele "
+        },
+        {
+          "startMs": 10640,
+          "endMs": 11060,
+          "text": "tem "
+        },
+        {
+          "startMs": 11060,
+          "endMs": 11460,
+          "text": "experi"
+        },
+        {
+          "startMs": 11460,
+          "endMs": 11460,
+          "text": "ê"
+        },
+        {
+          "startMs": 11460,
+          "endMs": 12350,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorrência",
+      "startMs": 12350,
+      "endMs": 14510,
+      "words": [
+        {
+          "startMs": 12350,
+          "endMs": 13130,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 13130,
+          "endMs": 13420,
+          "text": "a "
+        },
+        {
+          "startMs": 13420,
+          "endMs": 13860,
+          "text": "concorr"
+        },
+        {
+          "startMs": 13860,
+          "endMs": 13860,
+          "text": "ê"
+        },
+        {
+          "startMs": 13860,
+          "endMs": 14510,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "é D é DJ moleque bom",
+      "startMs": 14790,
+      "endMs": 16380,
+      "words": [
+        {
+          "startMs": 14790,
+          "endMs": 15020,
+          "text": "é "
+        },
+        {
+          "startMs": 15020,
+          "endMs": 15250,
+          "text": "D "
+        },
+        {
+          "startMs": 15250,
+          "endMs": 15490,
+          "text": "é "
+        },
+        {
+          "startMs": 15490,
+          "endMs": 15790,
+          "text": "DJ "
+        },
+        {
+          "startMs": 15790,
+          "endMs": 16080,
+          "text": "moleque "
+        },
+        {
+          "startMs": 16080,
+          "endMs": 16380,
+          "text": "bom"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorr ência",
+      "startMs": 17380,
+      "endMs": 19060,
+      "words": [
+        {
+          "startMs": 17380,
+          "endMs": 17670,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 17670,
+          "endMs": 18130,
+          "text": "a "
+        },
+        {
+          "startMs": 18130,
+          "endMs": 18590,
+          "text": "concorr "
+        },
+        {
+          "startMs": 18590,
+          "endMs": 18870,
+          "text": "ê"
+        },
+        {
+          "startMs": 18870,
+          "endMs": 19060,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorr ência",
+      "startMs": 19490,
+      "endMs": 21050,
+      "words": [
+        {
+          "startMs": 19490,
+          "endMs": 19760,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 19760,
+          "endMs": 20150,
+          "text": "a "
+        },
+        {
+          "startMs": 20150,
+          "endMs": 20590,
+          "text": "concorr "
+        },
+        {
+          "startMs": 20590,
+          "endMs": 20830,
+          "text": "ê"
+        },
+        {
+          "startMs": 20830,
+          "endMs": 21050,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorr ência",
+      "startMs": 21630,
+      "endMs": 23100,
+      "words": [
+        {
+          "startMs": 21630,
+          "endMs": 21880,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 21880,
+          "endMs": 22230,
+          "text": "a "
+        },
+        {
+          "startMs": 22230,
+          "endMs": 22670,
+          "text": "concorr "
+        },
+        {
+          "startMs": 22670,
+          "endMs": 22900,
+          "text": "ê"
+        },
+        {
+          "startMs": 22900,
+          "endMs": 23100,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Escu ência ência ência",
+      "startMs": 23440,
+      "endMs": 25190,
+      "words": [
+        {
+          "startMs": 23440,
+          "endMs": 23810,
+          "text": "Escu "
+        },
+        {
+          "startMs": 23810,
+          "endMs": 24050,
+          "text": "ê"
+        },
+        {
+          "startMs": 24050,
+          "endMs": 24270,
+          "text": "ncia "
+        },
+        {
+          "startMs": 24270,
+          "endMs": 24500,
+          "text": "ê"
+        },
+        {
+          "startMs": 24500,
+          "endMs": 24740,
+          "text": "ncia "
+        },
+        {
+          "startMs": 24740,
+          "endMs": 24960,
+          "text": "ê"
+        },
+        {
+          "startMs": 24960,
+          "endMs": 25190,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorr ência",
+      "startMs": 25850,
+      "endMs": 27380,
+      "words": [
+        {
+          "startMs": 25850,
+          "endMs": 26090,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 26090,
+          "endMs": 26360,
+          "text": "a "
+        },
+        {
+          "startMs": 26360,
+          "endMs": 26700,
+          "text": "concorr "
+        },
+        {
+          "startMs": 26700,
+          "endMs": 27040,
+          "text": "ê"
+        },
+        {
+          "startMs": 27040,
+          "endMs": 27380,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorr ência",
+      "startMs": 27880,
+      "endMs": 29430,
+      "words": [
+        {
+          "startMs": 27880,
+          "endMs": 28160,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 28160,
+          "endMs": 28460,
+          "text": "a "
+        },
+        {
+          "startMs": 28460,
+          "endMs": 28840,
+          "text": "concorr "
+        },
+        {
+          "startMs": 28840,
+          "endMs": 29150,
+          "text": "ê"
+        },
+        {
+          "startMs": 29150,
+          "endMs": 29430,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorr ência",
+      "startMs": 29960,
+      "endMs": 31440,
+      "words": [
+        {
+          "startMs": 29960,
+          "endMs": 30280,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 30280,
+          "endMs": 30610,
+          "text": "a "
+        },
+        {
+          "startMs": 30610,
+          "endMs": 30930,
+          "text": "concorr "
+        },
+        {
+          "startMs": 30930,
+          "endMs": 31200,
+          "text": "ê"
+        },
+        {
+          "startMs": 31200,
+          "endMs": 31440,
+          "text": "ncia"
+        }
+      ]
+    },
+    {
+      "text": "Esculacha a concorr ência",
+      "startMs": 31980,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 31980,
+          "endMs": 32290,
+          "text": "Esculacha "
+        },
+        {
+          "startMs": 32290,
+          "endMs": 32550,
+          "text": "a "
+        },
+        {
+          "startMs": 32550,
+          "endMs": 32870,
+          "text": "concorr "
+        },
+        {
+          "startMs": 32870,
+          "endMs": 33170,
+          "text": "ê"
+        },
+        {
+          "startMs": 33170,
+          "endMs": 33450,
+          "text": "ncia"
+        }
+      ]
+    }
+  ]
+}

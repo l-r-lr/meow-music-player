@@ -1,0 +1,247 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 20400,
+      "text": "作曲：Jack N. Hobbie",
+      "words": [
+        {
+          "text": "作曲：Jack N. Hobbie",
+          "startMs": 0,
+          "endMs": 20400
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 20400,
+      "endMs": 40800,
+      "text": "作词：Jack N. Hobbie",
+      "words": [
+        {
+          "text": "作词：Jack N. Hobbie",
+          "startMs": 20400,
+          "endMs": 40800
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "And he's playing first night that I'd been to that training",
+      "startMs": 40800,
+      "endMs": 45290,
+      "words": [
+        {
+          "startMs": 40800,
+          "endMs": 40850,
+          "text": "And "
+        },
+        {
+          "startMs": 40850,
+          "endMs": 41540,
+          "text": "he's "
+        },
+        {
+          "startMs": 41540,
+          "endMs": 42460,
+          "text": "playing "
+        },
+        {
+          "startMs": 42460,
+          "endMs": 42700,
+          "text": "first "
+        },
+        {
+          "startMs": 42930,
+          "endMs": 43240,
+          "text": "night "
+        },
+        {
+          "startMs": 43240,
+          "endMs": 43440,
+          "text": "that "
+        },
+        {
+          "startMs": 43440,
+          "endMs": 43550,
+          "text": "I'd "
+        },
+        {
+          "startMs": 43550,
+          "endMs": 43760,
+          "text": "been "
+        },
+        {
+          "startMs": 43760,
+          "endMs": 43900,
+          "text": "to "
+        },
+        {
+          "startMs": 43900,
+          "endMs": 44060,
+          "text": "that "
+        },
+        {
+          "startMs": 44060,
+          "endMs": 45290,
+          "text": "training"
+        }
+      ]
+    },
+    {
+      "text": "This part of strike to be on fire",
+      "startMs": 45290,
+      "endMs": 49050,
+      "words": [
+        {
+          "startMs": 45290,
+          "endMs": 45580,
+          "text": "This "
+        },
+        {
+          "startMs": 45580,
+          "endMs": 45840,
+          "text": "part "
+        },
+        {
+          "startMs": 45840,
+          "endMs": 46100,
+          "text": "of "
+        },
+        {
+          "startMs": 46100,
+          "endMs": 46540,
+          "text": "strike "
+        },
+        {
+          "startMs": 47330,
+          "endMs": 47600,
+          "text": "to "
+        },
+        {
+          "startMs": 47600,
+          "endMs": 47860,
+          "text": "be "
+        },
+        {
+          "startMs": 47860,
+          "endMs": 48140,
+          "text": "on "
+        },
+        {
+          "startMs": 48140,
+          "endMs": 49050,
+          "text": "fire"
+        }
+      ]
+    },
+    {
+      "text": "He's out on side, he's out on side",
+      "startMs": 49050,
+      "endMs": 53490,
+      "words": [
+        {
+          "startMs": 49050,
+          "endMs": 50190,
+          "text": "He's "
+        },
+        {
+          "startMs": 50190,
+          "endMs": 50300,
+          "text": "out "
+        },
+        {
+          "startMs": 50300,
+          "endMs": 50420,
+          "text": "on "
+        },
+        {
+          "startMs": 50420,
+          "endMs": 50540,
+          "text": "side, "
+        },
+        {
+          "startMs": 51170,
+          "endMs": 51750,
+          "text": "he's "
+        },
+        {
+          "startMs": 51750,
+          "endMs": 51900,
+          "text": "out "
+        },
+        {
+          "startMs": 51900,
+          "endMs": 52100,
+          "text": "on "
+        },
+        {
+          "startMs": 52170,
+          "endMs": 53490,
+          "text": "side"
+        }
+      ]
+    },
+    {
+      "text": "This part of strike to be on fire",
+      "startMs": 53490,
+      "endMs": 58620,
+      "words": [
+        {
+          "startMs": 53490,
+          "endMs": 53760,
+          "text": "This "
+        },
+        {
+          "startMs": 53760,
+          "endMs": 54020,
+          "text": "part "
+        },
+        {
+          "startMs": 54020,
+          "endMs": 54300,
+          "text": "of "
+        },
+        {
+          "startMs": 54300,
+          "endMs": 55560,
+          "text": "strike "
+        },
+        {
+          "startMs": 55560,
+          "endMs": 55820,
+          "text": "to "
+        },
+        {
+          "startMs": 55820,
+          "endMs": 56080,
+          "text": "be "
+        },
+        {
+          "startMs": 56080,
+          "endMs": 56340,
+          "text": "on "
+        },
+        {
+          "startMs": 56340,
+          "endMs": 58620,
+          "text": "fire"
+        }
+      ]
+    },
+    {
+      "startMs": 58620,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：小歪",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：小歪",
+          "startMs": 58620,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

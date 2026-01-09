@@ -1,0 +1,1854 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 15015,
+      "text": "作曲：Max Apostol",
+      "words": [
+        {
+          "text": "作曲：Max Apostol",
+          "startMs": 0,
+          "endMs": 15015
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "I'm swangin' around the",
+      "startMs": 15015,
+      "endMs": 15928,
+      "words": [
+        {
+          "startMs": 15015,
+          "endMs": 15270,
+          "text": "I'm "
+        },
+        {
+          "startMs": 15270,
+          "endMs": 15472,
+          "text": "swangin' "
+        },
+        {
+          "startMs": 15472,
+          "endMs": 15776,
+          "text": "around "
+        },
+        {
+          "startMs": 15776,
+          "endMs": 15928,
+          "text": "the"
+        }
+      ]
+    },
+    {
+      "text": "Corner like a n***a tryna get away",
+      "startMs": 15928,
+      "endMs": 18008,
+      "words": [
+        {
+          "startMs": 15928,
+          "endMs": 16283,
+          "text": "Corner "
+        },
+        {
+          "startMs": 16283,
+          "endMs": 16586,
+          "text": "like "
+        },
+        {
+          "startMs": 16586,
+          "endMs": 17043,
+          "text": "a "
+        },
+        {
+          "startMs": 17043,
+          "endMs": 17246,
+          "text": "n***a "
+        },
+        {
+          "startMs": 17246,
+          "endMs": 17448,
+          "text": "tryna "
+        },
+        {
+          "startMs": 17448,
+          "endMs": 17601,
+          "text": "get "
+        },
+        {
+          "startMs": 17601,
+          "endMs": 18008,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "But I'm all good I'm just",
+      "startMs": 18210,
+      "endMs": 20280,
+      "words": [
+        {
+          "startMs": 18210,
+          "endMs": 18362,
+          "text": "But "
+        },
+        {
+          "startMs": 18362,
+          "endMs": 18818,
+          "text": "I'm "
+        },
+        {
+          "startMs": 18818,
+          "endMs": 19019,
+          "text": "all "
+        },
+        {
+          "startMs": 19019,
+          "endMs": 19170,
+          "text": "good "
+        },
+        {
+          "startMs": 19170,
+          "endMs": 19724,
+          "text": "I'm "
+        },
+        {
+          "startMs": 19724,
+          "endMs": 20280,
+          "text": "just"
+        }
+      ]
+    },
+    {
+      "text": "Tryna get to my partner place",
+      "startMs": 20280,
+      "endMs": 21998,
+      "words": [
+        {
+          "startMs": 20280,
+          "endMs": 20634,
+          "text": "Tryna "
+        },
+        {
+          "startMs": 20634,
+          "endMs": 20735,
+          "text": "get "
+        },
+        {
+          "startMs": 20735,
+          "endMs": 20887,
+          "text": "to "
+        },
+        {
+          "startMs": 20887,
+          "endMs": 21189,
+          "text": "my "
+        },
+        {
+          "startMs": 21189,
+          "endMs": 21644,
+          "text": "partner "
+        },
+        {
+          "startMs": 21644,
+          "endMs": 21998,
+          "text": "place"
+        }
+      ]
+    },
+    {
+      "text": "Blunts finna be rolled",
+      "startMs": 21998,
+      "endMs": 23562,
+      "words": [
+        {
+          "startMs": 21998,
+          "endMs": 22350,
+          "text": "Blunts "
+        },
+        {
+          "startMs": 22350,
+          "endMs": 22754,
+          "text": "finna "
+        },
+        {
+          "startMs": 22754,
+          "endMs": 22956,
+          "text": "be "
+        },
+        {
+          "startMs": 22956,
+          "endMs": 23562,
+          "text": "rolled"
+        }
+      ]
+    },
+    {
+      "text": "You should see the grin up on my face",
+      "startMs": 23562,
+      "endMs": 25582,
+      "words": [
+        {
+          "startMs": 23562,
+          "endMs": 23765,
+          "text": "You "
+        },
+        {
+          "startMs": 23765,
+          "endMs": 23965,
+          "text": "should "
+        },
+        {
+          "startMs": 23965,
+          "endMs": 24118,
+          "text": "see "
+        },
+        {
+          "startMs": 24118,
+          "endMs": 24320,
+          "text": "the "
+        },
+        {
+          "startMs": 24320,
+          "endMs": 24522,
+          "text": "grin "
+        },
+        {
+          "startMs": 24522,
+          "endMs": 24672,
+          "text": "up "
+        },
+        {
+          "startMs": 24672,
+          "endMs": 24974,
+          "text": "on "
+        },
+        {
+          "startMs": 24974,
+          "endMs": 25328,
+          "text": "my "
+        },
+        {
+          "startMs": 25328,
+          "endMs": 25582,
+          "text": "face"
+        }
+      ]
+    },
+    {
+      "text": "And girls hitting me up like baby can we blow today",
+      "startMs": 25582,
+      "endMs": 28919,
+      "words": [
+        {
+          "startMs": 25582,
+          "endMs": 25783,
+          "text": "And "
+        },
+        {
+          "startMs": 25783,
+          "endMs": 26188,
+          "text": "girls "
+        },
+        {
+          "startMs": 26188,
+          "endMs": 26491,
+          "text": "hitting "
+        },
+        {
+          "startMs": 26491,
+          "endMs": 26894,
+          "text": "me "
+        },
+        {
+          "startMs": 26894,
+          "endMs": 27247,
+          "text": "up "
+        },
+        {
+          "startMs": 27247,
+          "endMs": 27604,
+          "text": "like "
+        },
+        {
+          "startMs": 27604,
+          "endMs": 27958,
+          "text": "baby "
+        },
+        {
+          "startMs": 27958,
+          "endMs": 28059,
+          "text": "can "
+        },
+        {
+          "startMs": 28059,
+          "endMs": 28310,
+          "text": "we "
+        },
+        {
+          "startMs": 28310,
+          "endMs": 28716,
+          "text": "blow "
+        },
+        {
+          "startMs": 28716,
+          "endMs": 28919,
+          "text": "today"
+        }
+      ]
+    },
+    {
+      "text": "You know I'm told 'em yeah",
+      "startMs": 29527,
+      "endMs": 30943,
+      "words": [
+        {
+          "startMs": 29527,
+          "endMs": 29680,
+          "text": "You "
+        },
+        {
+          "startMs": 29680,
+          "endMs": 29885,
+          "text": "know "
+        },
+        {
+          "startMs": 29885,
+          "endMs": 30036,
+          "text": "I'm "
+        },
+        {
+          "startMs": 30036,
+          "endMs": 30438,
+          "text": "told "
+        },
+        {
+          "startMs": 30438,
+          "endMs": 30590,
+          "text": "'em "
+        },
+        {
+          "startMs": 30590,
+          "endMs": 30943,
+          "text": "yeah"
+        }
+      ]
+    },
+    {
+      "text": "'Cause they exotic and they rare",
+      "startMs": 30943,
+      "endMs": 32862,
+      "words": [
+        {
+          "startMs": 30943,
+          "endMs": 31095,
+          "text": "'Cause "
+        },
+        {
+          "startMs": 31095,
+          "endMs": 31448,
+          "text": "they "
+        },
+        {
+          "startMs": 31448,
+          "endMs": 31803,
+          "text": "exotic "
+        },
+        {
+          "startMs": 31803,
+          "endMs": 31954,
+          "text": "and "
+        },
+        {
+          "startMs": 31954,
+          "endMs": 32307,
+          "text": "they "
+        },
+        {
+          "startMs": 32307,
+          "endMs": 32862,
+          "text": "rare"
+        }
+      ]
+    },
+    {
+      "text": "And all of them only wear their own d**n hair",
+      "startMs": 32862,
+      "endMs": 35990,
+      "words": [
+        {
+          "startMs": 32862,
+          "endMs": 33064,
+          "text": "And "
+        },
+        {
+          "startMs": 33064,
+          "endMs": 33215,
+          "text": "all "
+        },
+        {
+          "startMs": 33215,
+          "endMs": 33770,
+          "text": "of "
+        },
+        {
+          "startMs": 33770,
+          "endMs": 34326,
+          "text": "them "
+        },
+        {
+          "startMs": 34326,
+          "endMs": 34728,
+          "text": "only "
+        },
+        {
+          "startMs": 34728,
+          "endMs": 34981,
+          "text": "wear "
+        },
+        {
+          "startMs": 34981,
+          "endMs": 35182,
+          "text": "their "
+        },
+        {
+          "startMs": 35182,
+          "endMs": 35334,
+          "text": "own "
+        },
+        {
+          "startMs": 35334,
+          "endMs": 35789,
+          "text": "d**n "
+        },
+        {
+          "startMs": 35789,
+          "endMs": 35990,
+          "text": "hair"
+        }
+      ]
+    },
+    {
+      "text": "I'm good in my hood but it's the jungle like the woods",
+      "startMs": 36529,
+      "endMs": 39663,
+      "words": [
+        {
+          "startMs": 36529,
+          "endMs": 36731,
+          "text": "I'm "
+        },
+        {
+          "startMs": 36731,
+          "endMs": 37034,
+          "text": "good "
+        },
+        {
+          "startMs": 37034,
+          "endMs": 37288,
+          "text": "in "
+        },
+        {
+          "startMs": 37288,
+          "endMs": 37439,
+          "text": "my "
+        },
+        {
+          "startMs": 37439,
+          "endMs": 37997,
+          "text": "hood "
+        },
+        {
+          "startMs": 37997,
+          "endMs": 38250,
+          "text": "but "
+        },
+        {
+          "startMs": 38250,
+          "endMs": 38602,
+          "text": "it's "
+        },
+        {
+          "startMs": 38602,
+          "endMs": 38805,
+          "text": "the "
+        },
+        {
+          "startMs": 38805,
+          "endMs": 39105,
+          "text": "jungle "
+        },
+        {
+          "startMs": 39105,
+          "endMs": 39308,
+          "text": "like "
+        },
+        {
+          "startMs": 39308,
+          "endMs": 39460,
+          "text": "the "
+        },
+        {
+          "startMs": 39460,
+          "endMs": 39663,
+          "text": "woods"
+        }
+      ]
+    },
+    {
+      "text": "I'd help you if I could but I won't 'cause I shouldn't",
+      "startMs": 40218,
+      "endMs": 44011,
+      "words": [
+        {
+          "startMs": 40218,
+          "endMs": 40421,
+          "text": "I'd "
+        },
+        {
+          "startMs": 40421,
+          "endMs": 40724,
+          "text": "help "
+        },
+        {
+          "startMs": 40724,
+          "endMs": 40977,
+          "text": "you "
+        },
+        {
+          "startMs": 40977,
+          "endMs": 41129,
+          "text": "if "
+        },
+        {
+          "startMs": 41129,
+          "endMs": 41431,
+          "text": "I "
+        },
+        {
+          "startMs": 41431,
+          "endMs": 41683,
+          "text": "could "
+        },
+        {
+          "startMs": 41683,
+          "endMs": 42036,
+          "text": "but "
+        },
+        {
+          "startMs": 42036,
+          "endMs": 42341,
+          "text": "I "
+        },
+        {
+          "startMs": 42341,
+          "endMs": 42592,
+          "text": "won't "
+        },
+        {
+          "startMs": 42592,
+          "endMs": 42948,
+          "text": "'cause "
+        },
+        {
+          "startMs": 42948,
+          "endMs": 43150,
+          "text": "I "
+        },
+        {
+          "startMs": 43150,
+          "endMs": 44011,
+          "text": "shouldn't"
+        }
+      ]
+    },
+    {
+      "text": "And all you n***as lame if you still out here shooting",
+      "startMs": 44011,
+      "endMs": 47643,
+      "words": [
+        {
+          "startMs": 44011,
+          "endMs": 44213,
+          "text": "And "
+        },
+        {
+          "startMs": 44213,
+          "endMs": 44364,
+          "text": "all "
+        },
+        {
+          "startMs": 44364,
+          "endMs": 44567,
+          "text": "you "
+        },
+        {
+          "startMs": 44567,
+          "endMs": 45020,
+          "text": "n***as "
+        },
+        {
+          "startMs": 45020,
+          "endMs": 45374,
+          "text": "lame "
+        },
+        {
+          "startMs": 45374,
+          "endMs": 45524,
+          "text": "if "
+        },
+        {
+          "startMs": 45524,
+          "endMs": 45778,
+          "text": "you "
+        },
+        {
+          "startMs": 45778,
+          "endMs": 46232,
+          "text": "still "
+        },
+        {
+          "startMs": 46232,
+          "endMs": 46485,
+          "text": "out "
+        },
+        {
+          "startMs": 46485,
+          "endMs": 46887,
+          "text": "here "
+        },
+        {
+          "startMs": 46887,
+          "endMs": 47643,
+          "text": "shooting"
+        }
+      ]
+    },
+    {
+      "text": "I'd rather throw these hands and beat a ***** n***a stupid",
+      "startMs": 47643,
+      "endMs": 50979,
+      "words": [
+        {
+          "startMs": 47643,
+          "endMs": 47794,
+          "text": "I'd "
+        },
+        {
+          "startMs": 47794,
+          "endMs": 47896,
+          "text": "rather "
+        },
+        {
+          "startMs": 47896,
+          "endMs": 48551,
+          "text": "throw "
+        },
+        {
+          "startMs": 48551,
+          "endMs": 48855,
+          "text": "these "
+        },
+        {
+          "startMs": 48855,
+          "endMs": 49159,
+          "text": "hands "
+        },
+        {
+          "startMs": 49159,
+          "endMs": 49565,
+          "text": "and "
+        },
+        {
+          "startMs": 49565,
+          "endMs": 49717,
+          "text": "beat "
+        },
+        {
+          "startMs": 49717,
+          "endMs": 49868,
+          "text": "a "
+        },
+        {
+          "startMs": 49868,
+          "endMs": 50474,
+          "text": "***** "
+        },
+        {
+          "startMs": 50474,
+          "endMs": 50676,
+          "text": "n***a "
+        },
+        {
+          "startMs": 50676,
+          "endMs": 50979,
+          "text": "stupid"
+        }
+      ]
+    },
+    {
+      "text": "Then ride with my dog to the godd**n mall",
+      "startMs": 51382,
+      "endMs": 54366,
+      "words": [
+        {
+          "startMs": 51382,
+          "endMs": 51535,
+          "text": "Then "
+        },
+        {
+          "startMs": 51535,
+          "endMs": 51889,
+          "text": "ride "
+        },
+        {
+          "startMs": 51889,
+          "endMs": 52041,
+          "text": "with "
+        },
+        {
+          "startMs": 52041,
+          "endMs": 52345,
+          "text": "my "
+        },
+        {
+          "startMs": 52345,
+          "endMs": 52698,
+          "text": "dog "
+        },
+        {
+          "startMs": 52698,
+          "endMs": 52952,
+          "text": "to "
+        },
+        {
+          "startMs": 52952,
+          "endMs": 53103,
+          "text": "the "
+        },
+        {
+          "startMs": 53103,
+          "endMs": 54163,
+          "text": "godd**n "
+        },
+        {
+          "startMs": 54163,
+          "endMs": 54366,
+          "text": "mall"
+        }
+      ]
+    },
+    {
+      "text": "But just to get some food",
+      "startMs": 55124,
+      "endMs": 56437,
+      "words": [
+        {
+          "startMs": 55124,
+          "endMs": 55275,
+          "text": "But "
+        },
+        {
+          "startMs": 55275,
+          "endMs": 55578,
+          "text": "just "
+        },
+        {
+          "startMs": 55578,
+          "endMs": 55729,
+          "text": "to "
+        },
+        {
+          "startMs": 55729,
+          "endMs": 55931,
+          "text": "get "
+        },
+        {
+          "startMs": 55931,
+          "endMs": 56084,
+          "text": "some "
+        },
+        {
+          "startMs": 56084,
+          "endMs": 56437,
+          "text": "food"
+        }
+      ]
+    },
+    {
+      "text": "'Cause I don't shop for sh*t at all",
+      "startMs": 56814,
+      "endMs": 58180,
+      "words": [
+        {
+          "startMs": 56814,
+          "endMs": 56966,
+          "text": "'Cause "
+        },
+        {
+          "startMs": 56966,
+          "endMs": 57119,
+          "text": "I "
+        },
+        {
+          "startMs": 57119,
+          "endMs": 57270,
+          "text": "don't "
+        },
+        {
+          "startMs": 57270,
+          "endMs": 57472,
+          "text": "shop "
+        },
+        {
+          "startMs": 57472,
+          "endMs": 57623,
+          "text": "for "
+        },
+        {
+          "startMs": 57623,
+          "endMs": 57826,
+          "text": "sh*t "
+        },
+        {
+          "startMs": 57826,
+          "endMs": 57978,
+          "text": "at "
+        },
+        {
+          "startMs": 57978,
+          "endMs": 58180,
+          "text": "all"
+        }
+      ]
+    },
+    {
+      "text": "Most I'll buy some draw's",
+      "startMs": 58889,
+      "endMs": 60352,
+      "words": [
+        {
+          "startMs": 58889,
+          "endMs": 59091,
+          "text": "Most "
+        },
+        {
+          "startMs": 59091,
+          "endMs": 59293,
+          "text": "I'll "
+        },
+        {
+          "startMs": 59293,
+          "endMs": 59594,
+          "text": "buy "
+        },
+        {
+          "startMs": 59594,
+          "endMs": 59795,
+          "text": "some "
+        },
+        {
+          "startMs": 59795,
+          "endMs": 60352,
+          "text": "draw's"
+        }
+      ]
+    },
+    {
+      "text": "Black or white tee but that's all",
+      "startMs": 60352,
+      "endMs": 62325,
+      "words": [
+        {
+          "startMs": 60352,
+          "endMs": 60657,
+          "text": "Black "
+        },
+        {
+          "startMs": 60657,
+          "endMs": 60808,
+          "text": "or "
+        },
+        {
+          "startMs": 60808,
+          "endMs": 61009,
+          "text": "white "
+        },
+        {
+          "startMs": 61009,
+          "endMs": 61161,
+          "text": "tee "
+        },
+        {
+          "startMs": 61161,
+          "endMs": 61465,
+          "text": "but "
+        },
+        {
+          "startMs": 61465,
+          "endMs": 61818,
+          "text": "that's "
+        },
+        {
+          "startMs": 61818,
+          "endMs": 62325,
+          "text": "all"
+        }
+      ]
+    },
+    {
+      "text": "Ain't tryna' take no calls",
+      "startMs": 62325,
+      "endMs": 64147,
+      "words": [
+        {
+          "startMs": 62325,
+          "endMs": 62730,
+          "text": "Ain't "
+        },
+        {
+          "startMs": 62730,
+          "endMs": 63084,
+          "text": "tryna' "
+        },
+        {
+          "startMs": 63084,
+          "endMs": 63236,
+          "text": "take "
+        },
+        {
+          "startMs": 63236,
+          "endMs": 63693,
+          "text": "no "
+        },
+        {
+          "startMs": 63693,
+          "endMs": 64147,
+          "text": "calls"
+        }
+      ]
+    },
+    {
+      "text": "***** don't bother me at all",
+      "startMs": 64147,
+      "endMs": 65865,
+      "words": [
+        {
+          "startMs": 64147,
+          "endMs": 64652,
+          "text": "***** "
+        },
+        {
+          "startMs": 64652,
+          "endMs": 64905,
+          "text": "don't "
+        },
+        {
+          "startMs": 64905,
+          "endMs": 65259,
+          "text": "bother "
+        },
+        {
+          "startMs": 65259,
+          "endMs": 65410,
+          "text": "me "
+        },
+        {
+          "startMs": 65410,
+          "endMs": 65562,
+          "text": "at "
+        },
+        {
+          "startMs": 65562,
+          "endMs": 65865,
+          "text": "all"
+        }
+      ]
+    },
+    {
+      "text": "And all you n***as lame if",
+      "startMs": 66169,
+      "endMs": 67786,
+      "words": [
+        {
+          "startMs": 66169,
+          "endMs": 66320,
+          "text": "And "
+        },
+        {
+          "startMs": 66320,
+          "endMs": 66471,
+          "text": "all "
+        },
+        {
+          "startMs": 66471,
+          "endMs": 66977,
+          "text": "you "
+        },
+        {
+          "startMs": 66977,
+          "endMs": 67331,
+          "text": "n***as "
+        },
+        {
+          "startMs": 67331,
+          "endMs": 67583,
+          "text": "lame "
+        },
+        {
+          "startMs": 67583,
+          "endMs": 67786,
+          "text": "if"
+        }
+      ]
+    },
+    {
+      "text": "You still out here shooting",
+      "startMs": 67786,
+      "endMs": 69299,
+      "words": [
+        {
+          "startMs": 67786,
+          "endMs": 67937,
+          "text": "You "
+        },
+        {
+          "startMs": 67937,
+          "endMs": 68340,
+          "text": "still "
+        },
+        {
+          "startMs": 68340,
+          "endMs": 68593,
+          "text": "out "
+        },
+        {
+          "startMs": 68593,
+          "endMs": 68894,
+          "text": "here "
+        },
+        {
+          "startMs": 68894,
+          "endMs": 69299,
+          "text": "shooting"
+        }
+      ]
+    },
+    {
+      "text": "I'd rather throw these hands",
+      "startMs": 69803,
+      "endMs": 71473,
+      "words": [
+        {
+          "startMs": 69803,
+          "endMs": 69954,
+          "text": "I'd "
+        },
+        {
+          "startMs": 69954,
+          "endMs": 70309,
+          "text": "rather "
+        },
+        {
+          "startMs": 70309,
+          "endMs": 70763,
+          "text": "throw "
+        },
+        {
+          "startMs": 70763,
+          "endMs": 71065,
+          "text": "these "
+        },
+        {
+          "startMs": 71065,
+          "endMs": 71473,
+          "text": "hands"
+        }
+      ]
+    },
+    {
+      "text": "And beat a b***h n***a stupid",
+      "startMs": 71696,
+      "endMs": 73162,
+      "words": [
+        {
+          "startMs": 71696,
+          "endMs": 71849,
+          "text": "And "
+        },
+        {
+          "startMs": 71849,
+          "endMs": 72052,
+          "text": "beat "
+        },
+        {
+          "startMs": 72052,
+          "endMs": 72204,
+          "text": "a "
+        },
+        {
+          "startMs": 72204,
+          "endMs": 72456,
+          "text": "b***h "
+        },
+        {
+          "startMs": 72456,
+          "endMs": 72759,
+          "text": "n***a "
+        },
+        {
+          "startMs": 72759,
+          "endMs": 73162,
+          "text": "stupid"
+        }
+      ]
+    },
+    {
+      "text": "Yeah ho yeah ho yeah ***** we",
+      "startMs": 73745,
+      "endMs": 76678,
+      "words": [
+        {
+          "startMs": 73745,
+          "endMs": 73897,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 73897,
+          "endMs": 74353,
+          "text": "ho "
+        },
+        {
+          "startMs": 74353,
+          "endMs": 75161,
+          "text": "yeah "
+        },
+        {
+          "startMs": 75161,
+          "endMs": 75616,
+          "text": "ho "
+        },
+        {
+          "startMs": 75616,
+          "endMs": 76020,
+          "text": "yeah "
+        },
+        {
+          "startMs": 76020,
+          "endMs": 76374,
+          "text": "***** "
+        },
+        {
+          "startMs": 76374,
+          "endMs": 76678,
+          "text": "we"
+        }
+      ]
+    },
+    {
+      "text": "We the ****",
+      "startMs": 76678,
+      "endMs": 77435,
+      "words": [
+        {
+          "startMs": 76678,
+          "endMs": 76830,
+          "text": "We "
+        },
+        {
+          "startMs": 76830,
+          "endMs": 76981,
+          "text": "the "
+        },
+        {
+          "startMs": 76981,
+          "endMs": 77435,
+          "text": "****"
+        }
+      ]
+    },
+    {
+      "text": "Lollipop a*s n***as",
+      "startMs": 77435,
+      "endMs": 78598,
+      "words": [
+        {
+          "startMs": 77435,
+          "endMs": 77638,
+          "text": "Lollipop "
+        },
+        {
+          "startMs": 77638,
+          "endMs": 78092,
+          "text": "a*s "
+        },
+        {
+          "startMs": 78092,
+          "endMs": 78598,
+          "text": "n***as"
+        }
+      ]
+    },
+    {
+      "text": "Y'all just a bunch of licks",
+      "startMs": 79052,
+      "endMs": 80773,
+      "words": [
+        {
+          "startMs": 79052,
+          "endMs": 79204,
+          "text": "Y'all "
+        },
+        {
+          "startMs": 79204,
+          "endMs": 79608,
+          "text": "just "
+        },
+        {
+          "startMs": 79608,
+          "endMs": 80013,
+          "text": "a "
+        },
+        {
+          "startMs": 80013,
+          "endMs": 80215,
+          "text": "bunch "
+        },
+        {
+          "startMs": 80215,
+          "endMs": 80621,
+          "text": "of "
+        },
+        {
+          "startMs": 80621,
+          "endMs": 80773,
+          "text": "licks"
+        }
+      ]
+    },
+    {
+      "text": "Everywhere I go n***as",
+      "startMs": 81279,
+      "endMs": 82543,
+      "words": [
+        {
+          "startMs": 81279,
+          "endMs": 81682,
+          "text": "Everywhere "
+        },
+        {
+          "startMs": 81682,
+          "endMs": 81884,
+          "text": "I "
+        },
+        {
+          "startMs": 81884,
+          "endMs": 82339,
+          "text": "go "
+        },
+        {
+          "startMs": 82339,
+          "endMs": 82543,
+          "text": "n***as"
+        }
+      ]
+    },
+    {
+      "text": "Always tryna' slide some sh*t",
+      "startMs": 82813,
+      "endMs": 84480,
+      "words": [
+        {
+          "startMs": 82813,
+          "endMs": 83167,
+          "text": "Always "
+        },
+        {
+          "startMs": 83167,
+          "endMs": 83521,
+          "text": "tryna' "
+        },
+        {
+          "startMs": 83521,
+          "endMs": 84026,
+          "text": "slide "
+        },
+        {
+          "startMs": 84026,
+          "endMs": 84178,
+          "text": "some "
+        },
+        {
+          "startMs": 84178,
+          "endMs": 84480,
+          "text": "sh*t"
+        }
+      ]
+    },
+    {
+      "text": "Quarter ounce a*s n***a",
+      "startMs": 84835,
+      "endMs": 86656,
+      "words": [
+        {
+          "startMs": 84835,
+          "endMs": 85340,
+          "text": "Quarter "
+        },
+        {
+          "startMs": 85340,
+          "endMs": 85695,
+          "text": "ounce "
+        },
+        {
+          "startMs": 85695,
+          "endMs": 85999,
+          "text": "a*s "
+        },
+        {
+          "startMs": 85999,
+          "endMs": 86656,
+          "text": "n***a"
+        }
+      ]
+    },
+    {
+      "text": "Claim he move a bunch of bricks",
+      "startMs": 86656,
+      "endMs": 88069,
+      "words": [
+        {
+          "startMs": 86656,
+          "endMs": 87010,
+          "text": "Claim "
+        },
+        {
+          "startMs": 87010,
+          "endMs": 87161,
+          "text": "he "
+        },
+        {
+          "startMs": 87161,
+          "endMs": 87363,
+          "text": "move "
+        },
+        {
+          "startMs": 87363,
+          "endMs": 87563,
+          "text": "a "
+        },
+        {
+          "startMs": 87563,
+          "endMs": 87765,
+          "text": "bunch "
+        },
+        {
+          "startMs": 87765,
+          "endMs": 87919,
+          "text": "of "
+        },
+        {
+          "startMs": 87919,
+          "endMs": 88069,
+          "text": "bricks"
+        }
+      ]
+    },
+    {
+      "text": "Yeah ho yeah ho yeah ho yeah ho",
+      "startMs": 92525,
+      "endMs": 95510,
+      "words": [
+        {
+          "startMs": 92525,
+          "endMs": 92778,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 92778,
+          "endMs": 93032,
+          "text": "ho "
+        },
+        {
+          "startMs": 93032,
+          "endMs": 93587,
+          "text": "yeah "
+        },
+        {
+          "startMs": 93587,
+          "endMs": 93992,
+          "text": "ho "
+        },
+        {
+          "startMs": 93992,
+          "endMs": 94196,
+          "text": "yeah "
+        },
+        {
+          "startMs": 94196,
+          "endMs": 94904,
+          "text": "ho "
+        },
+        {
+          "startMs": 94904,
+          "endMs": 95107,
+          "text": "yeah "
+        },
+        {
+          "startMs": 95107,
+          "endMs": 95510,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "Every little stay ho",
+      "startMs": 95917,
+      "endMs": 97382,
+      "words": [
+        {
+          "startMs": 95917,
+          "endMs": 96625,
+          "text": "Every "
+        },
+        {
+          "startMs": 96625,
+          "endMs": 96777,
+          "text": "little "
+        },
+        {
+          "startMs": 96777,
+          "endMs": 97180,
+          "text": "stay "
+        },
+        {
+          "startMs": 97180,
+          "endMs": 97382,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "Always at the yeah ho",
+      "startMs": 97736,
+      "endMs": 99252,
+      "words": [
+        {
+          "startMs": 97736,
+          "endMs": 98089,
+          "text": "Always "
+        },
+        {
+          "startMs": 98089,
+          "endMs": 98292,
+          "text": "at "
+        },
+        {
+          "startMs": 98292,
+          "endMs": 98443,
+          "text": "the "
+        },
+        {
+          "startMs": 98443,
+          "endMs": 99049,
+          "text": "yeah "
+        },
+        {
+          "startMs": 99049,
+          "endMs": 99252,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "Every little stay ho",
+      "startMs": 99555,
+      "endMs": 101071,
+      "words": [
+        {
+          "startMs": 99555,
+          "endMs": 99808,
+          "text": "Every "
+        },
+        {
+          "startMs": 99808,
+          "endMs": 100161,
+          "text": "little "
+        },
+        {
+          "startMs": 100161,
+          "endMs": 100870,
+          "text": "stay "
+        },
+        {
+          "startMs": 100870,
+          "endMs": 101071,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "Finding on yeah ho",
+      "startMs": 101324,
+      "endMs": 102890,
+      "words": [
+        {
+          "startMs": 101324,
+          "endMs": 101778,
+          "text": "Finding "
+        },
+        {
+          "startMs": 101778,
+          "endMs": 102232,
+          "text": "on "
+        },
+        {
+          "startMs": 102232,
+          "endMs": 102688,
+          "text": "yeah "
+        },
+        {
+          "startMs": 102688,
+          "endMs": 102890,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "Make up on the say ho",
+      "startMs": 103446,
+      "endMs": 104708,
+      "words": [
+        {
+          "startMs": 103446,
+          "endMs": 103699,
+          "text": "Make "
+        },
+        {
+          "startMs": 103699,
+          "endMs": 103851,
+          "text": "up "
+        },
+        {
+          "startMs": 103851,
+          "endMs": 104003,
+          "text": "on "
+        },
+        {
+          "startMs": 104003,
+          "endMs": 104204,
+          "text": "the "
+        },
+        {
+          "startMs": 104204,
+          "endMs": 104507,
+          "text": "say "
+        },
+        {
+          "startMs": 104507,
+          "endMs": 104708,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "Finding on the stay ho",
+      "startMs": 105011,
+      "endMs": 106625,
+      "words": [
+        {
+          "startMs": 105011,
+          "endMs": 105516,
+          "text": "Finding "
+        },
+        {
+          "startMs": 105516,
+          "endMs": 105666,
+          "text": "on "
+        },
+        {
+          "startMs": 105666,
+          "endMs": 105919,
+          "text": "the "
+        },
+        {
+          "startMs": 105919,
+          "endMs": 106422,
+          "text": "stay "
+        },
+        {
+          "startMs": 106422,
+          "endMs": 106625,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "I just single yeah ho",
+      "startMs": 106928,
+      "endMs": 108396,
+      "words": [
+        {
+          "startMs": 106928,
+          "endMs": 107081,
+          "text": "I "
+        },
+        {
+          "startMs": 107081,
+          "endMs": 107232,
+          "text": "just "
+        },
+        {
+          "startMs": 107232,
+          "endMs": 107940,
+          "text": "single "
+        },
+        {
+          "startMs": 107940,
+          "endMs": 108093,
+          "text": "yeah "
+        },
+        {
+          "startMs": 108093,
+          "endMs": 108396,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "Yeah been some yeah ho",
+      "startMs": 109053,
+      "endMs": 110466,
+      "words": [
+        {
+          "startMs": 109053,
+          "endMs": 109255,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 109255,
+          "endMs": 109707,
+          "text": "been "
+        },
+        {
+          "startMs": 109707,
+          "endMs": 109860,
+          "text": "some "
+        },
+        {
+          "startMs": 109860,
+          "endMs": 110264,
+          "text": "yeah "
+        },
+        {
+          "startMs": 110264,
+          "endMs": 110466,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "Yeah been some yeah ho",
+      "startMs": 110869,
+      "endMs": 112894,
+      "words": [
+        {
+          "startMs": 110869,
+          "endMs": 111274,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 111274,
+          "endMs": 111475,
+          "text": "been "
+        },
+        {
+          "startMs": 111475,
+          "endMs": 111779,
+          "text": "some "
+        },
+        {
+          "startMs": 111779,
+          "endMs": 112336,
+          "text": "yeah "
+        },
+        {
+          "startMs": 112336,
+          "endMs": 112894,
+          "text": "ho"
+        }
+      ]
+    },
+    {
+      "text": "I'm swangin' around the corner",
+      "startMs": 113197,
+      "endMs": 115173,
+      "words": [
+        {
+          "startMs": 113197,
+          "endMs": 113398,
+          "text": "I'm "
+        },
+        {
+          "startMs": 113398,
+          "endMs": 113805,
+          "text": "swangin' "
+        },
+        {
+          "startMs": 113805,
+          "endMs": 114158,
+          "text": "around "
+        },
+        {
+          "startMs": 114158,
+          "endMs": 114311,
+          "text": "the "
+        },
+        {
+          "startMs": 114311,
+          "endMs": 115173,
+          "text": "corner"
+        }
+      ]
+    },
+    {
+      "text": "Like a n***a tryna get away",
+      "startMs": 115173,
+      "endMs": 118004,
+      "words": [
+        {
+          "startMs": 115173,
+          "endMs": 115376,
+          "text": "Like "
+        },
+        {
+          "startMs": 115376,
+          "endMs": 115527,
+          "text": "a "
+        },
+        {
+          "startMs": 115527,
+          "endMs": 116034,
+          "text": "n***a "
+        },
+        {
+          "startMs": 116034,
+          "endMs": 116591,
+          "text": "tryna "
+        },
+        {
+          "startMs": 116591,
+          "endMs": 117348,
+          "text": "get "
+        },
+        {
+          "startMs": 117348,
+          "endMs": 118004,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "But I'm all good",
+      "startMs": 118004,
+      "endMs": 119574,
+      "words": [
+        {
+          "startMs": 118004,
+          "endMs": 118358,
+          "text": "But "
+        },
+        {
+          "startMs": 118358,
+          "endMs": 118762,
+          "text": "I'm "
+        },
+        {
+          "startMs": 118762,
+          "endMs": 119269,
+          "text": "all "
+        },
+        {
+          "startMs": 119269,
+          "endMs": 119574,
+          "text": "good"
+        }
+      ]
+    },
+    {
+      "text": "I'm just tryna get to my partner place",
+      "startMs": 119574,
+      "endMs": 122808,
+      "words": [
+        {
+          "startMs": 119574,
+          "endMs": 119826,
+          "text": "I'm "
+        },
+        {
+          "startMs": 119826,
+          "endMs": 120329,
+          "text": "just "
+        },
+        {
+          "startMs": 120329,
+          "endMs": 120936,
+          "text": "tryna "
+        },
+        {
+          "startMs": 120936,
+          "endMs": 121391,
+          "text": "get "
+        },
+        {
+          "startMs": 121391,
+          "endMs": 121644,
+          "text": "to "
+        },
+        {
+          "startMs": 121644,
+          "endMs": 121998,
+          "text": "my "
+        },
+        {
+          "startMs": 121998,
+          "endMs": 122604,
+          "text": "partner "
+        },
+        {
+          "startMs": 122604,
+          "endMs": 122808,
+          "text": "place"
+        }
+      ]
+    },
+    {
+      "text": "Blunts finna be rolled",
+      "startMs": 123377,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 123377,
+          "endMs": 123983,
+          "text": "Blunts "
+        },
+        {
+          "startMs": 123983,
+          "endMs": 124842,
+          "text": "finna "
+        },
+        {
+          "startMs": 124842,
+          "endMs": 125044,
+          "text": "be "
+        },
+        {
+          "startMs": 125044,
+          "endMs": 125499,
+          "text": "rolled"
+        }
+      ]
+    }
+  ]
+}

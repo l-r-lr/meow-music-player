@@ -1,0 +1,662 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：CHASHKAKEFIRA",
+      "words": [
+        {
+          "text": "作曲：CHASHKAKEFIRA",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "desce devagar menina",
+      "startMs": 0,
+      "endMs": 2013,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 267,
+          "text": "desce "
+        },
+        {
+          "startMs": 267,
+          "endMs": 1211,
+          "text": "devagar "
+        },
+        {
+          "startMs": 1211,
+          "endMs": 2013,
+          "text": "menina"
+        }
+      ]
+    },
+    {
+      "text": "que eu to ficando sem ar",
+      "startMs": 2166,
+      "endMs": 5313,
+      "words": [
+        {
+          "startMs": 2166,
+          "endMs": 2780,
+          "text": "que "
+        },
+        {
+          "startMs": 2780,
+          "endMs": 3020,
+          "text": "eu "
+        },
+        {
+          "startMs": 3020,
+          "endMs": 3355,
+          "text": "to "
+        },
+        {
+          "startMs": 3355,
+          "endMs": 4021,
+          "text": "ficando "
+        },
+        {
+          "startMs": 4021,
+          "endMs": 4640,
+          "text": "sem "
+        },
+        {
+          "startMs": 4640,
+          "endMs": 5313,
+          "text": "ar"
+        }
+      ]
+    },
+    {
+      "text": "sua vibe assassina",
+      "startMs": 8686,
+      "endMs": 11373,
+      "words": [
+        {
+          "startMs": 8686,
+          "endMs": 9425,
+          "text": "sua "
+        },
+        {
+          "startMs": 9425,
+          "endMs": 9821,
+          "text": "vibe "
+        },
+        {
+          "startMs": 9821,
+          "endMs": 11373,
+          "text": "assassina"
+        }
+      ]
+    },
+    {
+      "text": "não consigo nem lembrar dela",
+      "startMs": 11406,
+      "endMs": 14793,
+      "words": [
+        {
+          "startMs": 11406,
+          "endMs": 12082,
+          "text": "não "
+        },
+        {
+          "startMs": 12082,
+          "endMs": 12765,
+          "text": "consigo "
+        },
+        {
+          "startMs": 12765,
+          "endMs": 13260,
+          "text": "nem "
+        },
+        {
+          "startMs": 13260,
+          "endMs": 14220,
+          "text": "lembrar "
+        },
+        {
+          "startMs": 14220,
+          "endMs": 14793,
+          "text": "dela"
+        }
+      ]
+    },
+    {
+      "text": "vem comigo vem dançar",
+      "startMs": 16200,
+      "endMs": 20520,
+      "words": [
+        {
+          "startMs": 16200,
+          "endMs": 16924,
+          "text": "vem "
+        },
+        {
+          "startMs": 16924,
+          "endMs": 17491,
+          "text": "comigo "
+        },
+        {
+          "startMs": 17491,
+          "endMs": 18465,
+          "text": "vem "
+        },
+        {
+          "startMs": 19795,
+          "endMs": 20520,
+          "text": "dançar"
+        }
+      ]
+    },
+    {
+      "text": "comigo vem dançar",
+      "startMs": 20520,
+      "endMs": 27441,
+      "words": [
+        {
+          "startMs": 20520,
+          "endMs": 24765,
+          "text": "comigo "
+        },
+        {
+          "startMs": 26095,
+          "endMs": 27124,
+          "text": "vem "
+        },
+        {
+          "startMs": 27124,
+          "endMs": 27441,
+          "text": "dançar"
+        }
+      ]
+    },
+    {
+      "text": "comigo vem dançar",
+      "startMs": 27441,
+      "endMs": 30520,
+      "words": [
+        {
+          "startMs": 27441,
+          "endMs": 28570,
+          "text": "comigo "
+        },
+        {
+          "startMs": 28570,
+          "endMs": 29550,
+          "text": "vem "
+        },
+        {
+          "startMs": 29550,
+          "endMs": 30520,
+          "text": "dançar"
+        }
+      ]
+    },
+    {
+      "text": "comigo vem dançar",
+      "startMs": 30520,
+      "endMs": 33725,
+      "words": [
+        {
+          "startMs": 30520,
+          "endMs": 31910,
+          "text": "comigo "
+        },
+        {
+          "startMs": 31910,
+          "endMs": 32550,
+          "text": "vem "
+        },
+        {
+          "startMs": 32550,
+          "endMs": 33725,
+          "text": "dançar"
+        }
+      ]
+    },
+    {
+      "text": "vem comigo",
+      "startMs": 35946,
+      "endMs": 37346,
+      "words": [
+        {
+          "startMs": 35946,
+          "endMs": 36380,
+          "text": "vem "
+        },
+        {
+          "startMs": 36380,
+          "endMs": 37346,
+          "text": "comigo"
+        }
+      ]
+    },
+    {
+      "text": "teu sorriso me domina",
+      "startMs": 37986,
+      "endMs": 39640,
+      "words": [
+        {
+          "startMs": 37986,
+          "endMs": 38500,
+          "text": "teu "
+        },
+        {
+          "startMs": 38500,
+          "endMs": 38693,
+          "text": "sorriso "
+        },
+        {
+          "startMs": 38693,
+          "endMs": 39060,
+          "text": "me "
+        },
+        {
+          "startMs": 39060,
+          "endMs": 39640,
+          "text": "domina"
+        }
+      ]
+    },
+    {
+      "text": "quando passa do meu lado",
+      "startMs": 40366,
+      "endMs": 42053,
+      "words": [
+        {
+          "startMs": 40366,
+          "endMs": 40930,
+          "text": "quando "
+        },
+        {
+          "startMs": 40930,
+          "endMs": 41200,
+          "text": "passa "
+        },
+        {
+          "startMs": 41200,
+          "endMs": 41400,
+          "text": "do "
+        },
+        {
+          "startMs": 41400,
+          "endMs": 41600,
+          "text": "meu "
+        },
+        {
+          "startMs": 41600,
+          "endMs": 42053,
+          "text": "lado"
+        }
+      ]
+    },
+    {
+      "text": "batidão que nos ensina",
+      "startMs": 42706,
+      "endMs": 44493,
+      "words": [
+        {
+          "startMs": 42706,
+          "endMs": 43460,
+          "text": "batidão "
+        },
+        {
+          "startMs": 43460,
+          "endMs": 43620,
+          "text": "que "
+        },
+        {
+          "startMs": 43620,
+          "endMs": 43840,
+          "text": "nos "
+        },
+        {
+          "startMs": 43840,
+          "endMs": 44493,
+          "text": "ensina"
+        }
+      ]
+    },
+    {
+      "text": "como amor é libertado",
+      "startMs": 45146,
+      "endMs": 46620,
+      "words": [
+        {
+          "startMs": 45146,
+          "endMs": 45580,
+          "text": "como "
+        },
+        {
+          "startMs": 45580,
+          "endMs": 45820,
+          "text": "amor "
+        },
+        {
+          "startMs": 45820,
+          "endMs": 46110,
+          "text": "é "
+        },
+        {
+          "startMs": 46110,
+          "endMs": 46620,
+          "text": "libertado"
+        }
+      ]
+    },
+    {
+      "text": "toda nossa natureza",
+      "startMs": 46906,
+      "endMs": 48973,
+      "words": [
+        {
+          "startMs": 46906,
+          "endMs": 47420,
+          "text": "toda "
+        },
+        {
+          "startMs": 47420,
+          "endMs": 47800,
+          "text": "nossa "
+        },
+        {
+          "startMs": 47800,
+          "endMs": 48973,
+          "text": "natureza"
+        }
+      ]
+    },
+    {
+      "text": "sem nem ninguém nos julgar",
+      "startMs": 49906,
+      "endMs": 52406,
+      "words": [
+        {
+          "startMs": 49906,
+          "endMs": 50400,
+          "text": "sem "
+        },
+        {
+          "startMs": 50400,
+          "endMs": 50730,
+          "text": "nem "
+        },
+        {
+          "startMs": 50730,
+          "endMs": 51206,
+          "text": "ninguém "
+        },
+        {
+          "startMs": 51426,
+          "endMs": 51930,
+          "text": "nos "
+        },
+        {
+          "startMs": 51930,
+          "endMs": 52406,
+          "text": "julgar"
+        }
+      ]
+    },
+    {
+      "text": "sarra sarra sarra sarra sarra",
+      "startMs": 58840,
+      "endMs": 61000,
+      "words": [
+        {
+          "startMs": 58840,
+          "endMs": 59265,
+          "text": "sarra "
+        },
+        {
+          "startMs": 59265,
+          "endMs": 59970,
+          "text": "sarra "
+        },
+        {
+          "startMs": 59970,
+          "endMs": 60370,
+          "text": "sarra "
+        },
+        {
+          "startMs": 60370,
+          "endMs": 60570,
+          "text": "sarra "
+        },
+        {
+          "startMs": 60570,
+          "endMs": 61000,
+          "text": "sarra"
+        }
+      ]
+    },
+    {
+      "text": "sarra sarra sarra sarra sarra sarra sarra",
+      "startMs": 61000,
+      "endMs": 63970,
+      "words": [
+        {
+          "startMs": 61000,
+          "endMs": 61640,
+          "text": "sarra "
+        },
+        {
+          "startMs": 61640,
+          "endMs": 62390,
+          "text": "sarra "
+        },
+        {
+          "startMs": 62390,
+          "endMs": 62660,
+          "text": "sarra "
+        },
+        {
+          "startMs": 62660,
+          "endMs": 62980,
+          "text": "sarra "
+        },
+        {
+          "startMs": 62980,
+          "endMs": 63300,
+          "text": "sarra "
+        },
+        {
+          "startMs": 63300,
+          "endMs": 63640,
+          "text": "sarra "
+        },
+        {
+          "startMs": 63640,
+          "endMs": 63970,
+          "text": "sarra"
+        }
+      ]
+    },
+    {
+      "text": "sarra sarra sarra sarra sarra sarra sarra sarra",
+      "startMs": 63970,
+      "endMs": 68070,
+      "words": [
+        {
+          "startMs": 63970,
+          "endMs": 64620,
+          "text": "sarra "
+        },
+        {
+          "startMs": 64620,
+          "endMs": 65130,
+          "text": "sarra "
+        },
+        {
+          "startMs": 65130,
+          "endMs": 65350,
+          "text": "sarra "
+        },
+        {
+          "startMs": 65350,
+          "endMs": 65420,
+          "text": "sarra "
+        },
+        {
+          "startMs": 65420,
+          "endMs": 66410,
+          "text": "sarra "
+        },
+        {
+          "startMs": 66410,
+          "endMs": 67150,
+          "text": "sarra "
+        },
+        {
+          "startMs": 67150,
+          "endMs": 67580,
+          "text": "sarra "
+        },
+        {
+          "startMs": 67580,
+          "endMs": 68070,
+          "text": "sarra"
+        }
+      ]
+    },
+    {
+      "text": "sarra sarra sarra",
+      "startMs": 68070,
+      "endMs": 69510,
+      "words": [
+        {
+          "startMs": 68070,
+          "endMs": 68420,
+          "text": "sarra "
+        },
+        {
+          "startMs": 68420,
+          "endMs": 68460,
+          "text": "sarra "
+        },
+        {
+          "startMs": 68460,
+          "endMs": 69510,
+          "text": "sarra"
+        }
+      ]
+    },
+    {
+      "text": "sarra sarra sarra sarra",
+      "startMs": 69510,
+      "endMs": 70735,
+      "words": [
+        {
+          "startMs": 69510,
+          "endMs": 70140,
+          "text": "sarra "
+        },
+        {
+          "startMs": 70140,
+          "endMs": 70360,
+          "text": "sarra "
+        },
+        {
+          "startMs": 70360,
+          "endMs": 70530,
+          "text": "sarra "
+        },
+        {
+          "startMs": 70530,
+          "endMs": 70735,
+          "text": "sarra"
+        }
+      ]
+    },
+    {
+      "text": "sem parar",
+      "startMs": 70760,
+      "endMs": 71560,
+      "words": [
+        {
+          "startMs": 70760,
+          "endMs": 70965,
+          "text": "sem "
+        },
+        {
+          "startMs": 70965,
+          "endMs": 71560,
+          "text": "parar"
+        }
+      ]
+    },
+    {
+      "text": "assim vem comigo",
+      "startMs": 73413,
+      "endMs": 87054,
+      "words": [
+        {
+          "startMs": 73413,
+          "endMs": 74080,
+          "text": "assim "
+        },
+        {
+          "startMs": 74080,
+          "endMs": 74120,
+          "text": "vem "
+        },
+        {
+          "startMs": 74120,
+          "endMs": 87054,
+          "text": "comigo"
+        }
+      ]
+    },
+    {
+      "text": "não consigo nem me parar",
+      "startMs": 87630,
+      "endMs": 90650,
+      "words": [
+        {
+          "startMs": 87630,
+          "endMs": 88273,
+          "text": "não "
+        },
+        {
+          "startMs": 88273,
+          "endMs": 88988,
+          "text": "consigo "
+        },
+        {
+          "startMs": 88988,
+          "endMs": 89560,
+          "text": "nem "
+        },
+        {
+          "startMs": 89560,
+          "endMs": 90020,
+          "text": "me "
+        },
+        {
+          "startMs": 90020,
+          "endMs": 90650,
+          "text": "parar"
+        }
+      ]
+    },
+    {
+      "startMs": 90650,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：搀扶",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：搀扶",
+          "startMs": 90650,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

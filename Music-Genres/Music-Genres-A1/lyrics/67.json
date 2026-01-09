@@ -1,0 +1,2594 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 500,
+      "text": "作曲：PIKASONIC",
+      "words": [
+        {
+          "text": "作曲：PIKASONIC",
+          "startMs": 0,
+          "endMs": 500
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 500,
+      "endMs": 1000,
+      "text": "作词：nakotanmaru",
+      "words": [
+        {
+          "text": "作词：nakotanmaru",
+          "startMs": 500,
+          "endMs": 1000
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "秋時雨と霞む夕日が",
+      "startMs": 1000,
+      "endMs": 3800,
+      "words": [
+        {
+          "startMs": 1000,
+          "endMs": 1400,
+          "text": "秋"
+        },
+        {
+          "startMs": 1400,
+          "endMs": 2230,
+          "text": "時雨"
+        },
+        {
+          "startMs": 2230,
+          "endMs": 2480,
+          "text": "と"
+        },
+        {
+          "startMs": 2480,
+          "endMs": 2800,
+          "text": "霞"
+        },
+        {
+          "startMs": 2800,
+          "endMs": 2950,
+          "text": "む"
+        },
+        {
+          "startMs": 2950,
+          "endMs": 3310,
+          "text": "夕"
+        },
+        {
+          "startMs": 3310,
+          "endMs": 3470,
+          "text": "日"
+        },
+        {
+          "startMs": 3470,
+          "endMs": 3800,
+          "text": "が"
+        }
+      ]
+    },
+    {
+      "text": "揃ったある日のこと",
+      "startMs": 3800,
+      "endMs": 6200,
+      "words": [
+        {
+          "startMs": 3800,
+          "endMs": 4120,
+          "text": "揃"
+        },
+        {
+          "startMs": 4120,
+          "endMs": 4290,
+          "text": "っ"
+        },
+        {
+          "startMs": 4290,
+          "endMs": 4480,
+          "text": "た"
+        },
+        {
+          "startMs": 4480,
+          "endMs": 4680,
+          "text": "あ"
+        },
+        {
+          "startMs": 4680,
+          "endMs": 4860,
+          "text": "る"
+        },
+        {
+          "startMs": 4860,
+          "endMs": 5020,
+          "text": "日"
+        },
+        {
+          "startMs": 5020,
+          "endMs": 5340,
+          "text": "の"
+        },
+        {
+          "startMs": 5340,
+          "endMs": 5560,
+          "text": "こ"
+        },
+        {
+          "startMs": 5560,
+          "endMs": 6200,
+          "text": "と"
+        }
+      ]
+    },
+    {
+      "text": "まだ小さな少女は",
+      "startMs": 6460,
+      "endMs": 9110,
+      "words": [
+        {
+          "startMs": 6460,
+          "endMs": 6640,
+          "text": "ま"
+        },
+        {
+          "startMs": 6640,
+          "endMs": 6860,
+          "text": "だ"
+        },
+        {
+          "startMs": 6860,
+          "endMs": 7260,
+          "text": "小"
+        },
+        {
+          "startMs": 7260,
+          "endMs": 7450,
+          "text": "さ"
+        },
+        {
+          "startMs": 7450,
+          "endMs": 7630,
+          "text": "な"
+        },
+        {
+          "startMs": 7630,
+          "endMs": 7950,
+          "text": "少"
+        },
+        {
+          "startMs": 7950,
+          "endMs": 8140,
+          "text": "女"
+        },
+        {
+          "startMs": 8140,
+          "endMs": 9110,
+          "text": "は"
+        }
+      ]
+    },
+    {
+      "text": "この街を駆け抜けた",
+      "startMs": 9110,
+      "endMs": 11670,
+      "words": [
+        {
+          "startMs": 9110,
+          "endMs": 9420,
+          "text": "こ"
+        },
+        {
+          "startMs": 9420,
+          "endMs": 9650,
+          "text": "の"
+        },
+        {
+          "startMs": 9650,
+          "endMs": 9990,
+          "text": "街"
+        },
+        {
+          "startMs": 9990,
+          "endMs": 10170,
+          "text": "を"
+        },
+        {
+          "startMs": 10170,
+          "endMs": 10340,
+          "text": "駆"
+        },
+        {
+          "startMs": 10340,
+          "endMs": 10580,
+          "text": "け"
+        },
+        {
+          "startMs": 10580,
+          "endMs": 10760,
+          "text": "抜"
+        },
+        {
+          "startMs": 10760,
+          "endMs": 11410,
+          "text": "け"
+        },
+        {
+          "startMs": 11410,
+          "endMs": 11670,
+          "text": "た"
+        }
+      ]
+    },
+    {
+      "text": "運命の様に誘い出され",
+      "startMs": 11670,
+      "endMs": 14390,
+      "words": [
+        {
+          "startMs": 11670,
+          "endMs": 12220,
+          "text": "運命"
+        },
+        {
+          "startMs": 12220,
+          "endMs": 12600,
+          "text": "の"
+        },
+        {
+          "startMs": 12600,
+          "endMs": 12760,
+          "text": "様"
+        },
+        {
+          "startMs": 12760,
+          "endMs": 13090,
+          "text": "に"
+        },
+        {
+          "startMs": 13090,
+          "endMs": 13420,
+          "text": "誘"
+        },
+        {
+          "startMs": 13420,
+          "endMs": 13590,
+          "text": "い"
+        },
+        {
+          "startMs": 13590,
+          "endMs": 13930,
+          "text": "出"
+        },
+        {
+          "startMs": 13930,
+          "endMs": 14090,
+          "text": "さ"
+        },
+        {
+          "startMs": 14090,
+          "endMs": 14390,
+          "text": "れ"
+        }
+      ]
+    },
+    {
+      "text": "視界が赤くなっていく",
+      "startMs": 14390,
+      "endMs": 17200,
+      "words": [
+        {
+          "startMs": 14390,
+          "endMs": 14570,
+          "text": "視"
+        },
+        {
+          "startMs": 14570,
+          "endMs": 14930,
+          "text": "界"
+        },
+        {
+          "startMs": 14930,
+          "endMs": 15110,
+          "text": "が"
+        },
+        {
+          "startMs": 15110,
+          "endMs": 15420,
+          "text": "赤"
+        },
+        {
+          "startMs": 15420,
+          "endMs": 15580,
+          "text": "く"
+        },
+        {
+          "startMs": 15580,
+          "endMs": 15780,
+          "text": "な"
+        },
+        {
+          "startMs": 15780,
+          "endMs": 15980,
+          "text": "っ"
+        },
+        {
+          "startMs": 15980,
+          "endMs": 16080,
+          "text": "て"
+        },
+        {
+          "startMs": 16080,
+          "endMs": 16540,
+          "text": "い"
+        },
+        {
+          "startMs": 16540,
+          "endMs": 17200,
+          "text": "く"
+        }
+      ]
+    },
+    {
+      "text": "そこに佇むのは",
+      "startMs": 17200,
+      "endMs": 19500,
+      "words": [
+        {
+          "startMs": 17200,
+          "endMs": 17370,
+          "text": "そ"
+        },
+        {
+          "startMs": 17370,
+          "endMs": 17590,
+          "text": "こ"
+        },
+        {
+          "startMs": 17590,
+          "endMs": 17780,
+          "text": "に"
+        },
+        {
+          "startMs": 17780,
+          "endMs": 18280,
+          "text": "佇"
+        },
+        {
+          "startMs": 18280,
+          "endMs": 18600,
+          "text": "む"
+        },
+        {
+          "startMs": 18600,
+          "endMs": 18790,
+          "text": "の"
+        },
+        {
+          "startMs": 18790,
+          "endMs": 19500,
+          "text": "は"
+        }
+      ]
+    },
+    {
+      "text": "侘しさを纏った君だけ",
+      "startMs": 19750,
+      "endMs": 22920,
+      "words": [
+        {
+          "startMs": 19750,
+          "endMs": 20250,
+          "text": "侘"
+        },
+        {
+          "startMs": 20250,
+          "endMs": 20430,
+          "text": "し"
+        },
+        {
+          "startMs": 20430,
+          "endMs": 20630,
+          "text": "さ"
+        },
+        {
+          "startMs": 20630,
+          "endMs": 20830,
+          "text": "を"
+        },
+        {
+          "startMs": 20830,
+          "endMs": 21160,
+          "text": "纏"
+        },
+        {
+          "startMs": 21160,
+          "endMs": 21310,
+          "text": "っ"
+        },
+        {
+          "startMs": 21310,
+          "endMs": 21520,
+          "text": "た"
+        },
+        {
+          "startMs": 21520,
+          "endMs": 22160,
+          "text": "君"
+        },
+        {
+          "startMs": 22160,
+          "endMs": 22630,
+          "text": "だ"
+        },
+        {
+          "startMs": 22630,
+          "endMs": 22920,
+          "text": "け"
+        }
+      ]
+    },
+    {
+      "text": "夢のフラッシュバック",
+      "startMs": 22920,
+      "endMs": 27320,
+      "words": [
+        {
+          "startMs": 22920,
+          "endMs": 24200,
+          "text": "夢"
+        },
+        {
+          "startMs": 24200,
+          "endMs": 24890,
+          "text": "の"
+        },
+        {
+          "startMs": 24890,
+          "endMs": 25050,
+          "text": "フ"
+        },
+        {
+          "startMs": 25050,
+          "endMs": 25180,
+          "text": "ラ"
+        },
+        {
+          "startMs": 25180,
+          "endMs": 25320,
+          "text": "ッ"
+        },
+        {
+          "startMs": 25320,
+          "endMs": 25400,
+          "text": "シ"
+        },
+        {
+          "startMs": 25400,
+          "endMs": 25470,
+          "text": "ュ"
+        },
+        {
+          "startMs": 25470,
+          "endMs": 25810,
+          "text": "バ"
+        },
+        {
+          "startMs": 25810,
+          "endMs": 26940,
+          "text": "ッ"
+        },
+        {
+          "startMs": 26940,
+          "endMs": 27320,
+          "text": "ク"
+        }
+      ]
+    },
+    {
+      "text": "嗚呼 意識が遠のいてく",
+      "startMs": 27550,
+      "endMs": 32780,
+      "words": [
+        {
+          "startMs": 27550,
+          "endMs": 28280,
+          "text": "嗚"
+        },
+        {
+          "startMs": 28280,
+          "endMs": 30430,
+          "text": "呼 "
+        },
+        {
+          "startMs": 30430,
+          "endMs": 30640,
+          "text": "意"
+        },
+        {
+          "startMs": 30640,
+          "endMs": 30970,
+          "text": "識"
+        },
+        {
+          "startMs": 30970,
+          "endMs": 31130,
+          "text": "が"
+        },
+        {
+          "startMs": 31130,
+          "endMs": 31500,
+          "text": "遠"
+        },
+        {
+          "startMs": 31500,
+          "endMs": 31690,
+          "text": "の"
+        },
+        {
+          "startMs": 31690,
+          "endMs": 31860,
+          "text": "い"
+        },
+        {
+          "startMs": 31860,
+          "endMs": 32210,
+          "text": "て"
+        },
+        {
+          "startMs": 32210,
+          "endMs": 32780,
+          "text": "く"
+        }
+      ]
+    },
+    {
+      "text": "憐れむ 僕の記憶この温もり",
+      "startMs": 32780,
+      "endMs": 37930,
+      "words": [
+        {
+          "startMs": 32780,
+          "endMs": 33600,
+          "text": "憐"
+        },
+        {
+          "startMs": 33600,
+          "endMs": 34210,
+          "text": "れ"
+        },
+        {
+          "startMs": 34210,
+          "endMs": 34810,
+          "text": "む "
+        },
+        {
+          "startMs": 34810,
+          "endMs": 35230,
+          "text": "僕"
+        },
+        {
+          "startMs": 35230,
+          "endMs": 35400,
+          "text": "の"
+        },
+        {
+          "startMs": 35400,
+          "endMs": 35550,
+          "text": "記"
+        },
+        {
+          "startMs": 35550,
+          "endMs": 35990,
+          "text": "憶"
+        },
+        {
+          "startMs": 35990,
+          "endMs": 36210,
+          "text": "こ"
+        },
+        {
+          "startMs": 36210,
+          "endMs": 36390,
+          "text": "の"
+        },
+        {
+          "startMs": 36390,
+          "endMs": 36990,
+          "text": "温"
+        },
+        {
+          "startMs": 36990,
+          "endMs": 37350,
+          "text": "も"
+        },
+        {
+          "startMs": 37350,
+          "endMs": 37930,
+          "text": "り"
+        }
+      ]
+    },
+    {
+      "text": "二度と手放せない憶那",
+      "startMs": 38140,
+      "endMs": 43000,
+      "words": [
+        {
+          "startMs": 38140,
+          "endMs": 38510,
+          "text": "二"
+        },
+        {
+          "startMs": 38510,
+          "endMs": 38930,
+          "text": "度"
+        },
+        {
+          "startMs": 38930,
+          "endMs": 39320,
+          "text": "と"
+        },
+        {
+          "startMs": 39320,
+          "endMs": 39690,
+          "text": "手"
+        },
+        {
+          "startMs": 39690,
+          "endMs": 40250,
+          "text": "放"
+        },
+        {
+          "startMs": 40250,
+          "endMs": 40620,
+          "text": "せ"
+        },
+        {
+          "startMs": 40620,
+          "endMs": 41000,
+          "text": "な"
+        },
+        {
+          "startMs": 41000,
+          "endMs": 41170,
+          "text": "い"
+        },
+        {
+          "startMs": 41170,
+          "endMs": 41830,
+          "text": "憶"
+        },
+        {
+          "startMs": 41830,
+          "endMs": 43000,
+          "text": "那"
+        }
+      ]
+    },
+    {
+      "text": "花緑青のような君が去っても",
+      "startMs": 43520,
+      "endMs": 48310,
+      "words": [
+        {
+          "startMs": 43520,
+          "endMs": 44310,
+          "text": "花"
+        },
+        {
+          "startMs": 44310,
+          "endMs": 45390,
+          "text": "緑"
+        },
+        {
+          "startMs": 45390,
+          "endMs": 45840,
+          "text": "青"
+        },
+        {
+          "startMs": 45840,
+          "endMs": 46010,
+          "text": "の"
+        },
+        {
+          "startMs": 46010,
+          "endMs": 46140,
+          "text": "よ"
+        },
+        {
+          "startMs": 46140,
+          "endMs": 46280,
+          "text": "う"
+        },
+        {
+          "startMs": 46280,
+          "endMs": 46610,
+          "text": "な"
+        },
+        {
+          "startMs": 46610,
+          "endMs": 46970,
+          "text": "君"
+        },
+        {
+          "startMs": 46970,
+          "endMs": 47390,
+          "text": "が"
+        },
+        {
+          "startMs": 47390,
+          "endMs": 47660,
+          "text": "去"
+        },
+        {
+          "startMs": 47660,
+          "endMs": 47890,
+          "text": "っ"
+        },
+        {
+          "startMs": 47890,
+          "endMs": 48050,
+          "text": "て"
+        },
+        {
+          "startMs": 48050,
+          "endMs": 48310,
+          "text": "も"
+        }
+      ]
+    },
+    {
+      "text": "揚々とこの物語はまだ続いている",
+      "startMs": 48540,
+      "endMs": 56150,
+      "words": [
+        {
+          "startMs": 48540,
+          "endMs": 48960,
+          "text": "揚"
+        },
+        {
+          "startMs": 48960,
+          "endMs": 49540,
+          "text": "々"
+        },
+        {
+          "startMs": 49540,
+          "endMs": 49910,
+          "text": "と"
+        },
+        {
+          "startMs": 49910,
+          "endMs": 50080,
+          "text": "こ"
+        },
+        {
+          "startMs": 50080,
+          "endMs": 50520,
+          "text": "の"
+        },
+        {
+          "startMs": 50520,
+          "endMs": 50910,
+          "text": "物"
+        },
+        {
+          "startMs": 50910,
+          "endMs": 51640,
+          "text": "語"
+        },
+        {
+          "startMs": 51640,
+          "endMs": 51840,
+          "text": "は"
+        },
+        {
+          "startMs": 51840,
+          "endMs": 52080,
+          "text": "ま"
+        },
+        {
+          "startMs": 52080,
+          "endMs": 53170,
+          "text": "だ"
+        },
+        {
+          "startMs": 53170,
+          "endMs": 53770,
+          "text": "続"
+        },
+        {
+          "startMs": 53770,
+          "endMs": 54260,
+          "text": "い"
+        },
+        {
+          "startMs": 54260,
+          "endMs": 54450,
+          "text": "て"
+        },
+        {
+          "startMs": 54450,
+          "endMs": 54650,
+          "text": "い"
+        },
+        {
+          "startMs": 54650,
+          "endMs": 56150,
+          "text": "る"
+        }
+      ]
+    },
+    {
+      "text": "七つの風それは言い伝え",
+      "startMs": 75670,
+      "endMs": 78370,
+      "words": [
+        {
+          "startMs": 75670,
+          "endMs": 75990,
+          "text": "七"
+        },
+        {
+          "startMs": 75990,
+          "endMs": 76210,
+          "text": "つ"
+        },
+        {
+          "startMs": 76210,
+          "endMs": 76570,
+          "text": "の"
+        },
+        {
+          "startMs": 76570,
+          "endMs": 77030,
+          "text": "風"
+        },
+        {
+          "startMs": 77030,
+          "endMs": 77190,
+          "text": "そ"
+        },
+        {
+          "startMs": 77190,
+          "endMs": 77340,
+          "text": "れ"
+        },
+        {
+          "startMs": 77340,
+          "endMs": 77500,
+          "text": "は"
+        },
+        {
+          "startMs": 77500,
+          "endMs": 77630,
+          "text": "言"
+        },
+        {
+          "startMs": 77630,
+          "endMs": 77770,
+          "text": "い"
+        },
+        {
+          "startMs": 77770,
+          "endMs": 78120,
+          "text": "伝"
+        },
+        {
+          "startMs": 78120,
+          "endMs": 78370,
+          "text": "え"
+        }
+      ]
+    },
+    {
+      "text": "半信半疑の中",
+      "startMs": 78370,
+      "endMs": 80980,
+      "words": [
+        {
+          "startMs": 78370,
+          "endMs": 78710,
+          "text": "半"
+        },
+        {
+          "startMs": 78710,
+          "endMs": 79080,
+          "text": "信"
+        },
+        {
+          "startMs": 79080,
+          "endMs": 79480,
+          "text": "半"
+        },
+        {
+          "startMs": 79480,
+          "endMs": 79640,
+          "text": "疑"
+        },
+        {
+          "startMs": 79640,
+          "endMs": 79930,
+          "text": "の"
+        },
+        {
+          "startMs": 79930,
+          "endMs": 80980,
+          "text": "中"
+        }
+      ]
+    },
+    {
+      "text": "まだ小さな少女は",
+      "startMs": 81180,
+      "endMs": 83840,
+      "words": [
+        {
+          "startMs": 81180,
+          "endMs": 81360,
+          "text": "ま"
+        },
+        {
+          "startMs": 81360,
+          "endMs": 81560,
+          "text": "だ"
+        },
+        {
+          "startMs": 81560,
+          "endMs": 81960,
+          "text": "小"
+        },
+        {
+          "startMs": 81960,
+          "endMs": 82120,
+          "text": "さ"
+        },
+        {
+          "startMs": 82120,
+          "endMs": 82440,
+          "text": "な"
+        },
+        {
+          "startMs": 82440,
+          "endMs": 82700,
+          "text": "少"
+        },
+        {
+          "startMs": 82700,
+          "endMs": 82870,
+          "text": "女"
+        },
+        {
+          "startMs": 82870,
+          "endMs": 83840,
+          "text": "は"
+        }
+      ]
+    },
+    {
+      "text": "非力ながらに悟った",
+      "startMs": 83840,
+      "endMs": 86310,
+      "words": [
+        {
+          "startMs": 83840,
+          "endMs": 84190,
+          "text": "非"
+        },
+        {
+          "startMs": 84190,
+          "endMs": 84580,
+          "text": "力"
+        },
+        {
+          "startMs": 84580,
+          "endMs": 84730,
+          "text": "な"
+        },
+        {
+          "startMs": 84730,
+          "endMs": 84900,
+          "text": "が"
+        },
+        {
+          "startMs": 84900,
+          "endMs": 85050,
+          "text": "ら"
+        },
+        {
+          "startMs": 85050,
+          "endMs": 85240,
+          "text": "に"
+        },
+        {
+          "startMs": 85240,
+          "endMs": 85640,
+          "text": "悟"
+        },
+        {
+          "startMs": 85640,
+          "endMs": 85840,
+          "text": "っ"
+        },
+        {
+          "startMs": 85840,
+          "endMs": 86310,
+          "text": "た"
+        }
+      ]
+    },
+    {
+      "text": "君は高い所が好きだった",
+      "startMs": 86310,
+      "endMs": 89200,
+      "words": [
+        {
+          "startMs": 86310,
+          "endMs": 86690,
+          "text": "君"
+        },
+        {
+          "startMs": 86690,
+          "endMs": 86900,
+          "text": "は"
+        },
+        {
+          "startMs": 86900,
+          "endMs": 87240,
+          "text": "高"
+        },
+        {
+          "startMs": 87240,
+          "endMs": 87470,
+          "text": "い"
+        },
+        {
+          "startMs": 87470,
+          "endMs": 88140,
+          "text": "所"
+        },
+        {
+          "startMs": 88140,
+          "endMs": 88320,
+          "text": "が"
+        },
+        {
+          "startMs": 88320,
+          "endMs": 88520,
+          "text": "好"
+        },
+        {
+          "startMs": 88520,
+          "endMs": 88720,
+          "text": "き"
+        },
+        {
+          "startMs": 88720,
+          "endMs": 88900,
+          "text": "だ"
+        },
+        {
+          "startMs": 88900,
+          "endMs": 89080,
+          "text": "っ"
+        },
+        {
+          "startMs": 89080,
+          "endMs": 89200,
+          "text": "た"
+        }
+      ]
+    },
+    {
+      "text": "最期の日もそこから降りたっけ",
+      "startMs": 89200,
+      "endMs": 92900,
+      "words": [
+        {
+          "startMs": 89200,
+          "endMs": 89600,
+          "text": "最"
+        },
+        {
+          "startMs": 89600,
+          "endMs": 89800,
+          "text": "期"
+        },
+        {
+          "startMs": 89800,
+          "endMs": 89970,
+          "text": "の"
+        },
+        {
+          "startMs": 89970,
+          "endMs": 90140,
+          "text": "日"
+        },
+        {
+          "startMs": 90140,
+          "endMs": 90430,
+          "text": "も"
+        },
+        {
+          "startMs": 90430,
+          "endMs": 90640,
+          "text": "そ"
+        },
+        {
+          "startMs": 90640,
+          "endMs": 90700,
+          "text": "こ"
+        },
+        {
+          "startMs": 90700,
+          "endMs": 91090,
+          "text": "か"
+        },
+        {
+          "startMs": 91090,
+          "endMs": 91270,
+          "text": "ら"
+        },
+        {
+          "startMs": 91270,
+          "endMs": 91450,
+          "text": "降"
+        },
+        {
+          "startMs": 91450,
+          "endMs": 91640,
+          "text": "り"
+        },
+        {
+          "startMs": 91640,
+          "endMs": 91820,
+          "text": "た"
+        },
+        {
+          "startMs": 91820,
+          "endMs": 92060,
+          "text": "っ"
+        },
+        {
+          "startMs": 92060,
+          "endMs": 92900,
+          "text": "け"
+        }
+      ]
+    },
+    {
+      "text": "なんだか君に似てるなんて独り言",
+      "startMs": 94460,
+      "endMs": 102040,
+      "words": [
+        {
+          "startMs": 94460,
+          "endMs": 94690,
+          "text": "な"
+        },
+        {
+          "startMs": 94690,
+          "endMs": 94920,
+          "text": "ん"
+        },
+        {
+          "startMs": 94920,
+          "endMs": 95100,
+          "text": "だ"
+        },
+        {
+          "startMs": 95100,
+          "endMs": 95280,
+          "text": "か"
+        },
+        {
+          "startMs": 95280,
+          "endMs": 95650,
+          "text": "君"
+        },
+        {
+          "startMs": 95650,
+          "endMs": 95980,
+          "text": "に"
+        },
+        {
+          "startMs": 95980,
+          "endMs": 96180,
+          "text": "似"
+        },
+        {
+          "startMs": 96180,
+          "endMs": 96440,
+          "text": "て"
+        },
+        {
+          "startMs": 96440,
+          "endMs": 96840,
+          "text": "る"
+        },
+        {
+          "startMs": 96840,
+          "endMs": 97080,
+          "text": "な"
+        },
+        {
+          "startMs": 97080,
+          "endMs": 97330,
+          "text": "ん"
+        },
+        {
+          "startMs": 97330,
+          "endMs": 97580,
+          "text": "て"
+        },
+        {
+          "startMs": 97580,
+          "endMs": 98940,
+          "text": "独"
+        },
+        {
+          "startMs": 98940,
+          "endMs": 99580,
+          "text": "り"
+        },
+        {
+          "startMs": 99580,
+          "endMs": 102040,
+          "text": "言"
+        }
+      ]
+    },
+    {
+      "text": "馬鹿馬鹿しいや",
+      "startMs": 102230,
+      "endMs": 107010,
+      "words": [
+        {
+          "startMs": 102230,
+          "endMs": 102690,
+          "text": "馬"
+        },
+        {
+          "startMs": 102690,
+          "endMs": 104610,
+          "text": "鹿"
+        },
+        {
+          "startMs": 104610,
+          "endMs": 105130,
+          "text": "馬"
+        },
+        {
+          "startMs": 105130,
+          "endMs": 105450,
+          "text": "鹿"
+        },
+        {
+          "startMs": 105450,
+          "endMs": 106030,
+          "text": "し"
+        },
+        {
+          "startMs": 106030,
+          "endMs": 106610,
+          "text": "い"
+        },
+        {
+          "startMs": 106610,
+          "endMs": 107010,
+          "text": "や"
+        }
+      ]
+    },
+    {
+      "text": "もうすぐ針が登る",
+      "startMs": 107290,
+      "endMs": 115660,
+      "words": [
+        {
+          "startMs": 107290,
+          "endMs": 107630,
+          "text": "も"
+        },
+        {
+          "startMs": 107630,
+          "endMs": 107970,
+          "text": "う"
+        },
+        {
+          "startMs": 107970,
+          "endMs": 108290,
+          "text": "す"
+        },
+        {
+          "startMs": 108290,
+          "endMs": 108850,
+          "text": "ぐ"
+        },
+        {
+          "startMs": 108850,
+          "endMs": 110140,
+          "text": "針"
+        },
+        {
+          "startMs": 110140,
+          "endMs": 110940,
+          "text": "が"
+        },
+        {
+          "startMs": 110940,
+          "endMs": 113610,
+          "text": "登"
+        },
+        {
+          "startMs": 113610,
+          "endMs": 115660,
+          "text": "る"
+        }
+      ]
+    },
+    {
+      "text": "今度こそ離れないで",
+      "startMs": 115710,
+      "endMs": 118020,
+      "words": [
+        {
+          "startMs": 115710,
+          "endMs": 115990,
+          "text": "今"
+        },
+        {
+          "startMs": 115990,
+          "endMs": 116170,
+          "text": "度"
+        },
+        {
+          "startMs": 116170,
+          "endMs": 116330,
+          "text": "こ"
+        },
+        {
+          "startMs": 116330,
+          "endMs": 116490,
+          "text": "そ"
+        },
+        {
+          "startMs": 116490,
+          "endMs": 116890,
+          "text": "離"
+        },
+        {
+          "startMs": 116890,
+          "endMs": 117090,
+          "text": "れ"
+        },
+        {
+          "startMs": 117090,
+          "endMs": 117340,
+          "text": "な"
+        },
+        {
+          "startMs": 117340,
+          "endMs": 117530,
+          "text": "い"
+        },
+        {
+          "startMs": 117530,
+          "endMs": 118020,
+          "text": "で"
+        }
+      ]
+    },
+    {
+      "text": "愛する 僕の記憶と相反に",
+      "startMs": 118190,
+      "endMs": 123200,
+      "words": [
+        {
+          "startMs": 118190,
+          "endMs": 118890,
+          "text": "愛"
+        },
+        {
+          "startMs": 118890,
+          "endMs": 119520,
+          "text": "す"
+        },
+        {
+          "startMs": 119520,
+          "endMs": 120080,
+          "text": "る "
+        },
+        {
+          "startMs": 120080,
+          "endMs": 120520,
+          "text": "僕"
+        },
+        {
+          "startMs": 120520,
+          "endMs": 120700,
+          "text": "の"
+        },
+        {
+          "startMs": 120700,
+          "endMs": 120870,
+          "text": "記"
+        },
+        {
+          "startMs": 120870,
+          "endMs": 121230,
+          "text": "憶"
+        },
+        {
+          "startMs": 121230,
+          "endMs": 121460,
+          "text": "と"
+        },
+        {
+          "startMs": 121460,
+          "endMs": 121900,
+          "text": "相"
+        },
+        {
+          "startMs": 121900,
+          "endMs": 122580,
+          "text": "反"
+        },
+        {
+          "startMs": 122580,
+          "endMs": 123200,
+          "text": "に"
+        }
+      ]
+    },
+    {
+      "text": "心まで届かない温もり",
+      "startMs": 123360,
+      "endMs": 128580,
+      "words": [
+        {
+          "startMs": 123360,
+          "endMs": 124770,
+          "text": "心"
+        },
+        {
+          "startMs": 124770,
+          "endMs": 125050,
+          "text": "ま"
+        },
+        {
+          "startMs": 125050,
+          "endMs": 125270,
+          "text": "で"
+        },
+        {
+          "startMs": 125270,
+          "endMs": 125780,
+          "text": "届"
+        },
+        {
+          "startMs": 125780,
+          "endMs": 126210,
+          "text": "か"
+        },
+        {
+          "startMs": 126210,
+          "endMs": 126620,
+          "text": "な"
+        },
+        {
+          "startMs": 126620,
+          "endMs": 126890,
+          "text": "い"
+        },
+        {
+          "startMs": 126890,
+          "endMs": 127500,
+          "text": "温"
+        },
+        {
+          "startMs": 127500,
+          "endMs": 127660,
+          "text": "も"
+        },
+        {
+          "startMs": 127660,
+          "endMs": 128580,
+          "text": "り"
+        }
+      ]
+    },
+    {
+      "text": "壊れていくのが清々する程",
+      "startMs": 128810,
+      "endMs": 133880,
+      "words": [
+        {
+          "startMs": 128810,
+          "endMs": 129480,
+          "text": "壊"
+        },
+        {
+          "startMs": 129480,
+          "endMs": 130110,
+          "text": "れ"
+        },
+        {
+          "startMs": 130110,
+          "endMs": 130470,
+          "text": "て"
+        },
+        {
+          "startMs": 130470,
+          "endMs": 130820,
+          "text": "い"
+        },
+        {
+          "startMs": 130820,
+          "endMs": 131260,
+          "text": "く"
+        },
+        {
+          "startMs": 131260,
+          "endMs": 131580,
+          "text": "の"
+        },
+        {
+          "startMs": 131580,
+          "endMs": 131800,
+          "text": "が"
+        },
+        {
+          "startMs": 131800,
+          "endMs": 132280,
+          "text": "清"
+        },
+        {
+          "startMs": 132280,
+          "endMs": 132850,
+          "text": "々"
+        },
+        {
+          "startMs": 132850,
+          "endMs": 133060,
+          "text": "す"
+        },
+        {
+          "startMs": 133060,
+          "endMs": 133340,
+          "text": "る"
+        },
+        {
+          "startMs": 133340,
+          "endMs": 133880,
+          "text": "程"
+        }
+      ]
+    },
+    {
+      "text": "この現実世界はただ狂っている",
+      "startMs": 133880,
+      "endMs": 142200,
+      "words": [
+        {
+          "startMs": 133880,
+          "endMs": 134200,
+          "text": "こ"
+        },
+        {
+          "startMs": 134200,
+          "endMs": 134510,
+          "text": "の"
+        },
+        {
+          "startMs": 134510,
+          "endMs": 135260,
+          "text": "現"
+        },
+        {
+          "startMs": 135260,
+          "endMs": 136030,
+          "text": "実"
+        },
+        {
+          "startMs": 136030,
+          "endMs": 136180,
+          "text": "世"
+        },
+        {
+          "startMs": 136180,
+          "endMs": 136820,
+          "text": "界"
+        },
+        {
+          "startMs": 136820,
+          "endMs": 137070,
+          "text": "は"
+        },
+        {
+          "startMs": 137070,
+          "endMs": 137420,
+          "text": "た"
+        },
+        {
+          "startMs": 137420,
+          "endMs": 138480,
+          "text": "だ"
+        },
+        {
+          "startMs": 138480,
+          "endMs": 138990,
+          "text": "狂"
+        },
+        {
+          "startMs": 138990,
+          "endMs": 139250,
+          "text": "っ"
+        },
+        {
+          "startMs": 139250,
+          "endMs": 139540,
+          "text": "て"
+        },
+        {
+          "startMs": 139540,
+          "endMs": 139830,
+          "text": "い"
+        },
+        {
+          "startMs": 139830,
+          "endMs": 142200,
+          "text": "る"
+        }
+      ]
+    },
+    {
+      "text": "1つ願いを叶えましょうと",
+      "startMs": 160790,
+      "endMs": 166090,
+      "words": [
+        {
+          "startMs": 160790,
+          "endMs": 161590,
+          "text": "1"
+        },
+        {
+          "startMs": 161590,
+          "endMs": 162270,
+          "text": "つ"
+        },
+        {
+          "startMs": 162270,
+          "endMs": 162940,
+          "text": "願"
+        },
+        {
+          "startMs": 162940,
+          "endMs": 163320,
+          "text": "い"
+        },
+        {
+          "startMs": 163320,
+          "endMs": 163690,
+          "text": "を"
+        },
+        {
+          "startMs": 163690,
+          "endMs": 164370,
+          "text": "叶"
+        },
+        {
+          "startMs": 164370,
+          "endMs": 164750,
+          "text": "え"
+        },
+        {
+          "startMs": 164750,
+          "endMs": 164920,
+          "text": "ま"
+        },
+        {
+          "startMs": 164920,
+          "endMs": 165150,
+          "text": "し"
+        },
+        {
+          "startMs": 165150,
+          "endMs": 165370,
+          "text": "ょ"
+        },
+        {
+          "startMs": 165370,
+          "endMs": 165590,
+          "text": "う"
+        },
+        {
+          "startMs": 165590,
+          "endMs": 166090,
+          "text": "と"
+        }
+      ]
+    },
+    {
+      "text": "貴方と引き換えに",
+      "startMs": 166270,
+      "endMs": 171120,
+      "words": [
+        {
+          "startMs": 166270,
+          "endMs": 167550,
+          "text": "貴方"
+        },
+        {
+          "startMs": 167550,
+          "endMs": 168140,
+          "text": "と"
+        },
+        {
+          "startMs": 168140,
+          "endMs": 168590,
+          "text": "引"
+        },
+        {
+          "startMs": 168590,
+          "endMs": 168940,
+          "text": "き"
+        },
+        {
+          "startMs": 168940,
+          "endMs": 169400,
+          "text": "換"
+        },
+        {
+          "startMs": 169400,
+          "endMs": 169600,
+          "text": "え"
+        },
+        {
+          "startMs": 169600,
+          "endMs": 171120,
+          "text": "に"
+        }
+      ]
+    },
+    {
+      "text": "立ちすくむ僕はただ",
+      "startMs": 171620,
+      "endMs": 175600,
+      "words": [
+        {
+          "startMs": 171620,
+          "endMs": 171980,
+          "text": "立"
+        },
+        {
+          "startMs": 171980,
+          "endMs": 172410,
+          "text": "ち"
+        },
+        {
+          "startMs": 172410,
+          "endMs": 172820,
+          "text": "す"
+        },
+        {
+          "startMs": 172820,
+          "endMs": 172990,
+          "text": "く"
+        },
+        {
+          "startMs": 172990,
+          "endMs": 173960,
+          "text": "む"
+        },
+        {
+          "startMs": 173960,
+          "endMs": 174730,
+          "text": "僕"
+        },
+        {
+          "startMs": 174730,
+          "endMs": 175060,
+          "text": "は"
+        },
+        {
+          "startMs": 175060,
+          "endMs": 175220,
+          "text": "た"
+        },
+        {
+          "startMs": 175220,
+          "endMs": 175600,
+          "text": "だ"
+        }
+      ]
+    },
+    {
+      "text": "必死に手を合わせて",
+      "startMs": 175870,
+      "endMs": 180510,
+      "words": [
+        {
+          "startMs": 175870,
+          "endMs": 176670,
+          "text": "必"
+        },
+        {
+          "startMs": 176670,
+          "endMs": 176900,
+          "text": "死"
+        },
+        {
+          "startMs": 176900,
+          "endMs": 177440,
+          "text": "に"
+        },
+        {
+          "startMs": 177440,
+          "endMs": 177670,
+          "text": "手"
+        },
+        {
+          "startMs": 177670,
+          "endMs": 179040,
+          "text": "を"
+        },
+        {
+          "startMs": 179040,
+          "endMs": 179240,
+          "text": "合"
+        },
+        {
+          "startMs": 179240,
+          "endMs": 179600,
+          "text": "わ"
+        },
+        {
+          "startMs": 179600,
+          "endMs": 179770,
+          "text": "せ"
+        },
+        {
+          "startMs": 179770,
+          "endMs": 180510,
+          "text": "て"
+        }
+      ]
+    },
+    {
+      "text": "花呼ぶ 僕の声がただ響いて",
+      "startMs": 184820,
+      "endMs": 189910,
+      "words": [
+        {
+          "startMs": 184820,
+          "endMs": 185700,
+          "text": "花"
+        },
+        {
+          "startMs": 185700,
+          "endMs": 186150,
+          "text": "呼"
+        },
+        {
+          "startMs": 186150,
+          "endMs": 186630,
+          "text": "ぶ "
+        },
+        {
+          "startMs": 186630,
+          "endMs": 187070,
+          "text": "僕"
+        },
+        {
+          "startMs": 187070,
+          "endMs": 187230,
+          "text": "の"
+        },
+        {
+          "startMs": 187230,
+          "endMs": 187510,
+          "text": "声"
+        },
+        {
+          "startMs": 187510,
+          "endMs": 187870,
+          "text": "が"
+        },
+        {
+          "startMs": 187870,
+          "endMs": 188070,
+          "text": "た"
+        },
+        {
+          "startMs": 188070,
+          "endMs": 188250,
+          "text": "だ"
+        },
+        {
+          "startMs": 188250,
+          "endMs": 188960,
+          "text": "響"
+        },
+        {
+          "startMs": 188960,
+          "endMs": 189330,
+          "text": "い"
+        },
+        {
+          "startMs": 189330,
+          "endMs": 189910,
+          "text": "て"
+        }
+      ]
+    },
+    {
+      "text": "この街も独りぼっちも",
+      "startMs": 190120,
+      "endMs": 195610,
+      "words": [
+        {
+          "startMs": 190120,
+          "endMs": 190530,
+          "text": "こ"
+        },
+        {
+          "startMs": 190530,
+          "endMs": 190840,
+          "text": "の"
+        },
+        {
+          "startMs": 190840,
+          "endMs": 191990,
+          "text": "街"
+        },
+        {
+          "startMs": 191990,
+          "endMs": 192170,
+          "text": "も"
+        },
+        {
+          "startMs": 192170,
+          "endMs": 192750,
+          "text": "独"
+        },
+        {
+          "startMs": 192750,
+          "endMs": 193290,
+          "text": "り"
+        },
+        {
+          "startMs": 193290,
+          "endMs": 193710,
+          "text": "ぼ"
+        },
+        {
+          "startMs": 193710,
+          "endMs": 194130,
+          "text": "っ"
+        },
+        {
+          "startMs": 194130,
+          "endMs": 194310,
+          "text": "ち"
+        },
+        {
+          "startMs": 194310,
+          "endMs": 195610,
+          "text": "も"
+        }
+      ]
+    },
+    {
+      "text": "やっと愛せたのに",
+      "startMs": 195610,
+      "endMs": 198520,
+      "words": [
+        {
+          "startMs": 195610,
+          "endMs": 195950,
+          "text": "や"
+        },
+        {
+          "startMs": 195950,
+          "endMs": 196290,
+          "text": "っ"
+        },
+        {
+          "startMs": 196290,
+          "endMs": 196900,
+          "text": "と"
+        },
+        {
+          "startMs": 196900,
+          "endMs": 197590,
+          "text": "愛"
+        },
+        {
+          "startMs": 197590,
+          "endMs": 197860,
+          "text": "せ"
+        },
+        {
+          "startMs": 197860,
+          "endMs": 198030,
+          "text": "た"
+        },
+        {
+          "startMs": 198030,
+          "endMs": 198180,
+          "text": "の"
+        },
+        {
+          "startMs": 198180,
+          "endMs": 198520,
+          "text": "に"
+        }
+      ]
+    },
+    {
+      "text": "君がいないと意味なんてないから",
+      "startMs": 198520,
+      "endMs": 205290,
+      "words": [
+        {
+          "startMs": 198520,
+          "endMs": 198980,
+          "text": "君"
+        },
+        {
+          "startMs": 198980,
+          "endMs": 199340,
+          "text": "が"
+        },
+        {
+          "startMs": 199340,
+          "endMs": 199670,
+          "text": "い"
+        },
+        {
+          "startMs": 199670,
+          "endMs": 199900,
+          "text": "な"
+        },
+        {
+          "startMs": 199900,
+          "endMs": 200140,
+          "text": "い"
+        },
+        {
+          "startMs": 200140,
+          "endMs": 200420,
+          "text": "と"
+        },
+        {
+          "startMs": 200420,
+          "endMs": 200610,
+          "text": "意"
+        },
+        {
+          "startMs": 200610,
+          "endMs": 201080,
+          "text": "味"
+        },
+        {
+          "startMs": 201080,
+          "endMs": 201350,
+          "text": "な"
+        },
+        {
+          "startMs": 201350,
+          "endMs": 201620,
+          "text": "ん"
+        },
+        {
+          "startMs": 201620,
+          "endMs": 202150,
+          "text": "て"
+        },
+        {
+          "startMs": 202150,
+          "endMs": 202590,
+          "text": "な"
+        },
+        {
+          "startMs": 202590,
+          "endMs": 202880,
+          "text": "い"
+        },
+        {
+          "startMs": 202880,
+          "endMs": 203470,
+          "text": "か"
+        },
+        {
+          "startMs": 203470,
+          "endMs": 205290,
+          "text": "ら"
+        }
+      ]
+    },
+    {
+      "text": "君呼ぶ 僕の嗚咽と秋時雨",
+      "startMs": 206140,
+      "endMs": 211210,
+      "words": [
+        {
+          "startMs": 206140,
+          "endMs": 206780,
+          "text": "君"
+        },
+        {
+          "startMs": 206780,
+          "endMs": 207410,
+          "text": "呼"
+        },
+        {
+          "startMs": 207410,
+          "endMs": 208170,
+          "text": "ぶ "
+        },
+        {
+          "startMs": 208170,
+          "endMs": 208620,
+          "text": "僕"
+        },
+        {
+          "startMs": 208620,
+          "endMs": 208880,
+          "text": "の"
+        },
+        {
+          "startMs": 208880,
+          "endMs": 209060,
+          "text": "嗚"
+        },
+        {
+          "startMs": 209060,
+          "endMs": 209350,
+          "text": "咽"
+        },
+        {
+          "startMs": 209350,
+          "endMs": 209520,
+          "text": "と"
+        },
+        {
+          "startMs": 209520,
+          "endMs": 209960,
+          "text": "秋"
+        },
+        {
+          "startMs": 209960,
+          "endMs": 211210,
+          "text": "時雨"
+        }
+      ]
+    },
+    {
+      "text": "混ざり合う健気な心音",
+      "startMs": 211600,
+      "endMs": 216590,
+      "words": [
+        {
+          "startMs": 211600,
+          "endMs": 211990,
+          "text": "混"
+        },
+        {
+          "startMs": 211990,
+          "endMs": 212240,
+          "text": "ざ"
+        },
+        {
+          "startMs": 212240,
+          "endMs": 212830,
+          "text": "り"
+        },
+        {
+          "startMs": 212830,
+          "endMs": 213240,
+          "text": "合"
+        },
+        {
+          "startMs": 213240,
+          "endMs": 213440,
+          "text": "う"
+        },
+        {
+          "startMs": 213440,
+          "endMs": 214560,
+          "text": "健気"
+        },
+        {
+          "startMs": 214560,
+          "endMs": 214920,
+          "text": "な"
+        },
+        {
+          "startMs": 214920,
+          "endMs": 215430,
+          "text": "心"
+        },
+        {
+          "startMs": 215430,
+          "endMs": 216590,
+          "text": "音"
+        }
+      ]
+    },
+    {
+      "text": "花緑青のような君が去っても",
+      "startMs": 216870,
+      "endMs": 221800,
+      "words": [
+        {
+          "startMs": 216870,
+          "endMs": 217480,
+          "text": "花"
+        },
+        {
+          "startMs": 217480,
+          "endMs": 218710,
+          "text": "緑"
+        },
+        {
+          "startMs": 218710,
+          "endMs": 219220,
+          "text": "青"
+        },
+        {
+          "startMs": 219220,
+          "endMs": 219430,
+          "text": "の"
+        },
+        {
+          "startMs": 219430,
+          "endMs": 219560,
+          "text": "よ"
+        },
+        {
+          "startMs": 219560,
+          "endMs": 219690,
+          "text": "う"
+        },
+        {
+          "startMs": 219690,
+          "endMs": 219960,
+          "text": "な"
+        },
+        {
+          "startMs": 219960,
+          "endMs": 220330,
+          "text": "君"
+        },
+        {
+          "startMs": 220330,
+          "endMs": 220590,
+          "text": "が"
+        },
+        {
+          "startMs": 220590,
+          "endMs": 220930,
+          "text": "去"
+        },
+        {
+          "startMs": 220930,
+          "endMs": 221280,
+          "text": "っ"
+        },
+        {
+          "startMs": 221280,
+          "endMs": 221540,
+          "text": "て"
+        },
+        {
+          "startMs": 221540,
+          "endMs": 221800,
+          "text": "も"
+        }
+      ]
+    },
+    {
+      "text": "揚々とこの物語はただ",
+      "startMs": 221800,
+      "endMs": 227000,
+      "words": [
+        {
+          "startMs": 221800,
+          "endMs": 222140,
+          "text": "揚"
+        },
+        {
+          "startMs": 222140,
+          "endMs": 222780,
+          "text": "々"
+        },
+        {
+          "startMs": 222780,
+          "endMs": 223240,
+          "text": "と"
+        },
+        {
+          "startMs": 223240,
+          "endMs": 223420,
+          "text": "こ"
+        },
+        {
+          "startMs": 223420,
+          "endMs": 223810,
+          "text": "の"
+        },
+        {
+          "startMs": 223810,
+          "endMs": 224230,
+          "text": "物"
+        },
+        {
+          "startMs": 224230,
+          "endMs": 224890,
+          "text": "語"
+        },
+        {
+          "startMs": 224890,
+          "endMs": 225210,
+          "text": "は"
+        },
+        {
+          "startMs": 225210,
+          "endMs": 225400,
+          "text": "た"
+        },
+        {
+          "startMs": 225400,
+          "endMs": 227000,
+          "text": "だ"
+        }
+      ]
+    },
+    {
+      "text": "君だけがいればいいんだから",
+      "startMs": 227210,
+      "endMs": 232410,
+      "words": [
+        {
+          "startMs": 227210,
+          "endMs": 228150,
+          "text": "君"
+        },
+        {
+          "startMs": 228150,
+          "endMs": 228400,
+          "text": "だ"
+        },
+        {
+          "startMs": 228400,
+          "endMs": 228940,
+          "text": "け"
+        },
+        {
+          "startMs": 228940,
+          "endMs": 229340,
+          "text": "が"
+        },
+        {
+          "startMs": 229340,
+          "endMs": 229520,
+          "text": "い"
+        },
+        {
+          "startMs": 229520,
+          "endMs": 229780,
+          "text": "れ"
+        },
+        {
+          "startMs": 229780,
+          "endMs": 230180,
+          "text": "ば"
+        },
+        {
+          "startMs": 230180,
+          "endMs": 230440,
+          "text": "い"
+        },
+        {
+          "startMs": 230440,
+          "endMs": 230690,
+          "text": "い"
+        },
+        {
+          "startMs": 230690,
+          "endMs": 230950,
+          "text": "ん"
+        },
+        {
+          "startMs": 230950,
+          "endMs": 231320,
+          "text": "だ"
+        },
+        {
+          "startMs": 231320,
+          "endMs": 231490,
+          "text": "か"
+        },
+        {
+          "startMs": 231490,
+          "endMs": 232410,
+          "text": "ら"
+        }
+      ]
+    },
+    {
+      "text": "君だけが僕の全てだ",
+      "startMs": 232580,
+      "endMs": 237670,
+      "words": [
+        {
+          "startMs": 232580,
+          "endMs": 233210,
+          "text": "君"
+        },
+        {
+          "startMs": 233210,
+          "endMs": 233630,
+          "text": "だ"
+        },
+        {
+          "startMs": 233630,
+          "endMs": 234250,
+          "text": "け"
+        },
+        {
+          "startMs": 234250,
+          "endMs": 234530,
+          "text": "が"
+        },
+        {
+          "startMs": 234530,
+          "endMs": 234870,
+          "text": "僕"
+        },
+        {
+          "startMs": 234870,
+          "endMs": 235130,
+          "text": "の"
+        },
+        {
+          "startMs": 235130,
+          "endMs": 235980,
+          "text": "全"
+        },
+        {
+          "startMs": 235980,
+          "endMs": 236180,
+          "text": "て"
+        },
+        {
+          "startMs": 236180,
+          "endMs": 237670,
+          "text": "だ"
+        }
+      ]
+    },
+    {
+      "text": "だから此処で眠らせて",
+      "startMs": 237890,
+      "endMs": 241900,
+      "words": [
+        {
+          "startMs": 237890,
+          "endMs": 238250,
+          "text": "だ"
+        },
+        {
+          "startMs": 238250,
+          "endMs": 238620,
+          "text": "か"
+        },
+        {
+          "startMs": 238620,
+          "endMs": 238970,
+          "text": "ら"
+        },
+        {
+          "startMs": 238970,
+          "endMs": 239540,
+          "text": "此"
+        },
+        {
+          "startMs": 239540,
+          "endMs": 239920,
+          "text": "処"
+        },
+        {
+          "startMs": 239920,
+          "endMs": 240130,
+          "text": "で"
+        },
+        {
+          "startMs": 240130,
+          "endMs": 240960,
+          "text": "眠"
+        },
+        {
+          "startMs": 240960,
+          "endMs": 241370,
+          "text": "ら"
+        },
+        {
+          "startMs": 241370,
+          "endMs": 241690,
+          "text": "せ"
+        },
+        {
+          "startMs": 241690,
+          "endMs": 241900,
+          "text": "て"
+        }
+      ]
+    },
+    {
+      "text": "止まる鼓動の音がした",
+      "startMs": 241900,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 241900,
+          "endMs": 242160,
+          "text": "止"
+        },
+        {
+          "startMs": 242160,
+          "endMs": 242540,
+          "text": "ま"
+        },
+        {
+          "startMs": 242540,
+          "endMs": 242740,
+          "text": "る"
+        },
+        {
+          "startMs": 242740,
+          "endMs": 242890,
+          "text": "鼓"
+        },
+        {
+          "startMs": 242890,
+          "endMs": 243170,
+          "text": "動"
+        },
+        {
+          "startMs": 243170,
+          "endMs": 243490,
+          "text": "の"
+        },
+        {
+          "startMs": 243490,
+          "endMs": 243950,
+          "text": "音"
+        },
+        {
+          "startMs": 243950,
+          "endMs": 244200,
+          "text": "が"
+        },
+        {
+          "startMs": 244200,
+          "endMs": 244370,
+          "text": "し"
+        },
+        {
+          "startMs": 244370,
+          "endMs": 245110,
+          "text": "た"
+        }
+      ]
+    }
+  ]
+}

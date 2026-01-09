@@ -1,0 +1,831 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：ivri",
+      "words": [
+        {
+          "text": "作曲：ivri",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作词：ivri",
+      "words": [
+        {
+          "text": "作词：ivri",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Isolated - Redrose/ivri",
+      "startMs": 0,
+      "endMs": 1410,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 410,
+          "text": "Isolated "
+        },
+        {
+          "startMs": 410,
+          "endMs": 410,
+          "text": "- "
+        },
+        {
+          "startMs": 410,
+          "endMs": 1410,
+          "text": "Redrose/ivri"
+        }
+      ]
+    },
+    {
+      "text": "Mind if I say goodnight",
+      "startMs": 1410,
+      "endMs": 4020,
+      "words": [
+        {
+          "startMs": 1410,
+          "endMs": 1500,
+          "text": "Mind "
+        },
+        {
+          "startMs": 1500,
+          "endMs": 1660,
+          "text": "if "
+        },
+        {
+          "startMs": 1660,
+          "endMs": 1900,
+          "text": "I "
+        },
+        {
+          "startMs": 1900,
+          "endMs": 2370,
+          "text": "say "
+        },
+        {
+          "startMs": 2380,
+          "endMs": 4020,
+          "text": "goodnight"
+        }
+      ]
+    },
+    {
+      "text": "Cause I'm getting kind of restless",
+      "startMs": 4020,
+      "endMs": 8500,
+      "words": [
+        {
+          "startMs": 4020,
+          "endMs": 4900,
+          "text": "Cause "
+        },
+        {
+          "startMs": 4900,
+          "endMs": 5420,
+          "text": "I'm "
+        },
+        {
+          "startMs": 5420,
+          "endMs": 5770,
+          "text": "getting "
+        },
+        {
+          "startMs": 6300,
+          "endMs": 6580,
+          "text": "kind "
+        },
+        {
+          "startMs": 6580,
+          "endMs": 6850,
+          "text": "of "
+        },
+        {
+          "startMs": 7060,
+          "endMs": 8500,
+          "text": "restless"
+        }
+      ]
+    },
+    {
+      "text": "I won't dare close my eyes",
+      "startMs": 8500,
+      "endMs": 12740,
+      "words": [
+        {
+          "startMs": 8500,
+          "endMs": 9010,
+          "text": "I "
+        },
+        {
+          "startMs": 9010,
+          "endMs": 9690,
+          "text": "won't "
+        },
+        {
+          "startMs": 9690,
+          "endMs": 10130,
+          "text": "dare "
+        },
+        {
+          "startMs": 10580,
+          "endMs": 11090,
+          "text": "close "
+        },
+        {
+          "startMs": 11220,
+          "endMs": 11730,
+          "text": "my "
+        },
+        {
+          "startMs": 11730,
+          "endMs": 12740,
+          "text": "eyes"
+        }
+      ]
+    },
+    {
+      "text": "Cause I know that I can fight this",
+      "startMs": 12740,
+      "endMs": 17220,
+      "words": [
+        {
+          "startMs": 12740,
+          "endMs": 13460,
+          "text": "Cause "
+        },
+        {
+          "startMs": 13460,
+          "endMs": 13850,
+          "text": "I "
+        },
+        {
+          "startMs": 13900,
+          "endMs": 14410,
+          "text": "know "
+        },
+        {
+          "startMs": 14460,
+          "endMs": 14880,
+          "text": "that "
+        },
+        {
+          "startMs": 14880,
+          "endMs": 15280,
+          "text": "I "
+        },
+        {
+          "startMs": 15280,
+          "endMs": 15770,
+          "text": "can "
+        },
+        {
+          "startMs": 15770,
+          "endMs": 16370,
+          "text": "fight "
+        },
+        {
+          "startMs": 16460,
+          "endMs": 17220,
+          "text": "this"
+        }
+      ]
+    },
+    {
+      "text": "Mind if I say goodnight",
+      "startMs": 17220,
+      "endMs": 21460,
+      "words": [
+        {
+          "startMs": 17220,
+          "endMs": 17770,
+          "text": "Mind "
+        },
+        {
+          "startMs": 17820,
+          "endMs": 18320,
+          "text": "if "
+        },
+        {
+          "startMs": 18320,
+          "endMs": 18810,
+          "text": "I "
+        },
+        {
+          "startMs": 19300,
+          "endMs": 19810,
+          "text": "say "
+        },
+        {
+          "startMs": 19900,
+          "endMs": 21460,
+          "text": "goodnight"
+        }
+      ]
+    },
+    {
+      "text": "Cause I'm getting kind of restless",
+      "startMs": 21460,
+      "endMs": 25940,
+      "words": [
+        {
+          "startMs": 21460,
+          "endMs": 22340,
+          "text": "Cause "
+        },
+        {
+          "startMs": 22340,
+          "endMs": 22860,
+          "text": "I'm "
+        },
+        {
+          "startMs": 22860,
+          "endMs": 23210,
+          "text": "getting "
+        },
+        {
+          "startMs": 23700,
+          "endMs": 24000,
+          "text": "kind "
+        },
+        {
+          "startMs": 24000,
+          "endMs": 24290,
+          "text": "of "
+        },
+        {
+          "startMs": 24540,
+          "endMs": 25940,
+          "text": "restless"
+        }
+      ]
+    },
+    {
+      "text": "I won't dare close my eyes",
+      "startMs": 25940,
+      "endMs": 30140,
+      "words": [
+        {
+          "startMs": 25940,
+          "endMs": 26450,
+          "text": "I "
+        },
+        {
+          "startMs": 26450,
+          "endMs": 27130,
+          "text": "won't "
+        },
+        {
+          "startMs": 27130,
+          "endMs": 27570,
+          "text": "dare "
+        },
+        {
+          "startMs": 27980,
+          "endMs": 28490,
+          "text": "close "
+        },
+        {
+          "startMs": 28660,
+          "endMs": 29170,
+          "text": "my "
+        },
+        {
+          "startMs": 29170,
+          "endMs": 30140,
+          "text": "eyes"
+        }
+      ]
+    },
+    {
+      "text": "Cause I know that I can fight this",
+      "startMs": 30140,
+      "endMs": 34660,
+      "words": [
+        {
+          "startMs": 30140,
+          "endMs": 30940,
+          "text": "Cause "
+        },
+        {
+          "startMs": 30940,
+          "endMs": 31330,
+          "text": "I "
+        },
+        {
+          "startMs": 31380,
+          "endMs": 31890,
+          "text": "know "
+        },
+        {
+          "startMs": 31940,
+          "endMs": 32340,
+          "text": "that "
+        },
+        {
+          "startMs": 32340,
+          "endMs": 32680,
+          "text": "I "
+        },
+        {
+          "startMs": 32680,
+          "endMs": 33130,
+          "text": "can "
+        },
+        {
+          "startMs": 33180,
+          "endMs": 33770,
+          "text": "fight "
+        },
+        {
+          "startMs": 33900,
+          "endMs": 34660,
+          "text": "this"
+        }
+      ]
+    },
+    {
+      "text": "Mind if I say goodnight",
+      "startMs": 34660,
+      "endMs": 38940,
+      "words": [
+        {
+          "startMs": 34660,
+          "endMs": 35250,
+          "text": "Mind "
+        },
+        {
+          "startMs": 35300,
+          "endMs": 35800,
+          "text": "if "
+        },
+        {
+          "startMs": 35800,
+          "endMs": 36290,
+          "text": "I "
+        },
+        {
+          "startMs": 36740,
+          "endMs": 37250,
+          "text": "say "
+        },
+        {
+          "startMs": 37300,
+          "endMs": 38940,
+          "text": "goodnight"
+        }
+      ]
+    },
+    {
+      "text": "Cause I'm getting kind of restless",
+      "startMs": 38940,
+      "endMs": 43420,
+      "words": [
+        {
+          "startMs": 38940,
+          "endMs": 39780,
+          "text": "Cause "
+        },
+        {
+          "startMs": 39780,
+          "endMs": 40300,
+          "text": "I'm "
+        },
+        {
+          "startMs": 40300,
+          "endMs": 40690,
+          "text": "getting "
+        },
+        {
+          "startMs": 41140,
+          "endMs": 41460,
+          "text": "kind "
+        },
+        {
+          "startMs": 41460,
+          "endMs": 41770,
+          "text": "of "
+        },
+        {
+          "startMs": 41940,
+          "endMs": 43420,
+          "text": "restless"
+        }
+      ]
+    },
+    {
+      "text": "I won't dare close my eyes",
+      "startMs": 43420,
+      "endMs": 47620,
+      "words": [
+        {
+          "startMs": 43420,
+          "endMs": 43930,
+          "text": "I "
+        },
+        {
+          "startMs": 43930,
+          "endMs": 44530,
+          "text": "won't "
+        },
+        {
+          "startMs": 44530,
+          "endMs": 45010,
+          "text": "dare "
+        },
+        {
+          "startMs": 45460,
+          "endMs": 45970,
+          "text": "close "
+        },
+        {
+          "startMs": 46140,
+          "endMs": 46650,
+          "text": "my "
+        },
+        {
+          "startMs": 46650,
+          "endMs": 47620,
+          "text": "eyes"
+        }
+      ]
+    },
+    {
+      "text": "Cause I know that I can fight this",
+      "startMs": 47620,
+      "endMs": 52180,
+      "words": [
+        {
+          "startMs": 47620,
+          "endMs": 48380,
+          "text": "Cause "
+        },
+        {
+          "startMs": 48380,
+          "endMs": 48770,
+          "text": "I "
+        },
+        {
+          "startMs": 48820,
+          "endMs": 49330,
+          "text": "know "
+        },
+        {
+          "startMs": 49420,
+          "endMs": 49800,
+          "text": "that "
+        },
+        {
+          "startMs": 49800,
+          "endMs": 50140,
+          "text": "I "
+        },
+        {
+          "startMs": 50140,
+          "endMs": 50610,
+          "text": "can "
+        },
+        {
+          "startMs": 50620,
+          "endMs": 51250,
+          "text": "fight "
+        },
+        {
+          "startMs": 51340,
+          "endMs": 52180,
+          "text": "this"
+        }
+      ]
+    },
+    {
+      "text": "Mind if I say goodnight",
+      "startMs": 52180,
+      "endMs": 56460,
+      "words": [
+        {
+          "startMs": 52180,
+          "endMs": 52730,
+          "text": "Mind "
+        },
+        {
+          "startMs": 52740,
+          "endMs": 53250,
+          "text": "if "
+        },
+        {
+          "startMs": 53260,
+          "endMs": 53770,
+          "text": "I "
+        },
+        {
+          "startMs": 54220,
+          "endMs": 54730,
+          "text": "say "
+        },
+        {
+          "startMs": 55020,
+          "endMs": 56460,
+          "text": "goodnight"
+        }
+      ]
+    },
+    {
+      "text": "Cause I'm getting kind of restless",
+      "startMs": 56460,
+      "endMs": 60060,
+      "words": [
+        {
+          "startMs": 56460,
+          "endMs": 57260,
+          "text": "Cause "
+        },
+        {
+          "startMs": 57260,
+          "endMs": 57780,
+          "text": "I'm "
+        },
+        {
+          "startMs": 57780,
+          "endMs": 58720,
+          "text": "getting "
+        },
+        {
+          "startMs": 58720,
+          "endMs": 59000,
+          "text": "kind "
+        },
+        {
+          "startMs": 59000,
+          "endMs": 59370,
+          "text": "of "
+        },
+        {
+          "startMs": 59370,
+          "endMs": 60060,
+          "text": "restless"
+        }
+      ]
+    },
+    {
+      "text": "I won't dare close my eyes",
+      "startMs": 60060,
+      "endMs": 64740,
+      "words": [
+        {
+          "startMs": 60060,
+          "endMs": 60570,
+          "text": "I "
+        },
+        {
+          "startMs": 60860,
+          "endMs": 61620,
+          "text": "won't "
+        },
+        {
+          "startMs": 61620,
+          "endMs": 61930,
+          "text": "dare "
+        },
+        {
+          "startMs": 63060,
+          "endMs": 63520,
+          "text": "close "
+        },
+        {
+          "startMs": 63520,
+          "endMs": 63970,
+          "text": "my "
+        },
+        {
+          "startMs": 63970,
+          "endMs": 64740,
+          "text": "eyes"
+        }
+      ]
+    },
+    {
+      "text": "Cause I know that I can fight this",
+      "startMs": 64740,
+      "endMs": 71450,
+      "words": [
+        {
+          "startMs": 64740,
+          "endMs": 65850,
+          "text": "Cause "
+        },
+        {
+          "startMs": 66300,
+          "endMs": 66580,
+          "text": "I "
+        },
+        {
+          "startMs": 66580,
+          "endMs": 66850,
+          "text": "know "
+        },
+        {
+          "startMs": 66900,
+          "endMs": 67300,
+          "text": "that "
+        },
+        {
+          "startMs": 67300,
+          "endMs": 67620,
+          "text": "I "
+        },
+        {
+          "startMs": 67620,
+          "endMs": 68050,
+          "text": "can "
+        },
+        {
+          "startMs": 68420,
+          "endMs": 69180,
+          "text": "fight "
+        },
+        {
+          "startMs": 69180,
+          "endMs": 71450,
+          "text": "this"
+        }
+      ]
+    },
+    {
+      "text": "Mind if I say goodnight",
+      "startMs": 72860,
+      "endMs": 108740,
+      "words": [
+        {
+          "startMs": 72860,
+          "endMs": 78890,
+          "text": "Mind "
+        },
+        {
+          "startMs": 105100,
+          "endMs": 105600,
+          "text": "if "
+        },
+        {
+          "startMs": 105600,
+          "endMs": 106090,
+          "text": "I "
+        },
+        {
+          "startMs": 106580,
+          "endMs": 107090,
+          "text": "say "
+        },
+        {
+          "startMs": 107100,
+          "endMs": 108740,
+          "text": "goodnight"
+        }
+      ]
+    },
+    {
+      "text": "Cause I'm getting kind of restless",
+      "startMs": 108740,
+      "endMs": 113180,
+      "words": [
+        {
+          "startMs": 108740,
+          "endMs": 109620,
+          "text": "Cause "
+        },
+        {
+          "startMs": 109620,
+          "endMs": 110180,
+          "text": "I'm "
+        },
+        {
+          "startMs": 110180,
+          "endMs": 110490,
+          "text": "getting "
+        },
+        {
+          "startMs": 111020,
+          "endMs": 111320,
+          "text": "kind "
+        },
+        {
+          "startMs": 111320,
+          "endMs": 111610,
+          "text": "of "
+        },
+        {
+          "startMs": 111780,
+          "endMs": 113180,
+          "text": "restless"
+        }
+      ]
+    },
+    {
+      "text": "I won't dare close my eyes",
+      "startMs": 113180,
+      "endMs": 117460,
+      "words": [
+        {
+          "startMs": 113180,
+          "endMs": 113690,
+          "text": "I "
+        },
+        {
+          "startMs": 113700,
+          "endMs": 114370,
+          "text": "won't "
+        },
+        {
+          "startMs": 114370,
+          "endMs": 114850,
+          "text": "dare "
+        },
+        {
+          "startMs": 115260,
+          "endMs": 115770,
+          "text": "close "
+        },
+        {
+          "startMs": 115940,
+          "endMs": 116450,
+          "text": "my "
+        },
+        {
+          "startMs": 116450,
+          "endMs": 117460,
+          "text": "eyes"
+        }
+      ]
+    },
+    {
+      "text": "Cause I know that I can fight this",
+      "startMs": 117460,
+      "endMs": 123690,
+      "words": [
+        {
+          "startMs": 117460,
+          "endMs": 118180,
+          "text": "Cause "
+        },
+        {
+          "startMs": 118180,
+          "endMs": 118570,
+          "text": "I "
+        },
+        {
+          "startMs": 118620,
+          "endMs": 119130,
+          "text": "know "
+        },
+        {
+          "startMs": 119260,
+          "endMs": 119760,
+          "text": "that "
+        },
+        {
+          "startMs": 119760,
+          "endMs": 120100,
+          "text": "I "
+        },
+        {
+          "startMs": 120100,
+          "endMs": 120450,
+          "text": "can "
+        },
+        {
+          "startMs": 120460,
+          "endMs": 121050,
+          "text": "fight "
+        },
+        {
+          "startMs": 121180,
+          "endMs": 123690,
+          "text": "this"
+        }
+      ]
+    },
+    {
+      "startMs": 123690,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：小歪",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：小歪",
+          "startMs": 123690,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

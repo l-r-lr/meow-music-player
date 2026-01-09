@@ -1,0 +1,1340 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 6870,
+      "text": "作曲：Andrew M",
+      "words": [
+        {
+          "text": "作曲：Andrew M",
+          "startMs": 0,
+          "endMs": 6870
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 6870,
+      "endMs": 13740,
+      "text": "作词：Andrew M",
+      "words": [
+        {
+          "text": "作词：Andrew M",
+          "startMs": 6870,
+          "endMs": 13740
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "The train clicks like a pocket watch counting on my sin",
+      "startMs": 13740,
+      "endMs": 18620,
+      "words": [
+        {
+          "startMs": 13740,
+          "endMs": 13910,
+          "text": "The "
+        },
+        {
+          "startMs": 13910,
+          "endMs": 14270,
+          "text": "train "
+        },
+        {
+          "startMs": 14270,
+          "endMs": 14740,
+          "text": "clicks "
+        },
+        {
+          "startMs": 14740,
+          "endMs": 15050,
+          "text": "like "
+        },
+        {
+          "startMs": 15050,
+          "endMs": 15460,
+          "text": "a "
+        },
+        {
+          "startMs": 15460,
+          "endMs": 15890,
+          "text": "pocket "
+        },
+        {
+          "startMs": 15890,
+          "endMs": 16180,
+          "text": "watch "
+        },
+        {
+          "startMs": 16850,
+          "endMs": 17560,
+          "text": "counting "
+        },
+        {
+          "startMs": 17560,
+          "endMs": 17860,
+          "text": "on "
+        },
+        {
+          "startMs": 17890,
+          "endMs": 18260,
+          "text": "my "
+        },
+        {
+          "startMs": 18260,
+          "endMs": 18620,
+          "text": "sin"
+        }
+      ]
+    },
+    {
+      "text": "A lantern swings in the cold night air witness to where I've been",
+      "startMs": 19850,
+      "endMs": 24980,
+      "words": [
+        {
+          "startMs": 19850,
+          "endMs": 20200,
+          "text": "A "
+        },
+        {
+          "startMs": 20200,
+          "endMs": 20860,
+          "text": "lantern "
+        },
+        {
+          "startMs": 20860,
+          "endMs": 21320,
+          "text": "swings "
+        },
+        {
+          "startMs": 21320,
+          "endMs": 21560,
+          "text": "in "
+        },
+        {
+          "startMs": 21560,
+          "endMs": 21820,
+          "text": "the "
+        },
+        {
+          "startMs": 21820,
+          "endMs": 22060,
+          "text": "cold "
+        },
+        {
+          "startMs": 22060,
+          "endMs": 22460,
+          "text": "night "
+        },
+        {
+          "startMs": 22460,
+          "endMs": 22860,
+          "text": "air "
+        },
+        {
+          "startMs": 23170,
+          "endMs": 23820,
+          "text": "witness "
+        },
+        {
+          "startMs": 23820,
+          "endMs": 24080,
+          "text": "to "
+        },
+        {
+          "startMs": 24080,
+          "endMs": 24380,
+          "text": "where "
+        },
+        {
+          "startMs": 24380,
+          "endMs": 24780,
+          "text": "I've "
+        },
+        {
+          "startMs": 24780,
+          "endMs": 24980,
+          "text": "been"
+        }
+      ]
+    },
+    {
+      "text": "I held her hand I swore it true said I'd never let her (be) afraid",
+      "startMs": 25210,
+      "endMs": 31380,
+      "words": [
+        {
+          "startMs": 25210,
+          "endMs": 25580,
+          "text": "I "
+        },
+        {
+          "startMs": 25580,
+          "endMs": 25980,
+          "text": "held "
+        },
+        {
+          "startMs": 25980,
+          "endMs": 26340,
+          "text": "her "
+        },
+        {
+          "startMs": 26370,
+          "endMs": 26740,
+          "text": "hand "
+        },
+        {
+          "startMs": 26930,
+          "endMs": 27280,
+          "text": "I "
+        },
+        {
+          "startMs": 27280,
+          "endMs": 27520,
+          "text": "swore "
+        },
+        {
+          "startMs": 27520,
+          "endMs": 27820,
+          "text": "it "
+        },
+        {
+          "startMs": 27820,
+          "endMs": 28180,
+          "text": "true "
+        },
+        {
+          "startMs": 28930,
+          "endMs": 29300,
+          "text": "said "
+        },
+        {
+          "startMs": 29300,
+          "endMs": 29530,
+          "text": "I'd "
+        },
+        {
+          "startMs": 29530,
+          "endMs": 29820,
+          "text": "never "
+        },
+        {
+          "startMs": 30290,
+          "endMs": 30500,
+          "text": "let "
+        },
+        {
+          "startMs": 30500,
+          "endMs": 30700,
+          "text": "her "
+        },
+        {
+          "startMs": 30700,
+          "endMs": 30860,
+          "text": "(be) "
+        },
+        {
+          "startMs": 30860,
+          "endMs": 31380,
+          "text": "afraid"
+        }
+      ]
+    },
+    {
+      "text": "With the tracks are long and I lost my grip promises slip away",
+      "startMs": 31490,
+      "endMs": 37340,
+      "words": [
+        {
+          "startMs": 31490,
+          "endMs": 31780,
+          "text": "With "
+        },
+        {
+          "startMs": 31780,
+          "endMs": 32040,
+          "text": "the "
+        },
+        {
+          "startMs": 32040,
+          "endMs": 32320,
+          "text": "tracks "
+        },
+        {
+          "startMs": 32320,
+          "endMs": 32580,
+          "text": "are "
+        },
+        {
+          "startMs": 32580,
+          "endMs": 32860,
+          "text": "long "
+        },
+        {
+          "startMs": 33130,
+          "endMs": 33400,
+          "text": "and "
+        },
+        {
+          "startMs": 33400,
+          "endMs": 33660,
+          "text": "I "
+        },
+        {
+          "startMs": 33660,
+          "endMs": 33960,
+          "text": "lost "
+        },
+        {
+          "startMs": 33960,
+          "endMs": 34300,
+          "text": "my "
+        },
+        {
+          "startMs": 34300,
+          "endMs": 34700,
+          "text": "grip "
+        },
+        {
+          "startMs": 35050,
+          "endMs": 36020,
+          "text": "promises "
+        },
+        {
+          "startMs": 36530,
+          "endMs": 37060,
+          "text": "slip "
+        },
+        {
+          "startMs": 37060,
+          "endMs": 37340,
+          "text": "away"
+        }
+      ]
+    },
+    {
+      "text": "Freight Yard promises they rattle and they groan",
+      "startMs": 42010,
+      "endMs": 47100,
+      "words": [
+        {
+          "startMs": 42010,
+          "endMs": 42580,
+          "text": "Freight "
+        },
+        {
+          "startMs": 42930,
+          "endMs": 43380,
+          "text": "Yard "
+        },
+        {
+          "startMs": 43690,
+          "endMs": 44740,
+          "text": "promises "
+        },
+        {
+          "startMs": 44930,
+          "endMs": 45300,
+          "text": "they "
+        },
+        {
+          "startMs": 45300,
+          "endMs": 46120,
+          "text": "rattle "
+        },
+        {
+          "startMs": 46120,
+          "endMs": 46400,
+          "text": "and "
+        },
+        {
+          "startMs": 46400,
+          "endMs": 46700,
+          "text": "they "
+        },
+        {
+          "startMs": 46700,
+          "endMs": 47100,
+          "text": "groan"
+        }
+      ]
+    },
+    {
+      "text": "The weight of what I said still cuts into the bone",
+      "startMs": 48250,
+      "endMs": 53420,
+      "words": [
+        {
+          "startMs": 48250,
+          "endMs": 48620,
+          "text": "The "
+        },
+        {
+          "startMs": 48620,
+          "endMs": 48860,
+          "text": "weight "
+        },
+        {
+          "startMs": 48890,
+          "endMs": 49260,
+          "text": "of "
+        },
+        {
+          "startMs": 49260,
+          "endMs": 49560,
+          "text": "what "
+        },
+        {
+          "startMs": 49560,
+          "endMs": 49840,
+          "text": "I "
+        },
+        {
+          "startMs": 49840,
+          "endMs": 50180,
+          "text": "said "
+        },
+        {
+          "startMs": 50850,
+          "endMs": 51220,
+          "text": "still "
+        },
+        {
+          "startMs": 51450,
+          "endMs": 51900,
+          "text": "cuts "
+        },
+        {
+          "startMs": 52050,
+          "endMs": 52420,
+          "text": "into "
+        },
+        {
+          "startMs": 52810,
+          "endMs": 53180,
+          "text": "the "
+        },
+        {
+          "startMs": 53180,
+          "endMs": 53420,
+          "text": "bone"
+        }
+      ]
+    },
+    {
+      "text": "I swore to build a future but the past is all I've known",
+      "startMs": 54210,
+      "endMs": 59740,
+      "words": [
+        {
+          "startMs": 54210,
+          "endMs": 54580,
+          "text": "I "
+        },
+        {
+          "startMs": 54580,
+          "endMs": 54980,
+          "text": "swore "
+        },
+        {
+          "startMs": 55370,
+          "endMs": 55660,
+          "text": "to "
+        },
+        {
+          "startMs": 55660,
+          "endMs": 55940,
+          "text": "build "
+        },
+        {
+          "startMs": 55940,
+          "endMs": 56280,
+          "text": "a "
+        },
+        {
+          "startMs": 56280,
+          "endMs": 56620,
+          "text": "future "
+        },
+        {
+          "startMs": 57370,
+          "endMs": 57640,
+          "text": "but "
+        },
+        {
+          "startMs": 57640,
+          "endMs": 57900,
+          "text": "the "
+        },
+        {
+          "startMs": 57900,
+          "endMs": 58220,
+          "text": "past "
+        },
+        {
+          "startMs": 58330,
+          "endMs": 58640,
+          "text": "is "
+        },
+        {
+          "startMs": 58640,
+          "endMs": 58940,
+          "text": "all "
+        },
+        {
+          "startMs": 58970,
+          "endMs": 59500,
+          "text": "I've "
+        },
+        {
+          "startMs": 59500,
+          "endMs": 59740,
+          "text": "known"
+        }
+      ]
+    },
+    {
+      "text": "Freight Yard promises they leave a man alone",
+      "startMs": 60970,
+      "endMs": 67580,
+      "words": [
+        {
+          "startMs": 60970,
+          "endMs": 61500,
+          "text": "Freight "
+        },
+        {
+          "startMs": 61810,
+          "endMs": 62300,
+          "text": "Yard "
+        },
+        {
+          "startMs": 62650,
+          "endMs": 63700,
+          "text": "promises "
+        },
+        {
+          "startMs": 63890,
+          "endMs": 64260,
+          "text": "they "
+        },
+        {
+          "startMs": 64260,
+          "endMs": 64620,
+          "text": "leave "
+        },
+        {
+          "startMs": 66170,
+          "endMs": 66520,
+          "text": "a "
+        },
+        {
+          "startMs": 66520,
+          "endMs": 66860,
+          "text": "man "
+        },
+        {
+          "startMs": 67050,
+          "endMs": 67580,
+          "text": "alone"
+        }
+      ]
+    },
+    {
+      "text": "I told my boy I teach him right how to stand how to fight",
+      "startMs": 73290,
+      "endMs": 78660,
+      "words": [
+        {
+          "startMs": 73290,
+          "endMs": 73660,
+          "text": "I "
+        },
+        {
+          "startMs": 73690,
+          "endMs": 74100,
+          "text": "told "
+        },
+        {
+          "startMs": 74130,
+          "endMs": 74500,
+          "text": "my "
+        },
+        {
+          "startMs": 74500,
+          "endMs": 74900,
+          "text": "boy "
+        },
+        {
+          "startMs": 74930,
+          "endMs": 75300,
+          "text": "I "
+        },
+        {
+          "startMs": 75300,
+          "endMs": 75720,
+          "text": "teach "
+        },
+        {
+          "startMs": 75720,
+          "endMs": 76000,
+          "text": "him "
+        },
+        {
+          "startMs": 76000,
+          "endMs": 76300,
+          "text": "right "
+        },
+        {
+          "startMs": 76530,
+          "endMs": 76800,
+          "text": "how "
+        },
+        {
+          "startMs": 76800,
+          "endMs": 77000,
+          "text": "to "
+        },
+        {
+          "startMs": 77000,
+          "endMs": 77300,
+          "text": "stand "
+        },
+        {
+          "startMs": 77730,
+          "endMs": 78080,
+          "text": "how "
+        },
+        {
+          "startMs": 78080,
+          "endMs": 78420,
+          "text": "to "
+        },
+        {
+          "startMs": 78420,
+          "endMs": 78660,
+          "text": "fight"
+        }
+      ]
+    },
+    {
+      "text": "But I chase shadows lost today and he slipped in through the night",
+      "startMs": 79650,
+      "endMs": 85020,
+      "words": [
+        {
+          "startMs": 79650,
+          "endMs": 79960,
+          "text": "But "
+        },
+        {
+          "startMs": 79960,
+          "endMs": 80260,
+          "text": "I "
+        },
+        {
+          "startMs": 80410,
+          "endMs": 80900,
+          "text": "chase "
+        },
+        {
+          "startMs": 80900,
+          "endMs": 81540,
+          "text": "shadows "
+        },
+        {
+          "startMs": 81540,
+          "endMs": 82020,
+          "text": "lost "
+        },
+        {
+          "startMs": 82020,
+          "endMs": 82380,
+          "text": "today "
+        },
+        {
+          "startMs": 82650,
+          "endMs": 82920,
+          "text": "and "
+        },
+        {
+          "startMs": 82920,
+          "endMs": 83180,
+          "text": "he "
+        },
+        {
+          "startMs": 83180,
+          "endMs": 83660,
+          "text": "slipped "
+        },
+        {
+          "startMs": 83660,
+          "endMs": 83980,
+          "text": "in "
+        },
+        {
+          "startMs": 84010,
+          "endMs": 84380,
+          "text": "through "
+        },
+        {
+          "startMs": 84410,
+          "endMs": 84780,
+          "text": "the "
+        },
+        {
+          "startMs": 84780,
+          "endMs": 85020,
+          "text": "night"
+        }
+      ]
+    },
+    {
+      "text": "The iron hums of dirt tonight like it knows my every lie",
+      "startMs": 85970,
+      "endMs": 91340,
+      "words": [
+        {
+          "startMs": 85970,
+          "endMs": 86340,
+          "text": "The "
+        },
+        {
+          "startMs": 86340,
+          "endMs": 86620,
+          "text": "iron "
+        },
+        {
+          "startMs": 87090,
+          "endMs": 87600,
+          "text": "hums "
+        },
+        {
+          "startMs": 87600,
+          "endMs": 87920,
+          "text": "of "
+        },
+        {
+          "startMs": 87920,
+          "endMs": 88180,
+          "text": "dirt "
+        },
+        {
+          "startMs": 88330,
+          "endMs": 88960,
+          "text": "tonight "
+        },
+        {
+          "startMs": 88960,
+          "endMs": 89240,
+          "text": "like "
+        },
+        {
+          "startMs": 89240,
+          "endMs": 89540,
+          "text": "it "
+        },
+        {
+          "startMs": 89540,
+          "endMs": 90050,
+          "text": "knows "
+        },
+        {
+          "startMs": 90050,
+          "endMs": 90340,
+          "text": "my "
+        },
+        {
+          "startMs": 90340,
+          "endMs": 90700,
+          "text": "every "
+        },
+        {
+          "startMs": 90890,
+          "endMs": 91340,
+          "text": "lie"
+        }
+      ]
+    },
+    {
+      "text": "A fresh start feels a world away beneath this aching sky",
+      "startMs": 92290,
+      "endMs": 97660,
+      "words": [
+        {
+          "startMs": 92290,
+          "endMs": 92620,
+          "text": "A "
+        },
+        {
+          "startMs": 92620,
+          "endMs": 92940,
+          "text": "fresh "
+        },
+        {
+          "startMs": 93050,
+          "endMs": 93420,
+          "text": "start "
+        },
+        {
+          "startMs": 93490,
+          "endMs": 93900,
+          "text": "feels "
+        },
+        {
+          "startMs": 93900,
+          "endMs": 94160,
+          "text": "a "
+        },
+        {
+          "startMs": 94160,
+          "endMs": 94460,
+          "text": "world "
+        },
+        {
+          "startMs": 94650,
+          "endMs": 95020,
+          "text": "away "
+        },
+        {
+          "startMs": 95410,
+          "endMs": 96100,
+          "text": "beneath "
+        },
+        {
+          "startMs": 96290,
+          "endMs": 96660,
+          "text": "this "
+        },
+        {
+          "startMs": 96660,
+          "endMs": 97300,
+          "text": "aching "
+        },
+        {
+          "startMs": 97300,
+          "endMs": 97660,
+          "text": "sky"
+        }
+      ]
+    },
+    {
+      "text": "The gravel shifts beneath my boots each step a hollow sound",
+      "startMs": 114370,
+      "endMs": 119740,
+      "words": [
+        {
+          "startMs": 114370,
+          "endMs": 114740,
+          "text": "The "
+        },
+        {
+          "startMs": 114740,
+          "endMs": 115340,
+          "text": "gravel "
+        },
+        {
+          "startMs": 115340,
+          "endMs": 115820,
+          "text": "shifts "
+        },
+        {
+          "startMs": 115930,
+          "endMs": 116600,
+          "text": "beneath "
+        },
+        {
+          "startMs": 116600,
+          "endMs": 116940,
+          "text": "my "
+        },
+        {
+          "startMs": 116940,
+          "endMs": 117420,
+          "text": "boots "
+        },
+        {
+          "startMs": 117570,
+          "endMs": 117940,
+          "text": "each "
+        },
+        {
+          "startMs": 117940,
+          "endMs": 118380,
+          "text": "step "
+        },
+        {
+          "startMs": 118530,
+          "endMs": 118900,
+          "text": "a "
+        },
+        {
+          "startMs": 118900,
+          "endMs": 119340,
+          "text": "hollow "
+        },
+        {
+          "startMs": 119340,
+          "endMs": 119740,
+          "text": "sound"
+        }
+      ]
+    },
+    {
+      "text": "How many miles to redemption's door?",
+      "startMs": 119970,
+      "endMs": 123700,
+      "words": [
+        {
+          "startMs": 119970,
+          "endMs": 120340,
+          "text": "How "
+        },
+        {
+          "startMs": 120340,
+          "endMs": 120700,
+          "text": "many "
+        },
+        {
+          "startMs": 120850,
+          "endMs": 121340,
+          "text": "miles "
+        },
+        {
+          "startMs": 121850,
+          "endMs": 122220,
+          "text": "to "
+        },
+        {
+          "startMs": 122250,
+          "endMs": 123340,
+          "text": "redemption's "
+        },
+        {
+          "startMs": 123340,
+          "endMs": 123700,
+          "text": "door?"
+        }
+      ]
+    },
+    {
+      "text": "How long till I turn around?",
+      "startMs": 123890,
+      "endMs": 127380,
+      "words": [
+        {
+          "startMs": 123890,
+          "endMs": 124260,
+          "text": "How "
+        },
+        {
+          "startMs": 124260,
+          "endMs": 124620,
+          "text": "long "
+        },
+        {
+          "startMs": 126210,
+          "endMs": 126490,
+          "text": "till "
+        },
+        {
+          "startMs": 126490,
+          "endMs": 126720,
+          "text": "I "
+        },
+        {
+          "startMs": 126720,
+          "endMs": 127020,
+          "text": "turn "
+        },
+        {
+          "startMs": 127020,
+          "endMs": 127380,
+          "text": "around?"
+        }
+      ]
+    },
+    {
+      "text": "Freight Yard promises they rattle and they groan",
+      "startMs": 128850,
+      "endMs": 133940,
+      "words": [
+        {
+          "startMs": 128850,
+          "endMs": 129380,
+          "text": "Freight "
+        },
+        {
+          "startMs": 129730,
+          "endMs": 130180,
+          "text": "Yard "
+        },
+        {
+          "startMs": 130530,
+          "endMs": 131620,
+          "text": "promises "
+        },
+        {
+          "startMs": 131770,
+          "endMs": 132140,
+          "text": "they "
+        },
+        {
+          "startMs": 132140,
+          "endMs": 132940,
+          "text": "rattle "
+        },
+        {
+          "startMs": 132940,
+          "endMs": 133240,
+          "text": "and "
+        },
+        {
+          "startMs": 133240,
+          "endMs": 133540,
+          "text": "they "
+        },
+        {
+          "startMs": 133540,
+          "endMs": 133940,
+          "text": "groan"
+        }
+      ]
+    },
+    {
+      "text": "The weight of what I said still carves into the bone",
+      "startMs": 135090,
+      "endMs": 140260,
+      "words": [
+        {
+          "startMs": 135090,
+          "endMs": 135460,
+          "text": "The "
+        },
+        {
+          "startMs": 135460,
+          "endMs": 135700,
+          "text": "weight "
+        },
+        {
+          "startMs": 135730,
+          "endMs": 136100,
+          "text": "of "
+        },
+        {
+          "startMs": 136100,
+          "endMs": 136400,
+          "text": "what "
+        },
+        {
+          "startMs": 136400,
+          "endMs": 136680,
+          "text": "I "
+        },
+        {
+          "startMs": 136680,
+          "endMs": 137020,
+          "text": "said "
+        },
+        {
+          "startMs": 137690,
+          "endMs": 138060,
+          "text": "still "
+        },
+        {
+          "startMs": 138250,
+          "endMs": 138780,
+          "text": "carves "
+        },
+        {
+          "startMs": 138890,
+          "endMs": 139260,
+          "text": "into "
+        },
+        {
+          "startMs": 139650,
+          "endMs": 140020,
+          "text": "the "
+        },
+        {
+          "startMs": 140020,
+          "endMs": 140260,
+          "text": "bone"
+        }
+      ]
+    },
+    {
+      "text": "I swore to build a future but the past is all I've known",
+      "startMs": 141050,
+      "endMs": 146580,
+      "words": [
+        {
+          "startMs": 141050,
+          "endMs": 141420,
+          "text": "I "
+        },
+        {
+          "startMs": 141420,
+          "endMs": 141820,
+          "text": "swore "
+        },
+        {
+          "startMs": 142210,
+          "endMs": 142520,
+          "text": "to "
+        },
+        {
+          "startMs": 142520,
+          "endMs": 142820,
+          "text": "build "
+        },
+        {
+          "startMs": 142820,
+          "endMs": 143140,
+          "text": "a "
+        },
+        {
+          "startMs": 143140,
+          "endMs": 143460,
+          "text": "future "
+        },
+        {
+          "startMs": 144210,
+          "endMs": 144480,
+          "text": "but "
+        },
+        {
+          "startMs": 144480,
+          "endMs": 144740,
+          "text": "the "
+        },
+        {
+          "startMs": 144740,
+          "endMs": 145060,
+          "text": "past "
+        },
+        {
+          "startMs": 145170,
+          "endMs": 145480,
+          "text": "is "
+        },
+        {
+          "startMs": 145480,
+          "endMs": 145780,
+          "text": "all "
+        },
+        {
+          "startMs": 145810,
+          "endMs": 146340,
+          "text": "I've "
+        },
+        {
+          "startMs": 146340,
+          "endMs": 146580,
+          "text": "known"
+        }
+      ]
+    },
+    {
+      "text": "Freight Yard promises they leave a man alone",
+      "startMs": 147810,
+      "endMs": 154420,
+      "words": [
+        {
+          "startMs": 147810,
+          "endMs": 148340,
+          "text": "Freight "
+        },
+        {
+          "startMs": 148690,
+          "endMs": 149140,
+          "text": "Yard "
+        },
+        {
+          "startMs": 149490,
+          "endMs": 150540,
+          "text": "promises "
+        },
+        {
+          "startMs": 150690,
+          "endMs": 151060,
+          "text": "they "
+        },
+        {
+          "startMs": 151090,
+          "endMs": 151460,
+          "text": "leave "
+        },
+        {
+          "startMs": 153010,
+          "endMs": 153360,
+          "text": "a "
+        },
+        {
+          "startMs": 153360,
+          "endMs": 153700,
+          "text": "man "
+        },
+        {
+          "startMs": 153890,
+          "endMs": 154420,
+          "text": "alone"
+        }
+      ]
+    },
+    {
+      "text": "The whistle blows like a broken bell warning I can't shake",
+      "startMs": 157170,
+      "endMs": 162420,
+      "words": [
+        {
+          "startMs": 157170,
+          "endMs": 157520,
+          "text": "The "
+        },
+        {
+          "startMs": 157520,
+          "endMs": 158020,
+          "text": "whistle "
+        },
+        {
+          "startMs": 158020,
+          "endMs": 158460,
+          "text": "blows "
+        },
+        {
+          "startMs": 158610,
+          "endMs": 158900,
+          "text": "like "
+        },
+        {
+          "startMs": 158900,
+          "endMs": 159140,
+          "text": "a "
+        },
+        {
+          "startMs": 159140,
+          "endMs": 159460,
+          "text": "broken "
+        },
+        {
+          "startMs": 159570,
+          "endMs": 159980,
+          "text": "bell "
+        },
+        {
+          "startMs": 160370,
+          "endMs": 161280,
+          "text": "warning "
+        },
+        {
+          "startMs": 161280,
+          "endMs": 161580,
+          "text": "I "
+        },
+        {
+          "startMs": 161580,
+          "endMs": 162020,
+          "text": "can't "
+        },
+        {
+          "startMs": 162020,
+          "endMs": 162420,
+          "text": "shake"
+        }
+      ]
+    },
+    {
+      "text": "Every oath I've failed on her it goes in its way",
+      "startMs": 162970,
+      "endMs": 170260,
+      "words": [
+        {
+          "startMs": 162970,
+          "endMs": 163340,
+          "text": "Every "
+        },
+        {
+          "startMs": 163570,
+          "endMs": 164020,
+          "text": "oath "
+        },
+        {
+          "startMs": 164170,
+          "endMs": 164660,
+          "text": "I've "
+        },
+        {
+          "startMs": 164660,
+          "endMs": 164980,
+          "text": "failed "
+        },
+        {
+          "startMs": 165210,
+          "endMs": 165580,
+          "text": "on "
+        },
+        {
+          "startMs": 165580,
+          "endMs": 165940,
+          "text": "her "
+        },
+        {
+          "startMs": 168410,
+          "endMs": 168780,
+          "text": "it "
+        },
+        {
+          "startMs": 168780,
+          "endMs": 169140,
+          "text": "goes "
+        },
+        {
+          "startMs": 169290,
+          "endMs": 169660,
+          "text": "in "
+        },
+        {
+          "startMs": 169660,
+          "endMs": 170060,
+          "text": "its "
+        },
+        {
+          "startMs": 170060,
+          "endMs": 170260,
+          "text": "way"
+        }
+      ]
+    },
+    {
+      "text": "Woo woo woo woo",
+      "startMs": 170750,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 170750,
+          "endMs": 173750,
+          "text": "Woo "
+        },
+        {
+          "startMs": 173750,
+          "endMs": 176970,
+          "text": "woo "
+        },
+        {
+          "startMs": 176970,
+          "endMs": 180060,
+          "text": "woo "
+        },
+        {
+          "startMs": 180060,
+          "endMs": 181750,
+          "text": "woo"
+        }
+      ]
+    }
+  ]
+}

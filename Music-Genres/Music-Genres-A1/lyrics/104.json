@@ -1,0 +1,808 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 13080,
+      "text": "作曲：Milan Amen",
+      "words": [
+        {
+          "text": "作曲：Milan Amen",
+          "startMs": 0,
+          "endMs": 13080
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 13080,
+      "endMs": 26160,
+      "text": "作词：Milan Amen",
+      "words": [
+        {
+          "text": "作词：Milan Amen",
+          "startMs": 13080,
+          "endMs": 26160
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "I've been feeling far from home",
+      "startMs": 26160,
+      "endMs": 27880,
+      "words": [
+        {
+          "startMs": 26160,
+          "endMs": 26440,
+          "text": "I've "
+        },
+        {
+          "startMs": 26440,
+          "endMs": 26680,
+          "text": "been "
+        },
+        {
+          "startMs": 26680,
+          "endMs": 27080,
+          "text": "feeling "
+        },
+        {
+          "startMs": 27080,
+          "endMs": 27280,
+          "text": "far "
+        },
+        {
+          "startMs": 27280,
+          "endMs": 27480,
+          "text": "from "
+        },
+        {
+          "startMs": 27480,
+          "endMs": 27880,
+          "text": "home"
+        }
+      ]
+    },
+    {
+      "text": "Since you left me all alone",
+      "startMs": 27880,
+      "endMs": 29680,
+      "words": [
+        {
+          "startMs": 27880,
+          "endMs": 28120,
+          "text": "Since "
+        },
+        {
+          "startMs": 28120,
+          "endMs": 28280,
+          "text": "you "
+        },
+        {
+          "startMs": 28280,
+          "endMs": 28520,
+          "text": "left "
+        },
+        {
+          "startMs": 28520,
+          "endMs": 28720,
+          "text": "me "
+        },
+        {
+          "startMs": 28720,
+          "endMs": 28880,
+          "text": "all "
+        },
+        {
+          "startMs": 29120,
+          "endMs": 29680,
+          "text": "alone"
+        }
+      ]
+    },
+    {
+      "text": "I wonder where you gone",
+      "startMs": 29680,
+      "endMs": 31080,
+      "words": [
+        {
+          "startMs": 29680,
+          "endMs": 29960,
+          "text": "I "
+        },
+        {
+          "startMs": 29960,
+          "endMs": 30360,
+          "text": "wonder "
+        },
+        {
+          "startMs": 30400,
+          "endMs": 30520,
+          "text": "where "
+        },
+        {
+          "startMs": 30520,
+          "endMs": 30760,
+          "text": "you "
+        },
+        {
+          "startMs": 30760,
+          "endMs": 31080,
+          "text": "gone"
+        }
+      ]
+    },
+    {
+      "text": "Waiting for you all day long",
+      "startMs": 31080,
+      "endMs": 32920,
+      "words": [
+        {
+          "startMs": 31080,
+          "endMs": 31560,
+          "text": "Waiting "
+        },
+        {
+          "startMs": 31560,
+          "endMs": 31760,
+          "text": "for "
+        },
+        {
+          "startMs": 31760,
+          "endMs": 31920,
+          "text": "you "
+        },
+        {
+          "startMs": 31920,
+          "endMs": 32120,
+          "text": "all "
+        },
+        {
+          "startMs": 32120,
+          "endMs": 32360,
+          "text": "day "
+        },
+        {
+          "startMs": 32360,
+          "endMs": 32920,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "I wonder where you been",
+      "startMs": 32920,
+      "endMs": 34360,
+      "words": [
+        {
+          "startMs": 32920,
+          "endMs": 33160,
+          "text": "I "
+        },
+        {
+          "startMs": 33160,
+          "endMs": 33600,
+          "text": "wonder "
+        },
+        {
+          "startMs": 33640,
+          "endMs": 33760,
+          "text": "where "
+        },
+        {
+          "startMs": 33760,
+          "endMs": 34000,
+          "text": "you "
+        },
+        {
+          "startMs": 34000,
+          "endMs": 34360,
+          "text": "been"
+        }
+      ]
+    },
+    {
+      "text": "Feeling worthless ever since",
+      "startMs": 34360,
+      "endMs": 36000,
+      "words": [
+        {
+          "startMs": 34360,
+          "endMs": 34720,
+          "text": "Feeling "
+        },
+        {
+          "startMs": 34800,
+          "endMs": 35240,
+          "text": "worthless "
+        },
+        {
+          "startMs": 35240,
+          "endMs": 35520,
+          "text": "ever "
+        },
+        {
+          "startMs": 35640,
+          "endMs": 36000,
+          "text": "since"
+        }
+      ]
+    },
+    {
+      "text": "You made me feel so special",
+      "startMs": 36000,
+      "endMs": 37640,
+      "words": [
+        {
+          "startMs": 36000,
+          "endMs": 36440,
+          "text": "You "
+        },
+        {
+          "startMs": 36440,
+          "endMs": 36640,
+          "text": "made "
+        },
+        {
+          "startMs": 36640,
+          "endMs": 36800,
+          "text": "me "
+        },
+        {
+          "startMs": 36800,
+          "endMs": 37000,
+          "text": "feel "
+        },
+        {
+          "startMs": 37000,
+          "endMs": 37240,
+          "text": "so "
+        },
+        {
+          "startMs": 37240,
+          "endMs": 37640,
+          "text": "special"
+        }
+      ]
+    },
+    {
+      "text": "Felt like I was a king I don't know furthermore",
+      "startMs": 37640,
+      "endMs": 40800,
+      "words": [
+        {
+          "startMs": 37640,
+          "endMs": 37840,
+          "text": "Felt "
+        },
+        {
+          "startMs": 37840,
+          "endMs": 38080,
+          "text": "like "
+        },
+        {
+          "startMs": 38080,
+          "endMs": 38400,
+          "text": "I "
+        },
+        {
+          "startMs": 38400,
+          "endMs": 38640,
+          "text": "was "
+        },
+        {
+          "startMs": 38640,
+          "endMs": 38880,
+          "text": "a "
+        },
+        {
+          "startMs": 38880,
+          "endMs": 39400,
+          "text": "king "
+        },
+        {
+          "startMs": 39400,
+          "endMs": 39680,
+          "text": "I "
+        },
+        {
+          "startMs": 39680,
+          "endMs": 39880,
+          "text": "don't "
+        },
+        {
+          "startMs": 39880,
+          "endMs": 40080,
+          "text": "know "
+        },
+        {
+          "startMs": 40080,
+          "endMs": 40800,
+          "text": "furthermore"
+        }
+      ]
+    },
+    {
+      "text": "People telling me hurt me I'm worthless",
+      "startMs": 40800,
+      "endMs": 42720,
+      "words": [
+        {
+          "startMs": 40800,
+          "endMs": 41160,
+          "text": "People "
+        },
+        {
+          "startMs": 41160,
+          "endMs": 41240,
+          "text": "telling "
+        },
+        {
+          "startMs": 41240,
+          "endMs": 41280,
+          "text": "me "
+        },
+        {
+          "startMs": 41400,
+          "endMs": 41600,
+          "text": "hurt "
+        },
+        {
+          "startMs": 41600,
+          "endMs": 41880,
+          "text": "me "
+        },
+        {
+          "startMs": 41880,
+          "endMs": 42040,
+          "text": "I'm "
+        },
+        {
+          "startMs": 42120,
+          "endMs": 42720,
+          "text": "worthless"
+        }
+      ]
+    },
+    {
+      "text": "** really hurt me but I guess I deserve it",
+      "startMs": 42720,
+      "endMs": 45920,
+      "words": [
+        {
+          "startMs": 42720,
+          "endMs": 43240,
+          "text": "** "
+        },
+        {
+          "startMs": 43240,
+          "endMs": 43720,
+          "text": "really "
+        },
+        {
+          "startMs": 43720,
+          "endMs": 43960,
+          "text": "hurt "
+        },
+        {
+          "startMs": 43960,
+          "endMs": 44080,
+          "text": "me "
+        },
+        {
+          "startMs": 44080,
+          "endMs": 44320,
+          "text": "but "
+        },
+        {
+          "startMs": 44320,
+          "endMs": 44480,
+          "text": "I "
+        },
+        {
+          "startMs": 44560,
+          "endMs": 44880,
+          "text": "guess "
+        },
+        {
+          "startMs": 44880,
+          "endMs": 45160,
+          "text": "I "
+        },
+        {
+          "startMs": 45160,
+          "endMs": 45720,
+          "text": "deserve "
+        },
+        {
+          "startMs": 45720,
+          "endMs": 45920,
+          "text": "it"
+        }
+      ]
+    },
+    {
+      "text": "I pop a few xans trying to eliminate this pain",
+      "startMs": 45920,
+      "endMs": 48960,
+      "words": [
+        {
+          "startMs": 45920,
+          "endMs": 46200,
+          "text": "I "
+        },
+        {
+          "startMs": 46200,
+          "endMs": 46400,
+          "text": "pop "
+        },
+        {
+          "startMs": 46400,
+          "endMs": 46600,
+          "text": "a "
+        },
+        {
+          "startMs": 46600,
+          "endMs": 46880,
+          "text": "few "
+        },
+        {
+          "startMs": 46880,
+          "endMs": 47400,
+          "text": "xans "
+        },
+        {
+          "startMs": 47400,
+          "endMs": 47600,
+          "text": "trying "
+        },
+        {
+          "startMs": 47600,
+          "endMs": 47760,
+          "text": "to "
+        },
+        {
+          "startMs": 47760,
+          "endMs": 48360,
+          "text": "eliminate "
+        },
+        {
+          "startMs": 48360,
+          "endMs": 48640,
+          "text": "this "
+        },
+        {
+          "startMs": 48640,
+          "endMs": 48960,
+          "text": "pain"
+        }
+      ]
+    },
+    {
+      "text": "Man it's always been a dream",
+      "startMs": 48960,
+      "endMs": 50560,
+      "words": [
+        {
+          "startMs": 48960,
+          "endMs": 49160,
+          "text": "Man "
+        },
+        {
+          "startMs": 49160,
+          "endMs": 49440,
+          "text": "it's "
+        },
+        {
+          "startMs": 49440,
+          "endMs": 49840,
+          "text": "always "
+        },
+        {
+          "startMs": 49840,
+          "endMs": 50040,
+          "text": "been "
+        },
+        {
+          "startMs": 50040,
+          "endMs": 50160,
+          "text": "a "
+        },
+        {
+          "startMs": 50280,
+          "endMs": 50560,
+          "text": "dream"
+        }
+      ]
+    },
+    {
+      "text": "Same ** a different day day",
+      "startMs": 50560,
+      "endMs": 52640,
+      "words": [
+        {
+          "startMs": 50560,
+          "endMs": 51040,
+          "text": "Same "
+        },
+        {
+          "startMs": 51040,
+          "endMs": 51280,
+          "text": "** "
+        },
+        {
+          "startMs": 51280,
+          "endMs": 51480,
+          "text": "a "
+        },
+        {
+          "startMs": 51480,
+          "endMs": 51920,
+          "text": "different "
+        },
+        {
+          "startMs": 51920,
+          "endMs": 52560,
+          "text": "day "
+        },
+        {
+          "startMs": 52600,
+          "endMs": 52640,
+          "text": "day"
+        }
+      ]
+    },
+    {
+      "text": "I don't know what to do my life is looking plain",
+      "startMs": 52640,
+      "endMs": 55640,
+      "words": [
+        {
+          "startMs": 52640,
+          "endMs": 52880,
+          "text": "I "
+        },
+        {
+          "startMs": 52880,
+          "endMs": 53120,
+          "text": "don't "
+        },
+        {
+          "startMs": 53120,
+          "endMs": 53440,
+          "text": "know "
+        },
+        {
+          "startMs": 53440,
+          "endMs": 53720,
+          "text": "what "
+        },
+        {
+          "startMs": 53720,
+          "endMs": 53880,
+          "text": "to "
+        },
+        {
+          "startMs": 53880,
+          "endMs": 54080,
+          "text": "do "
+        },
+        {
+          "startMs": 54080,
+          "endMs": 54320,
+          "text": "my "
+        },
+        {
+          "startMs": 54320,
+          "endMs": 54520,
+          "text": "life "
+        },
+        {
+          "startMs": 54520,
+          "endMs": 54720,
+          "text": "is "
+        },
+        {
+          "startMs": 54720,
+          "endMs": 55080,
+          "text": "looking "
+        },
+        {
+          "startMs": 55160,
+          "endMs": 55640,
+          "text": "plain"
+        }
+      ]
+    },
+    {
+      "text": "I never feel excited and it's always been this way",
+      "startMs": 55640,
+      "endMs": 59260,
+      "words": [
+        {
+          "startMs": 55640,
+          "endMs": 55960,
+          "text": "I "
+        },
+        {
+          "startMs": 56160,
+          "endMs": 56360,
+          "text": "never "
+        },
+        {
+          "startMs": 56360,
+          "endMs": 56600,
+          "text": "feel "
+        },
+        {
+          "startMs": 56760,
+          "endMs": 57080,
+          "text": "excited "
+        },
+        {
+          "startMs": 57080,
+          "endMs": 57320,
+          "text": "and "
+        },
+        {
+          "startMs": 57320,
+          "endMs": 57520,
+          "text": "it's "
+        },
+        {
+          "startMs": 57520,
+          "endMs": 57960,
+          "text": "always "
+        },
+        {
+          "startMs": 57960,
+          "endMs": 58120,
+          "text": "been "
+        },
+        {
+          "startMs": 58120,
+          "endMs": 58360,
+          "text": "this "
+        },
+        {
+          "startMs": 58360,
+          "endMs": 59260,
+          "text": "way"
+        }
+      ]
+    },
+    {
+      "text": "Everything I tried doesn't work it stays the same",
+      "startMs": 59400,
+      "endMs": 62000,
+      "words": [
+        {
+          "startMs": 59400,
+          "endMs": 59760,
+          "text": "Everything "
+        },
+        {
+          "startMs": 59760,
+          "endMs": 60000,
+          "text": "I "
+        },
+        {
+          "startMs": 60040,
+          "endMs": 60320,
+          "text": "tried "
+        },
+        {
+          "startMs": 60440,
+          "endMs": 60840,
+          "text": "doesn't "
+        },
+        {
+          "startMs": 60840,
+          "endMs": 61000,
+          "text": "work "
+        },
+        {
+          "startMs": 61000,
+          "endMs": 61240,
+          "text": "it "
+        },
+        {
+          "startMs": 61240,
+          "endMs": 61440,
+          "text": "stays "
+        },
+        {
+          "startMs": 61440,
+          "endMs": 61640,
+          "text": "the "
+        },
+        {
+          "startMs": 61640,
+          "endMs": 62000,
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "text": "I just wanna make it out get out of this ** rain",
+      "startMs": 62000,
+      "endMs": 66100,
+      "words": [
+        {
+          "startMs": 62000,
+          "endMs": 62240,
+          "text": "I "
+        },
+        {
+          "startMs": 62240,
+          "endMs": 62440,
+          "text": "just "
+        },
+        {
+          "startMs": 62680,
+          "endMs": 62880,
+          "text": "wanna "
+        },
+        {
+          "startMs": 62880,
+          "endMs": 63080,
+          "text": "make "
+        },
+        {
+          "startMs": 63080,
+          "endMs": 63280,
+          "text": "it "
+        },
+        {
+          "startMs": 63280,
+          "endMs": 63680,
+          "text": "out "
+        },
+        {
+          "startMs": 63680,
+          "endMs": 64000,
+          "text": "get "
+        },
+        {
+          "startMs": 64000,
+          "endMs": 64280,
+          "text": "out "
+        },
+        {
+          "startMs": 64280,
+          "endMs": 64320,
+          "text": "of "
+        },
+        {
+          "startMs": 64320,
+          "endMs": 64520,
+          "text": "this "
+        },
+        {
+          "startMs": 64520,
+          "endMs": 64880,
+          "text": "** "
+        },
+        {
+          "startMs": 64880,
+          "endMs": 66100,
+          "text": "rain"
+        }
+      ]
+    },
+    {
+      "startMs": 66100,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：Arreola~",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：Arreola~",
+          "startMs": 66100,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

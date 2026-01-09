@@ -1,0 +1,1366 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 50,
+      "text": "作曲：Autumn",
+      "words": [
+        {
+          "text": "作曲：Autumn",
+          "startMs": 0,
+          "endMs": 50
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 50,
+      "endMs": 100,
+      "text": "作词：Autumn",
+      "words": [
+        {
+          "text": "作词：Autumn",
+          "startMs": 50,
+          "endMs": 100
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 100,
+      "endMs": 3080,
+      "words": [
+        {
+          "startMs": 100,
+          "endMs": 370,
+          "text": "Day "
+        },
+        {
+          "startMs": 720,
+          "endMs": 1020,
+          "text": "and "
+        },
+        {
+          "startMs": 1020,
+          "endMs": 1270,
+          "text": "night "
+        },
+        {
+          "startMs": 1480,
+          "endMs": 1740,
+          "text": "get "
+        },
+        {
+          "startMs": 1740,
+          "endMs": 1940,
+          "text": "you "
+        },
+        {
+          "startMs": 1940,
+          "endMs": 2140,
+          "text": "off "
+        },
+        {
+          "startMs": 2140,
+          "endMs": 2380,
+          "text": "my "
+        },
+        {
+          "startMs": 2380,
+          "endMs": 2630,
+          "text": "mind "
+        },
+        {
+          "startMs": 2720,
+          "endMs": 3080,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 3080,
+      "endMs": 6300,
+      "words": [
+        {
+          "startMs": 3080,
+          "endMs": 3390,
+          "text": "Day "
+        },
+        {
+          "startMs": 3880,
+          "endMs": 4190,
+          "text": "and "
+        },
+        {
+          "startMs": 4190,
+          "endMs": 4430,
+          "text": "night "
+        },
+        {
+          "startMs": 4640,
+          "endMs": 4900,
+          "text": "get "
+        },
+        {
+          "startMs": 4900,
+          "endMs": 5120,
+          "text": "you "
+        },
+        {
+          "startMs": 5120,
+          "endMs": 5340,
+          "text": "off "
+        },
+        {
+          "startMs": 5340,
+          "endMs": 5580,
+          "text": "my "
+        },
+        {
+          "startMs": 5580,
+          "endMs": 5830,
+          "text": "mind "
+        },
+        {
+          "startMs": 6000,
+          "endMs": 6300,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 6300,
+      "endMs": 9500,
+      "words": [
+        {
+          "startMs": 6300,
+          "endMs": 6590,
+          "text": "Day "
+        },
+        {
+          "startMs": 7080,
+          "endMs": 7360,
+          "text": "and "
+        },
+        {
+          "startMs": 7360,
+          "endMs": 7590,
+          "text": "night "
+        },
+        {
+          "startMs": 7800,
+          "endMs": 8060,
+          "text": "get "
+        },
+        {
+          "startMs": 8060,
+          "endMs": 8260,
+          "text": "you "
+        },
+        {
+          "startMs": 8260,
+          "endMs": 8480,
+          "text": "off "
+        },
+        {
+          "startMs": 8480,
+          "endMs": 8740,
+          "text": "my "
+        },
+        {
+          "startMs": 8740,
+          "endMs": 8990,
+          "text": "mind "
+        },
+        {
+          "startMs": 9240,
+          "endMs": 9500,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh magic",
+      "startMs": 9500,
+      "endMs": 15830,
+      "words": [
+        {
+          "startMs": 9500,
+          "endMs": 9750,
+          "text": "Day "
+        },
+        {
+          "startMs": 10120,
+          "endMs": 10380,
+          "text": "and "
+        },
+        {
+          "startMs": 10380,
+          "endMs": 10790,
+          "text": "night "
+        },
+        {
+          "startMs": 11000,
+          "endMs": 11260,
+          "text": "get "
+        },
+        {
+          "startMs": 11260,
+          "endMs": 11460,
+          "text": "you "
+        },
+        {
+          "startMs": 11460,
+          "endMs": 11660,
+          "text": "off "
+        },
+        {
+          "startMs": 11660,
+          "endMs": 11900,
+          "text": "my "
+        },
+        {
+          "startMs": 11900,
+          "endMs": 12150,
+          "text": "mind "
+        },
+        {
+          "startMs": 12320,
+          "endMs": 12630,
+          "text": "oh "
+        },
+        {
+          "startMs": 13000,
+          "endMs": 15830,
+          "text": "magic"
+        }
+      ]
+    },
+    {
+      "text": "Little white on the track boy",
+      "startMs": 21560,
+      "endMs": 25470,
+      "words": [
+        {
+          "startMs": 21560,
+          "endMs": 21870,
+          "text": "Little "
+        },
+        {
+          "startMs": 21880,
+          "endMs": 22310,
+          "text": "white "
+        },
+        {
+          "startMs": 22320,
+          "endMs": 22560,
+          "text": "on "
+        },
+        {
+          "startMs": 22560,
+          "endMs": 22790,
+          "text": "the "
+        },
+        {
+          "startMs": 22790,
+          "endMs": 23070,
+          "text": "track "
+        },
+        {
+          "startMs": 23080,
+          "endMs": 25470,
+          "text": "boy"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 37920,
+      "endMs": 41120,
+      "words": [
+        {
+          "startMs": 37920,
+          "endMs": 38230,
+          "text": "Day "
+        },
+        {
+          "startMs": 38640,
+          "endMs": 38900,
+          "text": "and "
+        },
+        {
+          "startMs": 38900,
+          "endMs": 39310,
+          "text": "night "
+        },
+        {
+          "startMs": 39480,
+          "endMs": 39740,
+          "text": "get "
+        },
+        {
+          "startMs": 39740,
+          "endMs": 39940,
+          "text": "you "
+        },
+        {
+          "startMs": 39940,
+          "endMs": 40160,
+          "text": "off "
+        },
+        {
+          "startMs": 40160,
+          "endMs": 40420,
+          "text": "my "
+        },
+        {
+          "startMs": 40420,
+          "endMs": 40670,
+          "text": "mind "
+        },
+        {
+          "startMs": 40760,
+          "endMs": 41120,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 41120,
+      "endMs": 44300,
+      "words": [
+        {
+          "startMs": 41120,
+          "endMs": 41430,
+          "text": "Day "
+        },
+        {
+          "startMs": 41800,
+          "endMs": 42080,
+          "text": "and "
+        },
+        {
+          "startMs": 42080,
+          "endMs": 42430,
+          "text": "night "
+        },
+        {
+          "startMs": 42680,
+          "endMs": 42940,
+          "text": "get "
+        },
+        {
+          "startMs": 42940,
+          "endMs": 43140,
+          "text": "you "
+        },
+        {
+          "startMs": 43140,
+          "endMs": 43360,
+          "text": "off "
+        },
+        {
+          "startMs": 43360,
+          "endMs": 43620,
+          "text": "my "
+        },
+        {
+          "startMs": 43620,
+          "endMs": 43830,
+          "text": "mind "
+        },
+        {
+          "startMs": 44000,
+          "endMs": 44300,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 44300,
+      "endMs": 47440,
+      "words": [
+        {
+          "startMs": 44300,
+          "endMs": 44590,
+          "text": "Day "
+        },
+        {
+          "startMs": 44960,
+          "endMs": 45260,
+          "text": "and "
+        },
+        {
+          "startMs": 45260,
+          "endMs": 45630,
+          "text": "night "
+        },
+        {
+          "startMs": 45840,
+          "endMs": 46100,
+          "text": "get "
+        },
+        {
+          "startMs": 46100,
+          "endMs": 46300,
+          "text": "you "
+        },
+        {
+          "startMs": 46300,
+          "endMs": 46500,
+          "text": "off "
+        },
+        {
+          "startMs": 46500,
+          "endMs": 46740,
+          "text": "my "
+        },
+        {
+          "startMs": 46740,
+          "endMs": 46990,
+          "text": "mind "
+        },
+        {
+          "startMs": 47040,
+          "endMs": 47440,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind",
+      "startMs": 47440,
+      "endMs": 52190,
+      "words": [
+        {
+          "startMs": 47440,
+          "endMs": 47750,
+          "text": "Day "
+        },
+        {
+          "startMs": 48240,
+          "endMs": 48500,
+          "text": "and "
+        },
+        {
+          "startMs": 48500,
+          "endMs": 48790,
+          "text": "night "
+        },
+        {
+          "startMs": 49000,
+          "endMs": 49260,
+          "text": "get "
+        },
+        {
+          "startMs": 49260,
+          "endMs": 49480,
+          "text": "you "
+        },
+        {
+          "startMs": 49480,
+          "endMs": 49700,
+          "text": "off "
+        },
+        {
+          "startMs": 49700,
+          "endMs": 49940,
+          "text": "my "
+        },
+        {
+          "startMs": 49940,
+          "endMs": 52190,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 63280,
+      "endMs": 66440,
+      "words": [
+        {
+          "startMs": 63280,
+          "endMs": 63590,
+          "text": "Day "
+        },
+        {
+          "startMs": 63960,
+          "endMs": 64240,
+          "text": "and "
+        },
+        {
+          "startMs": 64240,
+          "endMs": 64630,
+          "text": "night "
+        },
+        {
+          "startMs": 64840,
+          "endMs": 65100,
+          "text": "get "
+        },
+        {
+          "startMs": 65100,
+          "endMs": 65300,
+          "text": "you "
+        },
+        {
+          "startMs": 65300,
+          "endMs": 65520,
+          "text": "off "
+        },
+        {
+          "startMs": 65520,
+          "endMs": 65780,
+          "text": "my "
+        },
+        {
+          "startMs": 65780,
+          "endMs": 65990,
+          "text": "mind "
+        },
+        {
+          "startMs": 66080,
+          "endMs": 66440,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 66440,
+      "endMs": 69600,
+      "words": [
+        {
+          "startMs": 66440,
+          "endMs": 66750,
+          "text": "Day "
+        },
+        {
+          "startMs": 67280,
+          "endMs": 67580,
+          "text": "and "
+        },
+        {
+          "startMs": 67580,
+          "endMs": 67790,
+          "text": "night "
+        },
+        {
+          "startMs": 68000,
+          "endMs": 68280,
+          "text": "get "
+        },
+        {
+          "startMs": 68280,
+          "endMs": 68500,
+          "text": "you "
+        },
+        {
+          "startMs": 68500,
+          "endMs": 68700,
+          "text": "off "
+        },
+        {
+          "startMs": 68700,
+          "endMs": 68940,
+          "text": "my "
+        },
+        {
+          "startMs": 68940,
+          "endMs": 69190,
+          "text": "mind "
+        },
+        {
+          "startMs": 69280,
+          "endMs": 69600,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 69600,
+      "endMs": 72840,
+      "words": [
+        {
+          "startMs": 69600,
+          "endMs": 69910,
+          "text": "Day "
+        },
+        {
+          "startMs": 70320,
+          "endMs": 70580,
+          "text": "and "
+        },
+        {
+          "startMs": 70580,
+          "endMs": 70950,
+          "text": "night "
+        },
+        {
+          "startMs": 71160,
+          "endMs": 71440,
+          "text": "get "
+        },
+        {
+          "startMs": 71440,
+          "endMs": 71660,
+          "text": "you "
+        },
+        {
+          "startMs": 71660,
+          "endMs": 71860,
+          "text": "off "
+        },
+        {
+          "startMs": 71860,
+          "endMs": 72100,
+          "text": "my "
+        },
+        {
+          "startMs": 72100,
+          "endMs": 72350,
+          "text": "mind "
+        },
+        {
+          "startMs": 72440,
+          "endMs": 72840,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind",
+      "startMs": 72840,
+      "endMs": 77510,
+      "words": [
+        {
+          "startMs": 72840,
+          "endMs": 73150,
+          "text": "Day "
+        },
+        {
+          "startMs": 73600,
+          "endMs": 73900,
+          "text": "and "
+        },
+        {
+          "startMs": 73900,
+          "endMs": 74150,
+          "text": "night "
+        },
+        {
+          "startMs": 74360,
+          "endMs": 74620,
+          "text": "get "
+        },
+        {
+          "startMs": 74620,
+          "endMs": 74820,
+          "text": "you "
+        },
+        {
+          "startMs": 74820,
+          "endMs": 75020,
+          "text": "off "
+        },
+        {
+          "startMs": 75020,
+          "endMs": 75270,
+          "text": "my "
+        },
+        {
+          "startMs": 75270,
+          "endMs": 77510,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Little white on the track boy",
+      "startMs": 85760,
+      "endMs": 89630,
+      "words": [
+        {
+          "startMs": 85760,
+          "endMs": 86070,
+          "text": "Little "
+        },
+        {
+          "startMs": 86070,
+          "endMs": 86470,
+          "text": "white "
+        },
+        {
+          "startMs": 86480,
+          "endMs": 86720,
+          "text": "on "
+        },
+        {
+          "startMs": 86720,
+          "endMs": 86950,
+          "text": "the "
+        },
+        {
+          "startMs": 86950,
+          "endMs": 87230,
+          "text": "track "
+        },
+        {
+          "startMs": 87240,
+          "endMs": 89630,
+          "text": "boy"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 101280,
+      "endMs": 104480,
+      "words": [
+        {
+          "startMs": 101280,
+          "endMs": 101590,
+          "text": "Day "
+        },
+        {
+          "startMs": 102120,
+          "endMs": 102430,
+          "text": "and "
+        },
+        {
+          "startMs": 102430,
+          "endMs": 102670,
+          "text": "night "
+        },
+        {
+          "startMs": 102880,
+          "endMs": 103140,
+          "text": "get "
+        },
+        {
+          "startMs": 103140,
+          "endMs": 103340,
+          "text": "you "
+        },
+        {
+          "startMs": 103340,
+          "endMs": 103540,
+          "text": "off "
+        },
+        {
+          "startMs": 103540,
+          "endMs": 103780,
+          "text": "my "
+        },
+        {
+          "startMs": 103780,
+          "endMs": 104030,
+          "text": "mind "
+        },
+        {
+          "startMs": 104120,
+          "endMs": 104480,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 104480,
+      "endMs": 107660,
+      "words": [
+        {
+          "startMs": 104480,
+          "endMs": 104790,
+          "text": "Day "
+        },
+        {
+          "startMs": 105160,
+          "endMs": 105440,
+          "text": "and "
+        },
+        {
+          "startMs": 105440,
+          "endMs": 105830,
+          "text": "night "
+        },
+        {
+          "startMs": 106040,
+          "endMs": 106300,
+          "text": "get "
+        },
+        {
+          "startMs": 106300,
+          "endMs": 106500,
+          "text": "you "
+        },
+        {
+          "startMs": 106500,
+          "endMs": 106720,
+          "text": "off "
+        },
+        {
+          "startMs": 106720,
+          "endMs": 106980,
+          "text": "my "
+        },
+        {
+          "startMs": 106980,
+          "endMs": 107230,
+          "text": "mind "
+        },
+        {
+          "startMs": 107360,
+          "endMs": 107660,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 107660,
+      "endMs": 110860,
+      "words": [
+        {
+          "startMs": 107660,
+          "endMs": 107950,
+          "text": "Day "
+        },
+        {
+          "startMs": 108320,
+          "endMs": 108600,
+          "text": "and "
+        },
+        {
+          "startMs": 108600,
+          "endMs": 108990,
+          "text": "night "
+        },
+        {
+          "startMs": 109200,
+          "endMs": 109460,
+          "text": "get "
+        },
+        {
+          "startMs": 109460,
+          "endMs": 109660,
+          "text": "you "
+        },
+        {
+          "startMs": 109660,
+          "endMs": 109880,
+          "text": "off "
+        },
+        {
+          "startMs": 109880,
+          "endMs": 110140,
+          "text": "my "
+        },
+        {
+          "startMs": 110140,
+          "endMs": 110390,
+          "text": "mind "
+        },
+        {
+          "startMs": 110600,
+          "endMs": 110860,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind",
+      "startMs": 110860,
+      "endMs": 115550,
+      "words": [
+        {
+          "startMs": 110860,
+          "endMs": 111110,
+          "text": "Day "
+        },
+        {
+          "startMs": 111600,
+          "endMs": 111860,
+          "text": "and "
+        },
+        {
+          "startMs": 111860,
+          "endMs": 112150,
+          "text": "night "
+        },
+        {
+          "startMs": 112360,
+          "endMs": 112640,
+          "text": "get "
+        },
+        {
+          "startMs": 112640,
+          "endMs": 112860,
+          "text": "you "
+        },
+        {
+          "startMs": 112860,
+          "endMs": 113060,
+          "text": "off "
+        },
+        {
+          "startMs": 113060,
+          "endMs": 113300,
+          "text": "my "
+        },
+        {
+          "startMs": 113300,
+          "endMs": 115550,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey na na get you off my mind now",
+      "startMs": 126680,
+      "endMs": 129840,
+      "words": [
+        {
+          "startMs": 126680,
+          "endMs": 127030,
+          "text": "Hey "
+        },
+        {
+          "startMs": 127040,
+          "endMs": 127390,
+          "text": "hey "
+        },
+        {
+          "startMs": 127480,
+          "endMs": 127740,
+          "text": "na "
+        },
+        {
+          "startMs": 127740,
+          "endMs": 127990,
+          "text": "na "
+        },
+        {
+          "startMs": 128200,
+          "endMs": 128460,
+          "text": "get "
+        },
+        {
+          "startMs": 128460,
+          "endMs": 128660,
+          "text": "you "
+        },
+        {
+          "startMs": 128660,
+          "endMs": 128880,
+          "text": "off "
+        },
+        {
+          "startMs": 128880,
+          "endMs": 129140,
+          "text": "my "
+        },
+        {
+          "startMs": 129140,
+          "endMs": 129390,
+          "text": "mind "
+        },
+        {
+          "startMs": 129400,
+          "endMs": 129840,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey na na get you off my mind now",
+      "startMs": 129840,
+      "endMs": 133000,
+      "words": [
+        {
+          "startMs": 129840,
+          "endMs": 130190,
+          "text": "Hey "
+        },
+        {
+          "startMs": 130200,
+          "endMs": 130550,
+          "text": "hey "
+        },
+        {
+          "startMs": 130640,
+          "endMs": 130900,
+          "text": "na "
+        },
+        {
+          "startMs": 130900,
+          "endMs": 131150,
+          "text": "na "
+        },
+        {
+          "startMs": 131400,
+          "endMs": 131660,
+          "text": "get "
+        },
+        {
+          "startMs": 131660,
+          "endMs": 131860,
+          "text": "you "
+        },
+        {
+          "startMs": 131860,
+          "endMs": 132060,
+          "text": "off "
+        },
+        {
+          "startMs": 132060,
+          "endMs": 132300,
+          "text": "my "
+        },
+        {
+          "startMs": 132300,
+          "endMs": 132550,
+          "text": "mind "
+        },
+        {
+          "startMs": 132640,
+          "endMs": 133000,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey na na get you off my mind now",
+      "startMs": 133000,
+      "endMs": 136160,
+      "words": [
+        {
+          "startMs": 133000,
+          "endMs": 133350,
+          "text": "Hey "
+        },
+        {
+          "startMs": 133360,
+          "endMs": 133710,
+          "text": "hey "
+        },
+        {
+          "startMs": 133720,
+          "endMs": 134030,
+          "text": "na "
+        },
+        {
+          "startMs": 134040,
+          "endMs": 134350,
+          "text": "na "
+        },
+        {
+          "startMs": 134560,
+          "endMs": 134820,
+          "text": "get "
+        },
+        {
+          "startMs": 134820,
+          "endMs": 135020,
+          "text": "you "
+        },
+        {
+          "startMs": 135020,
+          "endMs": 135220,
+          "text": "off "
+        },
+        {
+          "startMs": 135220,
+          "endMs": 135460,
+          "text": "my "
+        },
+        {
+          "startMs": 135460,
+          "endMs": 135710,
+          "text": "mind "
+        },
+        {
+          "startMs": 135760,
+          "endMs": 136160,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey na na get you off my mind now",
+      "startMs": 136160,
+      "endMs": 141310,
+      "words": [
+        {
+          "startMs": 136160,
+          "endMs": 136510,
+          "text": "Hey "
+        },
+        {
+          "startMs": 136560,
+          "endMs": 136910,
+          "text": "hey "
+        },
+        {
+          "startMs": 136960,
+          "endMs": 137240,
+          "text": "na "
+        },
+        {
+          "startMs": 137240,
+          "endMs": 137510,
+          "text": "na "
+        },
+        {
+          "startMs": 137720,
+          "endMs": 137980,
+          "text": "get "
+        },
+        {
+          "startMs": 137980,
+          "endMs": 138180,
+          "text": "you "
+        },
+        {
+          "startMs": 138180,
+          "endMs": 138400,
+          "text": "off "
+        },
+        {
+          "startMs": 138400,
+          "endMs": 138660,
+          "text": "my "
+        },
+        {
+          "startMs": 138660,
+          "endMs": 138870,
+          "text": "mind "
+        },
+        {
+          "startMs": 139000,
+          "endMs": 141310,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 152000,
+      "endMs": 155200,
+      "words": [
+        {
+          "startMs": 152000,
+          "endMs": 152310,
+          "text": "Day "
+        },
+        {
+          "startMs": 152800,
+          "endMs": 153110,
+          "text": "and "
+        },
+        {
+          "startMs": 153110,
+          "endMs": 153350,
+          "text": "night "
+        },
+        {
+          "startMs": 153560,
+          "endMs": 153820,
+          "text": "get "
+        },
+        {
+          "startMs": 153820,
+          "endMs": 154020,
+          "text": "you "
+        },
+        {
+          "startMs": 154020,
+          "endMs": 154220,
+          "text": "off "
+        },
+        {
+          "startMs": 154220,
+          "endMs": 154470,
+          "text": "my "
+        },
+        {
+          "startMs": 154470,
+          "endMs": 154710,
+          "text": "mind "
+        },
+        {
+          "startMs": 154760,
+          "endMs": 155200,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind",
+      "startMs": 155200,
+      "endMs": 158320,
+      "words": [
+        {
+          "startMs": 155200,
+          "endMs": 155510,
+          "text": "Day "
+        },
+        {
+          "startMs": 155960,
+          "endMs": 156220,
+          "text": "and "
+        },
+        {
+          "startMs": 156220,
+          "endMs": 156510,
+          "text": "night "
+        },
+        {
+          "startMs": 156720,
+          "endMs": 156980,
+          "text": "get "
+        },
+        {
+          "startMs": 156980,
+          "endMs": 157200,
+          "text": "you "
+        },
+        {
+          "startMs": 157200,
+          "endMs": 157420,
+          "text": "off "
+        },
+        {
+          "startMs": 157420,
+          "endMs": 157660,
+          "text": "my "
+        },
+        {
+          "startMs": 157660,
+          "endMs": 158320,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind oh",
+      "startMs": 158320,
+      "endMs": 161680,
+      "words": [
+        {
+          "startMs": 158320,
+          "endMs": 158500,
+          "text": "Day "
+        },
+        {
+          "startMs": 158500,
+          "endMs": 158670,
+          "text": "and "
+        },
+        {
+          "startMs": 159120,
+          "endMs": 159710,
+          "text": "night "
+        },
+        {
+          "startMs": 159880,
+          "endMs": 160140,
+          "text": "get "
+        },
+        {
+          "startMs": 160140,
+          "endMs": 160340,
+          "text": "you "
+        },
+        {
+          "startMs": 160340,
+          "endMs": 160560,
+          "text": "off "
+        },
+        {
+          "startMs": 160560,
+          "endMs": 160820,
+          "text": "my "
+        },
+        {
+          "startMs": 160820,
+          "endMs": 161070,
+          "text": "mind "
+        },
+        {
+          "startMs": 161070,
+          "endMs": 161680,
+          "text": "oh"
+        }
+      ]
+    },
+    {
+      "text": "I I'm gonna get you off my mind",
+      "startMs": 161680,
+      "endMs": 164260,
+      "words": [
+        {
+          "startMs": 161680,
+          "endMs": 161920,
+          "text": "I "
+        },
+        {
+          "startMs": 161920,
+          "endMs": 161960,
+          "text": "I'm "
+        },
+        {
+          "startMs": 161960,
+          "endMs": 162190,
+          "text": "gonna "
+        },
+        {
+          "startMs": 163080,
+          "endMs": 163340,
+          "text": "get "
+        },
+        {
+          "startMs": 163340,
+          "endMs": 163540,
+          "text": "you "
+        },
+        {
+          "startMs": 163540,
+          "endMs": 163740,
+          "text": "off "
+        },
+        {
+          "startMs": 163740,
+          "endMs": 163980,
+          "text": "my "
+        },
+        {
+          "startMs": 163980,
+          "endMs": 164260,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "startMs": 164260,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：山崎、青木",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：山崎、青木",
+          "startMs": 164260,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

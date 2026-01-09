@@ -1,0 +1,170 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 4880,
+      "text": "作曲：yatashigang,requi3m",
+      "words": [
+        {
+          "text": "作曲：yatashigang,requi3m",
+          "startMs": 0,
+          "endMs": 4880
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Get up with your real quick ** on the top of **",
+      "startMs": 4880,
+      "endMs": 9080,
+      "words": [
+        {
+          "startMs": 4880,
+          "endMs": 5320,
+          "text": "Get "
+        },
+        {
+          "startMs": 5320,
+          "endMs": 5600,
+          "text": "up "
+        },
+        {
+          "startMs": 5600,
+          "endMs": 5840,
+          "text": "with "
+        },
+        {
+          "startMs": 5840,
+          "endMs": 6080,
+          "text": "your "
+        },
+        {
+          "startMs": 6080,
+          "endMs": 6560,
+          "text": "real "
+        },
+        {
+          "startMs": 6600,
+          "endMs": 7000,
+          "text": "quick "
+        },
+        {
+          "startMs": 7360,
+          "endMs": 7600,
+          "text": "** "
+        },
+        {
+          "startMs": 7600,
+          "endMs": 7840,
+          "text": "on "
+        },
+        {
+          "startMs": 7840,
+          "endMs": 8120,
+          "text": "the "
+        },
+        {
+          "startMs": 8120,
+          "endMs": 8320,
+          "text": "top "
+        },
+        {
+          "startMs": 8320,
+          "endMs": 8600,
+          "text": "of "
+        },
+        {
+          "startMs": 8600,
+          "endMs": 9080,
+          "text": "**"
+        }
+      ]
+    },
+    {
+      "text": "Until I pull up with that mac put that gun to your head",
+      "startMs": 9080,
+      "endMs": 13820,
+      "words": [
+        {
+          "startMs": 9080,
+          "endMs": 9280,
+          "text": "Until "
+        },
+        {
+          "startMs": 9280,
+          "endMs": 9560,
+          "text": "I "
+        },
+        {
+          "startMs": 9560,
+          "endMs": 9800,
+          "text": "pull "
+        },
+        {
+          "startMs": 9800,
+          "endMs": 10080,
+          "text": "up "
+        },
+        {
+          "startMs": 10080,
+          "endMs": 10320,
+          "text": "with "
+        },
+        {
+          "startMs": 10320,
+          "endMs": 10560,
+          "text": "that "
+        },
+        {
+          "startMs": 10560,
+          "endMs": 10960,
+          "text": "mac "
+        },
+        {
+          "startMs": 10960,
+          "endMs": 11360,
+          "text": "put "
+        },
+        {
+          "startMs": 11360,
+          "endMs": 11640,
+          "text": "that "
+        },
+        {
+          "startMs": 11640,
+          "endMs": 12040,
+          "text": "gun "
+        },
+        {
+          "startMs": 12040,
+          "endMs": 12320,
+          "text": "to "
+        },
+        {
+          "startMs": 12320,
+          "endMs": 12600,
+          "text": "your "
+        },
+        {
+          "startMs": 12600,
+          "endMs": 13820,
+          "text": "head"
+        }
+      ]
+    },
+    {
+      "startMs": 13820,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：coco",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：coco",
+          "startMs": 13820,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Kim Hyuk,Yuuki Karashima",
+      "words": [
+        {
+          "text": "作曲：Kim Hyuk,Yuuki Karashima",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Holapa frenchie saint tripode",
+      "startMs": 0,
+      "endMs": 3740,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 600,
+          "text": "Holapa "
+        },
+        {
+          "startMs": 760,
+          "endMs": 1560,
+          "text": "frenchie "
+        },
+        {
+          "startMs": 1960,
+          "endMs": 2360,
+          "text": "saint "
+        },
+        {
+          "startMs": 2400,
+          "endMs": 3740,
+          "text": "tripode"
+        }
+      ]
+    },
+    {
+      "text": "Nadamit bada bosu",
+      "startMs": 4440,
+      "endMs": 7040,
+      "words": [
+        {
+          "startMs": 4440,
+          "endMs": 5000,
+          "text": "Nadamit "
+        },
+        {
+          "startMs": 5240,
+          "endMs": 6080,
+          "text": "bada "
+        },
+        {
+          "startMs": 6240,
+          "endMs": 7040,
+          "text": "bosu"
+        }
+      ]
+    },
+    {
+      "text": "Vincent lo sonda hora your hennessy omega",
+      "startMs": 7040,
+      "endMs": 13880,
+      "words": [
+        {
+          "startMs": 7040,
+          "endMs": 7440,
+          "text": "Vincent "
+        },
+        {
+          "startMs": 8680,
+          "endMs": 9080,
+          "text": "lo "
+        },
+        {
+          "startMs": 9080,
+          "endMs": 9320,
+          "text": "sonda "
+        },
+        {
+          "startMs": 9600,
+          "endMs": 10240,
+          "text": "hora "
+        },
+        {
+          "startMs": 10600,
+          "endMs": 11000,
+          "text": "your "
+        },
+        {
+          "startMs": 11000,
+          "endMs": 11720,
+          "text": "hennessy "
+        },
+        {
+          "startMs": 12880,
+          "endMs": 13880,
+          "text": "omega"
+        }
+      ]
+    },
+    {
+      "text": "Kai elvo glese",
+      "startMs": 13880,
+      "endMs": 16540,
+      "words": [
+        {
+          "startMs": 13880,
+          "endMs": 14280,
+          "text": "Kai "
+        },
+        {
+          "startMs": 15120,
+          "endMs": 15480,
+          "text": "elvo "
+        },
+        {
+          "startMs": 15640,
+          "endMs": 16540,
+          "text": "glese"
+        }
+      ]
+    },
+    {
+      "text": "I see you all day all day all day all day",
+      "startMs": 16840,
+      "endMs": 21340,
+      "words": [
+        {
+          "startMs": 16840,
+          "endMs": 16880,
+          "text": "I "
+        },
+        {
+          "startMs": 17160,
+          "endMs": 17200,
+          "text": "see "
+        },
+        {
+          "startMs": 17320,
+          "endMs": 17360,
+          "text": "you "
+        },
+        {
+          "startMs": 18200,
+          "endMs": 18360,
+          "text": "all "
+        },
+        {
+          "startMs": 18440,
+          "endMs": 18720,
+          "text": "day "
+        },
+        {
+          "startMs": 18720,
+          "endMs": 19000,
+          "text": "all "
+        },
+        {
+          "startMs": 19000,
+          "endMs": 19240,
+          "text": "day "
+        },
+        {
+          "startMs": 19240,
+          "endMs": 19520,
+          "text": "all "
+        },
+        {
+          "startMs": 19520,
+          "endMs": 20000,
+          "text": "day "
+        },
+        {
+          "startMs": 20240,
+          "endMs": 20520,
+          "text": "all "
+        },
+        {
+          "startMs": 20600,
+          "endMs": 21340,
+          "text": "day"
+        }
+      ]
+    },
+    {
+      "text": "I've got that cola ah ah ah",
+      "startMs": 43160,
+      "endMs": 46260,
+      "words": [
+        {
+          "startMs": 43160,
+          "endMs": 43560,
+          "text": "I've "
+        },
+        {
+          "startMs": 43560,
+          "endMs": 43800,
+          "text": "got "
+        },
+        {
+          "startMs": 43800,
+          "endMs": 44160,
+          "text": "that "
+        },
+        {
+          "startMs": 44280,
+          "endMs": 44920,
+          "text": "cola "
+        },
+        {
+          "startMs": 45200,
+          "endMs": 45240,
+          "text": "ah "
+        },
+        {
+          "startMs": 45680,
+          "endMs": 45720,
+          "text": "ah "
+        },
+        {
+          "startMs": 45720,
+          "endMs": 46260,
+          "text": "ah"
+        }
+      ]
+    },
+    {
+      "text": "Go hit the moon move pow pow pow",
+      "startMs": 51960,
+      "endMs": 54540,
+      "words": [
+        {
+          "startMs": 51960,
+          "endMs": 52240,
+          "text": "Go "
+        },
+        {
+          "startMs": 52240,
+          "endMs": 52320,
+          "text": "hit "
+        },
+        {
+          "startMs": 52480,
+          "endMs": 52800,
+          "text": "the "
+        },
+        {
+          "startMs": 52800,
+          "endMs": 53160,
+          "text": "moon "
+        },
+        {
+          "startMs": 53160,
+          "endMs": 53600,
+          "text": "move "
+        },
+        {
+          "startMs": 53800,
+          "endMs": 53880,
+          "text": "pow "
+        },
+        {
+          "startMs": 53880,
+          "endMs": 53960,
+          "text": "pow "
+        },
+        {
+          "startMs": 53960,
+          "endMs": 54540,
+          "text": "pow"
+        }
+      ]
+    },
+    {
+      "text": "Now come and play",
+      "startMs": 56120,
+      "endMs": 57800,
+      "words": [
+        {
+          "startMs": 56120,
+          "endMs": 56560,
+          "text": "Now "
+        },
+        {
+          "startMs": 56600,
+          "endMs": 56640,
+          "text": "come "
+        },
+        {
+          "startMs": 57000,
+          "endMs": 57120,
+          "text": "and "
+        },
+        {
+          "startMs": 57120,
+          "endMs": 57800,
+          "text": "play"
+        }
+      ]
+    },
+    {
+      "text": "Hush hush hush hush",
+      "startMs": 57800,
+      "endMs": 59580,
+      "words": [
+        {
+          "startMs": 57800,
+          "endMs": 57840,
+          "text": "Hush "
+        },
+        {
+          "startMs": 58520,
+          "endMs": 58560,
+          "text": "hush "
+        },
+        {
+          "startMs": 58560,
+          "endMs": 58600,
+          "text": "hush "
+        },
+        {
+          "startMs": 59040,
+          "endMs": 59580,
+          "text": "hush"
+        }
+      ]
+    },
+    {
+      "text": "Ahhhhh",
+      "startMs": 60640,
+      "endMs": 61440,
+      "words": [
+        {
+          "startMs": 60640,
+          "endMs": 61440,
+          "text": "Ahhhhh"
+        }
+      ]
+    },
+    {
+      "text": "Woah woah woah woah",
+      "startMs": 64480,
+      "endMs": 66820,
+      "words": [
+        {
+          "startMs": 64480,
+          "endMs": 65080,
+          "text": "Woah "
+        },
+        {
+          "startMs": 65120,
+          "endMs": 65400,
+          "text": "woah "
+        },
+        {
+          "startMs": 65880,
+          "endMs": 65920,
+          "text": "woah "
+        },
+        {
+          "startMs": 66200,
+          "endMs": 66820,
+          "text": "woah"
+        }
+      ]
+    },
+    {
+      "text": "I'm gonna",
+      "startMs": 77400,
+      "endMs": 79260,
+      "words": [
+        {
+          "startMs": 77400,
+          "endMs": 78200,
+          "text": "I'm "
+        },
+        {
+          "startMs": 78440,
+          "endMs": 79260,
+          "text": "gonna"
+        }
+      ]
+    },
+    {
+      "text": "Love got me crazy",
+      "startMs": 90880,
+      "endMs": 92420,
+      "words": [
+        {
+          "startMs": 90880,
+          "endMs": 91200,
+          "text": "Love "
+        },
+        {
+          "startMs": 91200,
+          "endMs": 91440,
+          "text": "got "
+        },
+        {
+          "startMs": 91440,
+          "endMs": 91800,
+          "text": "me "
+        },
+        {
+          "startMs": 91840,
+          "endMs": 92420,
+          "text": "crazy"
+        }
+      ]
+    },
+    {
+      "text": "I'm afraid hush hush hush hush",
+      "startMs": 108560,
+      "endMs": 111500,
+      "words": [
+        {
+          "startMs": 108560,
+          "endMs": 108800,
+          "text": "I'm "
+        },
+        {
+          "startMs": 108800,
+          "endMs": 109280,
+          "text": "afraid "
+        },
+        {
+          "startMs": 109640,
+          "endMs": 109680,
+          "text": "hush "
+        },
+        {
+          "startMs": 109720,
+          "endMs": 109800,
+          "text": "hush "
+        },
+        {
+          "startMs": 110160,
+          "endMs": 110520,
+          "text": "hush "
+        },
+        {
+          "startMs": 110800,
+          "endMs": 111500,
+          "text": "hush"
+        }
+      ]
+    },
+    {
+      "startMs": 111500,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：111",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：111",
+          "startMs": 111500,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

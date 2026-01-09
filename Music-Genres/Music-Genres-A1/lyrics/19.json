@@ -1,0 +1,1058 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 2280,
+      "text": "作曲：Alex Ridha",
+      "words": [
+        {
+          "text": "作曲：Alex Ridha",
+          "startMs": 0,
+          "endMs": 2280
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "La-la-la-la-la",
+      "startMs": 2280,
+      "endMs": 2910,
+      "words": [
+        {
+          "startMs": 2280,
+          "endMs": 2910,
+          "text": "La-la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la",
+      "startMs": 6180,
+      "endMs": 6640,
+      "words": [
+        {
+          "startMs": 6180,
+          "endMs": 6640,
+          "text": "La-la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la",
+      "startMs": 9580,
+      "endMs": 9790,
+      "words": [
+        {
+          "startMs": 9580,
+          "endMs": 9790,
+          "text": "La-la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la",
+      "startMs": 12210,
+      "endMs": 12650,
+      "words": [
+        {
+          "startMs": 12210,
+          "endMs": 12650,
+          "text": "La-la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, lee-la-da-da",
+      "startMs": 15830,
+      "endMs": 18610,
+      "words": [
+        {
+          "startMs": 15830,
+          "endMs": 16870,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 16870,
+          "endMs": 18610,
+          "text": "lee-la-da-da"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, la-la-la-la",
+      "startMs": 19910,
+      "endMs": 22630,
+      "words": [
+        {
+          "startMs": 19910,
+          "endMs": 21190,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 21190,
+          "endMs": 22630,
+          "text": "la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, lee-la-da-da",
+      "startMs": 23740,
+      "endMs": 25840,
+      "words": [
+        {
+          "startMs": 23740,
+          "endMs": 24780,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 24780,
+          "endMs": 25840,
+          "text": "lee-la-da-da"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, la-la-la-la",
+      "startMs": 27960,
+      "endMs": 29820,
+      "words": [
+        {
+          "startMs": 27960,
+          "endMs": 29300,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 29300,
+          "endMs": 29820,
+          "text": "la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a",
+      "startMs": 30040,
+      "endMs": 31230,
+      "words": [
+        {
+          "startMs": 30040,
+          "endMs": 30350,
+          "text": "It's "
+        },
+        {
+          "startMs": 30350,
+          "endMs": 30560,
+          "text": "going "
+        },
+        {
+          "startMs": 30560,
+          "endMs": 30760,
+          "text": "to "
+        },
+        {
+          "startMs": 30760,
+          "endMs": 30990,
+          "text": "be "
+        },
+        {
+          "startMs": 30990,
+          "endMs": 31230,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a",
+      "startMs": 36960,
+      "endMs": 40190,
+      "words": [
+        {
+          "startMs": 36960,
+          "endMs": 37310,
+          "text": "It's "
+        },
+        {
+          "startMs": 37310,
+          "endMs": 37520,
+          "text": "going "
+        },
+        {
+          "startMs": 37520,
+          "endMs": 37720,
+          "text": "to "
+        },
+        {
+          "startMs": 37720,
+          "endMs": 37950,
+          "text": "be "
+        },
+        {
+          "startMs": 37950,
+          "endMs": 40190,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a fine night tonight",
+      "startMs": 43920,
+      "endMs": 47440,
+      "words": [
+        {
+          "startMs": 43920,
+          "endMs": 44270,
+          "text": "It's "
+        },
+        {
+          "startMs": 44270,
+          "endMs": 44480,
+          "text": "going "
+        },
+        {
+          "startMs": 44480,
+          "endMs": 44680,
+          "text": "to "
+        },
+        {
+          "startMs": 44680,
+          "endMs": 44880,
+          "text": "be "
+        },
+        {
+          "startMs": 44880,
+          "endMs": 45120,
+          "text": "a "
+        },
+        {
+          "startMs": 45120,
+          "endMs": 45430,
+          "text": "fine "
+        },
+        {
+          "startMs": 45880,
+          "endMs": 46350,
+          "text": "night "
+        },
+        {
+          "startMs": 46350,
+          "endMs": 47440,
+          "text": "tonight"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a fine day tomorrow",
+      "startMs": 47440,
+      "endMs": 50920,
+      "words": [
+        {
+          "startMs": 47440,
+          "endMs": 47750,
+          "text": "It's "
+        },
+        {
+          "startMs": 47750,
+          "endMs": 47940,
+          "text": "going "
+        },
+        {
+          "startMs": 47940,
+          "endMs": 48140,
+          "text": "to "
+        },
+        {
+          "startMs": 48140,
+          "endMs": 48360,
+          "text": "be "
+        },
+        {
+          "startMs": 48360,
+          "endMs": 48620,
+          "text": "a "
+        },
+        {
+          "startMs": 48620,
+          "endMs": 48910,
+          "text": "fine "
+        },
+        {
+          "startMs": 49360,
+          "endMs": 49670,
+          "text": "day "
+        },
+        {
+          "startMs": 49800,
+          "endMs": 50920,
+          "text": "tomorrow"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a fine night tonight",
+      "startMs": 50920,
+      "endMs": 54400,
+      "words": [
+        {
+          "startMs": 50920,
+          "endMs": 51230,
+          "text": "It's "
+        },
+        {
+          "startMs": 51230,
+          "endMs": 51420,
+          "text": "going "
+        },
+        {
+          "startMs": 51420,
+          "endMs": 51620,
+          "text": "to "
+        },
+        {
+          "startMs": 51620,
+          "endMs": 51840,
+          "text": "be "
+        },
+        {
+          "startMs": 51840,
+          "endMs": 52100,
+          "text": "a "
+        },
+        {
+          "startMs": 52100,
+          "endMs": 52390,
+          "text": "fine "
+        },
+        {
+          "startMs": 52840,
+          "endMs": 53310,
+          "text": "night "
+        },
+        {
+          "startMs": 53310,
+          "endMs": 54400,
+          "text": "tonight"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a fine day tomorrow",
+      "startMs": 54400,
+      "endMs": 57390,
+      "words": [
+        {
+          "startMs": 54400,
+          "endMs": 54710,
+          "text": "It's "
+        },
+        {
+          "startMs": 54710,
+          "endMs": 54900,
+          "text": "going "
+        },
+        {
+          "startMs": 54900,
+          "endMs": 55100,
+          "text": "to "
+        },
+        {
+          "startMs": 55100,
+          "endMs": 55320,
+          "text": "be "
+        },
+        {
+          "startMs": 55320,
+          "endMs": 55580,
+          "text": "a "
+        },
+        {
+          "startMs": 55580,
+          "endMs": 55870,
+          "text": "fine "
+        },
+        {
+          "startMs": 56320,
+          "endMs": 56630,
+          "text": "day "
+        },
+        {
+          "startMs": 56800,
+          "endMs": 57390,
+          "text": "tomorrow"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, lee-la-da-da",
+      "startMs": 58150,
+      "endMs": 60810,
+      "words": [
+        {
+          "startMs": 58150,
+          "endMs": 59170,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 59170,
+          "endMs": 60810,
+          "text": "lee-la-da-da"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, la-la-la-la",
+      "startMs": 61460,
+      "endMs": 64780,
+      "words": [
+        {
+          "startMs": 61460,
+          "endMs": 62810,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 62810,
+          "endMs": 64780,
+          "text": "la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, lee-la-da-da",
+      "startMs": 64850,
+      "endMs": 68130,
+      "words": [
+        {
+          "startMs": 64850,
+          "endMs": 66080,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 66080,
+          "endMs": 68130,
+          "text": "lee-la-da-da"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, la-la-la-la",
+      "startMs": 68960,
+      "endMs": 71690,
+      "words": [
+        {
+          "startMs": 68960,
+          "endMs": 69810,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 69810,
+          "endMs": 71690,
+          "text": "la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a",
+      "startMs": 71760,
+      "endMs": 72830,
+      "words": [
+        {
+          "startMs": 71760,
+          "endMs": 72070,
+          "text": "It's "
+        },
+        {
+          "startMs": 72070,
+          "endMs": 72280,
+          "text": "going "
+        },
+        {
+          "startMs": 72280,
+          "endMs": 72500,
+          "text": "to "
+        },
+        {
+          "startMs": 72500,
+          "endMs": 72700,
+          "text": "be "
+        },
+        {
+          "startMs": 72700,
+          "endMs": 72830,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a",
+      "startMs": 85680,
+      "endMs": 86780,
+      "words": [
+        {
+          "startMs": 85680,
+          "endMs": 85990,
+          "text": "It's "
+        },
+        {
+          "startMs": 85990,
+          "endMs": 86200,
+          "text": "going "
+        },
+        {
+          "startMs": 86200,
+          "endMs": 86420,
+          "text": "to "
+        },
+        {
+          "startMs": 86420,
+          "endMs": 86670,
+          "text": "be "
+        },
+        {
+          "startMs": 86670,
+          "endMs": 86780,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "It's a fine day, people open windows",
+      "startMs": 100720,
+      "endMs": 104200,
+      "words": [
+        {
+          "startMs": 100720,
+          "endMs": 101180,
+          "text": "It's "
+        },
+        {
+          "startMs": 101180,
+          "endMs": 101430,
+          "text": "a "
+        },
+        {
+          "startMs": 101430,
+          "endMs": 101710,
+          "text": "fine "
+        },
+        {
+          "startMs": 102000,
+          "endMs": 102310,
+          "text": "day, "
+        },
+        {
+          "startMs": 102440,
+          "endMs": 102750,
+          "text": "people "
+        },
+        {
+          "startMs": 102880,
+          "endMs": 103160,
+          "text": "open "
+        },
+        {
+          "startMs": 103160,
+          "endMs": 104200,
+          "text": "windows"
+        }
+      ]
+    },
+    {
+      "text": "They leave their houses just for a short walk",
+      "startMs": 104200,
+      "endMs": 107680,
+      "words": [
+        {
+          "startMs": 104200,
+          "endMs": 104460,
+          "text": "They "
+        },
+        {
+          "startMs": 104460,
+          "endMs": 104680,
+          "text": "leave "
+        },
+        {
+          "startMs": 104680,
+          "endMs": 104950,
+          "text": "their "
+        },
+        {
+          "startMs": 104950,
+          "endMs": 105870,
+          "text": "houses "
+        },
+        {
+          "startMs": 106000,
+          "endMs": 106280,
+          "text": "just "
+        },
+        {
+          "startMs": 106280,
+          "endMs": 106500,
+          "text": "for "
+        },
+        {
+          "startMs": 106500,
+          "endMs": 106740,
+          "text": "a "
+        },
+        {
+          "startMs": 106740,
+          "endMs": 107030,
+          "text": "short "
+        },
+        {
+          "startMs": 107160,
+          "endMs": 107680,
+          "text": "walk"
+        }
+      ]
+    },
+    {
+      "text": "It's a fine day, people open windows",
+      "startMs": 107680,
+      "endMs": 111160,
+      "words": [
+        {
+          "startMs": 107680,
+          "endMs": 108120,
+          "text": "It's "
+        },
+        {
+          "startMs": 108120,
+          "endMs": 108390,
+          "text": "a "
+        },
+        {
+          "startMs": 108390,
+          "endMs": 108630,
+          "text": "fine "
+        },
+        {
+          "startMs": 108920,
+          "endMs": 109230,
+          "text": "day, "
+        },
+        {
+          "startMs": 109360,
+          "endMs": 109670,
+          "text": "people "
+        },
+        {
+          "startMs": 109840,
+          "endMs": 110120,
+          "text": "open "
+        },
+        {
+          "startMs": 110120,
+          "endMs": 111160,
+          "text": "windows"
+        }
+      ]
+    },
+    {
+      "text": "They leave their houses just for a short walk",
+      "startMs": 111160,
+      "endMs": 114590,
+      "words": [
+        {
+          "startMs": 111160,
+          "endMs": 111420,
+          "text": "They "
+        },
+        {
+          "startMs": 111420,
+          "endMs": 111620,
+          "text": "leave "
+        },
+        {
+          "startMs": 111620,
+          "endMs": 111870,
+          "text": "their "
+        },
+        {
+          "startMs": 111870,
+          "endMs": 112790,
+          "text": "houses "
+        },
+        {
+          "startMs": 112920,
+          "endMs": 113200,
+          "text": "just "
+        },
+        {
+          "startMs": 113200,
+          "endMs": 113420,
+          "text": "for "
+        },
+        {
+          "startMs": 113420,
+          "endMs": 113640,
+          "text": "a "
+        },
+        {
+          "startMs": 113640,
+          "endMs": 113910,
+          "text": "short "
+        },
+        {
+          "startMs": 114120,
+          "endMs": 114590,
+          "text": "walk"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a fine night tonight",
+      "startMs": 114600,
+      "endMs": 116960,
+      "words": [
+        {
+          "startMs": 114600,
+          "endMs": 114870,
+          "text": "It's "
+        },
+        {
+          "startMs": 114870,
+          "endMs": 115000,
+          "text": "going "
+        },
+        {
+          "startMs": 115000,
+          "endMs": 115060,
+          "text": "to "
+        },
+        {
+          "startMs": 115060,
+          "endMs": 115120,
+          "text": "be "
+        },
+        {
+          "startMs": 115120,
+          "endMs": 115240,
+          "text": "a "
+        },
+        {
+          "startMs": 115240,
+          "endMs": 115390,
+          "text": "fine "
+        },
+        {
+          "startMs": 115480,
+          "endMs": 115830,
+          "text": "night "
+        },
+        {
+          "startMs": 115880,
+          "endMs": 116960,
+          "text": "tonight"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a fine day tomorrow",
+      "startMs": 116960,
+      "endMs": 120480,
+      "words": [
+        {
+          "startMs": 116960,
+          "endMs": 117310,
+          "text": "It's "
+        },
+        {
+          "startMs": 117310,
+          "endMs": 117500,
+          "text": "going "
+        },
+        {
+          "startMs": 117500,
+          "endMs": 117700,
+          "text": "to "
+        },
+        {
+          "startMs": 117700,
+          "endMs": 117920,
+          "text": "be "
+        },
+        {
+          "startMs": 117920,
+          "endMs": 118180,
+          "text": "a "
+        },
+        {
+          "startMs": 118180,
+          "endMs": 118550,
+          "text": "fine "
+        },
+        {
+          "startMs": 118880,
+          "endMs": 119190,
+          "text": "day "
+        },
+        {
+          "startMs": 119360,
+          "endMs": 120480,
+          "text": "tomorrow"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a fine night tonight",
+      "startMs": 120480,
+      "endMs": 124100,
+      "words": [
+        {
+          "startMs": 120480,
+          "endMs": 120790,
+          "text": "It's "
+        },
+        {
+          "startMs": 120790,
+          "endMs": 120980,
+          "text": "going "
+        },
+        {
+          "startMs": 120980,
+          "endMs": 121180,
+          "text": "to "
+        },
+        {
+          "startMs": 121180,
+          "endMs": 121400,
+          "text": "be "
+        },
+        {
+          "startMs": 121400,
+          "endMs": 121660,
+          "text": "a "
+        },
+        {
+          "startMs": 121660,
+          "endMs": 121950,
+          "text": "fine "
+        },
+        {
+          "startMs": 122440,
+          "endMs": 122790,
+          "text": "night "
+        },
+        {
+          "startMs": 123120,
+          "endMs": 124100,
+          "text": "tonight"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a fine day tomorrow",
+      "startMs": 124100,
+      "endMs": 127110,
+      "words": [
+        {
+          "startMs": 124100,
+          "endMs": 124270,
+          "text": "It's "
+        },
+        {
+          "startMs": 124270,
+          "endMs": 124460,
+          "text": "going "
+        },
+        {
+          "startMs": 124460,
+          "endMs": 124660,
+          "text": "to "
+        },
+        {
+          "startMs": 124660,
+          "endMs": 124880,
+          "text": "be "
+        },
+        {
+          "startMs": 124880,
+          "endMs": 125140,
+          "text": "a "
+        },
+        {
+          "startMs": 125140,
+          "endMs": 125750,
+          "text": "fine "
+        },
+        {
+          "startMs": 125920,
+          "endMs": 126230,
+          "text": "day "
+        },
+        {
+          "startMs": 126320,
+          "endMs": 127110,
+          "text": "tomorrow"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, lee-la-da-da",
+      "startMs": 127870,
+      "endMs": 130570,
+      "words": [
+        {
+          "startMs": 127870,
+          "endMs": 128740,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 128740,
+          "endMs": 130570,
+          "text": "lee-la-da-da"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, la-la-la-la",
+      "startMs": 131510,
+      "endMs": 134310,
+      "words": [
+        {
+          "startMs": 131510,
+          "endMs": 132450,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 132450,
+          "endMs": 134310,
+          "text": "la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, lee-la-da-da",
+      "startMs": 135090,
+      "endMs": 137650,
+      "words": [
+        {
+          "startMs": 135090,
+          "endMs": 136030,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 136030,
+          "endMs": 137650,
+          "text": "lee-la-da-da"
+        }
+      ]
+    },
+    {
+      "text": "La-la-la-la-la, la-la-la-la",
+      "startMs": 138450,
+      "endMs": 141220,
+      "words": [
+        {
+          "startMs": 138450,
+          "endMs": 139350,
+          "text": "La-la-la-la-la, "
+        },
+        {
+          "startMs": 139350,
+          "endMs": 141220,
+          "text": "la-la-la-la"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a",
+      "startMs": 141360,
+      "endMs": 142510,
+      "words": [
+        {
+          "startMs": 141360,
+          "endMs": 141670,
+          "text": "It's "
+        },
+        {
+          "startMs": 141670,
+          "endMs": 141860,
+          "text": "going "
+        },
+        {
+          "startMs": 141860,
+          "endMs": 142060,
+          "text": "to "
+        },
+        {
+          "startMs": 142060,
+          "endMs": 142310,
+          "text": "be "
+        },
+        {
+          "startMs": 142310,
+          "endMs": 142510,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a",
+      "startMs": 155630,
+      "endMs": 156840,
+      "words": [
+        {
+          "startMs": 155630,
+          "endMs": 155810,
+          "text": "It's "
+        },
+        {
+          "startMs": 155810,
+          "endMs": 155930,
+          "text": "going "
+        },
+        {
+          "startMs": 155930,
+          "endMs": 156100,
+          "text": "to "
+        },
+        {
+          "startMs": 156100,
+          "endMs": 156380,
+          "text": "be "
+        },
+        {
+          "startMs": 156380,
+          "endMs": 156840,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "It's going to be a",
+      "startMs": 168830,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 168830,
+          "endMs": 169570,
+          "text": "It's "
+        },
+        {
+          "startMs": 169570,
+          "endMs": 169760,
+          "text": "going "
+        },
+        {
+          "startMs": 169760,
+          "endMs": 169910,
+          "text": "to "
+        },
+        {
+          "startMs": 169910,
+          "endMs": 170060,
+          "text": "be "
+        },
+        {
+          "startMs": 170060,
+          "endMs": 170210,
+          "text": "a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1461 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Newweis",
+      "words": [
+        {
+          "text": "作曲：Newweis",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作词：Newweis",
+      "words": [
+        {
+          "text": "作词：Newweis",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 0,
+      "endMs": 3980,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 220,
+          "text": "Hey "
+        },
+        {
+          "startMs": 220,
+          "endMs": 450,
+          "text": "hey "
+        },
+        {
+          "startMs": 980,
+          "endMs": 1320,
+          "text": "can "
+        },
+        {
+          "startMs": 1320,
+          "endMs": 1650,
+          "text": "I "
+        },
+        {
+          "startMs": 1940,
+          "endMs": 2240,
+          "text": "get "
+        },
+        {
+          "startMs": 2240,
+          "endMs": 2500,
+          "text": "you "
+        },
+        {
+          "startMs": 2500,
+          "endMs": 2780,
+          "text": "off "
+        },
+        {
+          "startMs": 2780,
+          "endMs": 3090,
+          "text": "my "
+        },
+        {
+          "startMs": 3090,
+          "endMs": 3370,
+          "text": "mind "
+        },
+        {
+          "startMs": 3420,
+          "endMs": 3980,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 3980,
+      "endMs": 7900,
+      "words": [
+        {
+          "startMs": 3980,
+          "endMs": 4370,
+          "text": "Hey "
+        },
+        {
+          "startMs": 4420,
+          "endMs": 4850,
+          "text": "hey "
+        },
+        {
+          "startMs": 4980,
+          "endMs": 5300,
+          "text": "can "
+        },
+        {
+          "startMs": 5300,
+          "endMs": 5610,
+          "text": "I "
+        },
+        {
+          "startMs": 5900,
+          "endMs": 6220,
+          "text": "get "
+        },
+        {
+          "startMs": 6220,
+          "endMs": 6480,
+          "text": "you "
+        },
+        {
+          "startMs": 6480,
+          "endMs": 6740,
+          "text": "off "
+        },
+        {
+          "startMs": 6740,
+          "endMs": 7050,
+          "text": "my "
+        },
+        {
+          "startMs": 7050,
+          "endMs": 7370,
+          "text": "mind "
+        },
+        {
+          "startMs": 7500,
+          "endMs": 7900,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 7900,
+      "endMs": 11900,
+      "words": [
+        {
+          "startMs": 7900,
+          "endMs": 8330,
+          "text": "Hey "
+        },
+        {
+          "startMs": 8420,
+          "endMs": 8810,
+          "text": "hey "
+        },
+        {
+          "startMs": 8900,
+          "endMs": 9100,
+          "text": "can "
+        },
+        {
+          "startMs": 9100,
+          "endMs": 9290,
+          "text": "I "
+        },
+        {
+          "startMs": 9860,
+          "endMs": 10160,
+          "text": "get "
+        },
+        {
+          "startMs": 10160,
+          "endMs": 10420,
+          "text": "you "
+        },
+        {
+          "startMs": 10420,
+          "endMs": 10700,
+          "text": "off "
+        },
+        {
+          "startMs": 10700,
+          "endMs": 11010,
+          "text": "my "
+        },
+        {
+          "startMs": 11010,
+          "endMs": 11290,
+          "text": "mind "
+        },
+        {
+          "startMs": 11380,
+          "endMs": 11900,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now magic sex",
+      "startMs": 11900,
+      "endMs": 19210,
+      "words": [
+        {
+          "startMs": 11900,
+          "endMs": 12290,
+          "text": "Hey "
+        },
+        {
+          "startMs": 12380,
+          "endMs": 12760,
+          "text": "hey "
+        },
+        {
+          "startMs": 12760,
+          "endMs": 12980,
+          "text": "can "
+        },
+        {
+          "startMs": 12980,
+          "endMs": 13210,
+          "text": "I "
+        },
+        {
+          "startMs": 13820,
+          "endMs": 14140,
+          "text": "get "
+        },
+        {
+          "startMs": 14140,
+          "endMs": 14400,
+          "text": "you "
+        },
+        {
+          "startMs": 14400,
+          "endMs": 14660,
+          "text": "off "
+        },
+        {
+          "startMs": 14660,
+          "endMs": 14970,
+          "text": "my "
+        },
+        {
+          "startMs": 14970,
+          "endMs": 15250,
+          "text": "mind "
+        },
+        {
+          "startMs": 15420,
+          "endMs": 15770,
+          "text": "now "
+        },
+        {
+          "startMs": 16100,
+          "endMs": 16850,
+          "text": "magic "
+        },
+        {
+          "startMs": 16850,
+          "endMs": 19210,
+          "text": "sex"
+        }
+      ]
+    },
+    {
+      "text": "Little white on the track boy",
+      "startMs": 25580,
+      "endMs": 29610,
+      "words": [
+        {
+          "startMs": 25580,
+          "endMs": 25930,
+          "text": "Little "
+        },
+        {
+          "startMs": 25930,
+          "endMs": 26330,
+          "text": "white "
+        },
+        {
+          "startMs": 26340,
+          "endMs": 26620,
+          "text": "on "
+        },
+        {
+          "startMs": 26620,
+          "endMs": 26890,
+          "text": "the "
+        },
+        {
+          "startMs": 26890,
+          "endMs": 27210,
+          "text": "track "
+        },
+        {
+          "startMs": 27220,
+          "endMs": 29610,
+          "text": "boy"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 43500,
+      "endMs": 46980,
+      "words": [
+        {
+          "startMs": 43500,
+          "endMs": 43890,
+          "text": "Hey "
+        },
+        {
+          "startMs": 43940,
+          "endMs": 44370,
+          "text": "hey "
+        },
+        {
+          "startMs": 44420,
+          "endMs": 44720,
+          "text": "can "
+        },
+        {
+          "startMs": 44720,
+          "endMs": 45010,
+          "text": "I "
+        },
+        {
+          "startMs": 45220,
+          "endMs": 45520,
+          "text": "get "
+        },
+        {
+          "startMs": 45520,
+          "endMs": 45760,
+          "text": "you "
+        },
+        {
+          "startMs": 45760,
+          "endMs": 46000,
+          "text": "off "
+        },
+        {
+          "startMs": 46000,
+          "endMs": 46270,
+          "text": "my "
+        },
+        {
+          "startMs": 46270,
+          "endMs": 46530,
+          "text": "mind "
+        },
+        {
+          "startMs": 46540,
+          "endMs": 46980,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 46980,
+      "endMs": 50500,
+      "words": [
+        {
+          "startMs": 46980,
+          "endMs": 47370,
+          "text": "Hey "
+        },
+        {
+          "startMs": 47420,
+          "endMs": 47810,
+          "text": "hey "
+        },
+        {
+          "startMs": 47900,
+          "endMs": 48200,
+          "text": "can "
+        },
+        {
+          "startMs": 48200,
+          "endMs": 48490,
+          "text": "I "
+        },
+        {
+          "startMs": 48740,
+          "endMs": 49020,
+          "text": "get "
+        },
+        {
+          "startMs": 49020,
+          "endMs": 49240,
+          "text": "you "
+        },
+        {
+          "startMs": 49240,
+          "endMs": 49480,
+          "text": "off "
+        },
+        {
+          "startMs": 49480,
+          "endMs": 49750,
+          "text": "my "
+        },
+        {
+          "startMs": 49750,
+          "endMs": 50050,
+          "text": "mind "
+        },
+        {
+          "startMs": 50100,
+          "endMs": 50500,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 50500,
+      "endMs": 53940,
+      "words": [
+        {
+          "startMs": 50500,
+          "endMs": 50930,
+          "text": "Hey "
+        },
+        {
+          "startMs": 50930,
+          "endMs": 51330,
+          "text": "hey "
+        },
+        {
+          "startMs": 51380,
+          "endMs": 51680,
+          "text": "can "
+        },
+        {
+          "startMs": 51680,
+          "endMs": 51970,
+          "text": "I "
+        },
+        {
+          "startMs": 52220,
+          "endMs": 52500,
+          "text": "get "
+        },
+        {
+          "startMs": 52500,
+          "endMs": 52720,
+          "text": "you "
+        },
+        {
+          "startMs": 52720,
+          "endMs": 52960,
+          "text": "off "
+        },
+        {
+          "startMs": 52960,
+          "endMs": 53230,
+          "text": "my "
+        },
+        {
+          "startMs": 53230,
+          "endMs": 53490,
+          "text": "mind "
+        },
+        {
+          "startMs": 53500,
+          "endMs": 53940,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 53940,
+      "endMs": 59410,
+      "words": [
+        {
+          "startMs": 53940,
+          "endMs": 54330,
+          "text": "Hey "
+        },
+        {
+          "startMs": 54380,
+          "endMs": 54770,
+          "text": "hey "
+        },
+        {
+          "startMs": 54860,
+          "endMs": 55160,
+          "text": "can "
+        },
+        {
+          "startMs": 55160,
+          "endMs": 55450,
+          "text": "I "
+        },
+        {
+          "startMs": 55700,
+          "endMs": 55980,
+          "text": "get "
+        },
+        {
+          "startMs": 55980,
+          "endMs": 56200,
+          "text": "you "
+        },
+        {
+          "startMs": 56200,
+          "endMs": 56440,
+          "text": "off "
+        },
+        {
+          "startMs": 56440,
+          "endMs": 56730,
+          "text": "my "
+        },
+        {
+          "startMs": 56730,
+          "endMs": 56970,
+          "text": "mind "
+        },
+        {
+          "startMs": 57060,
+          "endMs": 59410,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind now",
+      "startMs": 71340,
+      "endMs": 74860,
+      "words": [
+        {
+          "startMs": 71340,
+          "endMs": 71690,
+          "text": "Day "
+        },
+        {
+          "startMs": 72140,
+          "endMs": 72450,
+          "text": "and "
+        },
+        {
+          "startMs": 72450,
+          "endMs": 72850,
+          "text": "night "
+        },
+        {
+          "startMs": 73100,
+          "endMs": 73380,
+          "text": "get "
+        },
+        {
+          "startMs": 73380,
+          "endMs": 73600,
+          "text": "you "
+        },
+        {
+          "startMs": 73600,
+          "endMs": 73840,
+          "text": "off "
+        },
+        {
+          "startMs": 73840,
+          "endMs": 74110,
+          "text": "my "
+        },
+        {
+          "startMs": 74110,
+          "endMs": 74370,
+          "text": "mind "
+        },
+        {
+          "startMs": 74380,
+          "endMs": 74860,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind now",
+      "startMs": 74860,
+      "endMs": 78340,
+      "words": [
+        {
+          "startMs": 74860,
+          "endMs": 75210,
+          "text": "Day "
+        },
+        {
+          "startMs": 75620,
+          "endMs": 75930,
+          "text": "and "
+        },
+        {
+          "startMs": 75930,
+          "endMs": 76330,
+          "text": "night "
+        },
+        {
+          "startMs": 76580,
+          "endMs": 76860,
+          "text": "get "
+        },
+        {
+          "startMs": 76860,
+          "endMs": 77080,
+          "text": "you "
+        },
+        {
+          "startMs": 77080,
+          "endMs": 77320,
+          "text": "off "
+        },
+        {
+          "startMs": 77320,
+          "endMs": 77610,
+          "text": "my "
+        },
+        {
+          "startMs": 77610,
+          "endMs": 77890,
+          "text": "mind "
+        },
+        {
+          "startMs": 77980,
+          "endMs": 78340,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind now",
+      "startMs": 78340,
+      "endMs": 81780,
+      "words": [
+        {
+          "startMs": 78340,
+          "endMs": 78690,
+          "text": "Day "
+        },
+        {
+          "startMs": 79100,
+          "endMs": 79410,
+          "text": "and "
+        },
+        {
+          "startMs": 79410,
+          "endMs": 79810,
+          "text": "night "
+        },
+        {
+          "startMs": 80060,
+          "endMs": 80340,
+          "text": "get "
+        },
+        {
+          "startMs": 80340,
+          "endMs": 80560,
+          "text": "you "
+        },
+        {
+          "startMs": 80560,
+          "endMs": 80800,
+          "text": "off "
+        },
+        {
+          "startMs": 80800,
+          "endMs": 81070,
+          "text": "my "
+        },
+        {
+          "startMs": 81070,
+          "endMs": 81330,
+          "text": "mind "
+        },
+        {
+          "startMs": 81380,
+          "endMs": 81780,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind now",
+      "startMs": 81780,
+      "endMs": 87290,
+      "words": [
+        {
+          "startMs": 81780,
+          "endMs": 82130,
+          "text": "Day "
+        },
+        {
+          "startMs": 82740,
+          "endMs": 83070,
+          "text": "and "
+        },
+        {
+          "startMs": 83070,
+          "endMs": 83290,
+          "text": "night "
+        },
+        {
+          "startMs": 83540,
+          "endMs": 83840,
+          "text": "get "
+        },
+        {
+          "startMs": 83840,
+          "endMs": 84060,
+          "text": "you "
+        },
+        {
+          "startMs": 84060,
+          "endMs": 84280,
+          "text": "off "
+        },
+        {
+          "startMs": 84280,
+          "endMs": 84570,
+          "text": "my "
+        },
+        {
+          "startMs": 84570,
+          "endMs": 84810,
+          "text": "mind "
+        },
+        {
+          "startMs": 84940,
+          "endMs": 87290,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Little white on the track boy",
+      "startMs": 96060,
+      "endMs": 100130,
+      "words": [
+        {
+          "startMs": 96060,
+          "endMs": 96410,
+          "text": "Little "
+        },
+        {
+          "startMs": 96410,
+          "endMs": 96850,
+          "text": "white "
+        },
+        {
+          "startMs": 96860,
+          "endMs": 97140,
+          "text": "on "
+        },
+        {
+          "startMs": 97140,
+          "endMs": 97410,
+          "text": "the "
+        },
+        {
+          "startMs": 97410,
+          "endMs": 97690,
+          "text": "track "
+        },
+        {
+          "startMs": 97700,
+          "endMs": 100130,
+          "text": "boy"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 113180,
+      "endMs": 116620,
+      "words": [
+        {
+          "startMs": 113180,
+          "endMs": 113570,
+          "text": "Hey "
+        },
+        {
+          "startMs": 113580,
+          "endMs": 113970,
+          "text": "hey "
+        },
+        {
+          "startMs": 114060,
+          "endMs": 114360,
+          "text": "can "
+        },
+        {
+          "startMs": 114360,
+          "endMs": 114650,
+          "text": "I "
+        },
+        {
+          "startMs": 114860,
+          "endMs": 115140,
+          "text": "get "
+        },
+        {
+          "startMs": 115140,
+          "endMs": 115360,
+          "text": "you "
+        },
+        {
+          "startMs": 115360,
+          "endMs": 115600,
+          "text": "off "
+        },
+        {
+          "startMs": 115600,
+          "endMs": 115890,
+          "text": "my "
+        },
+        {
+          "startMs": 115890,
+          "endMs": 116130,
+          "text": "mind "
+        },
+        {
+          "startMs": 116180,
+          "endMs": 116620,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 116620,
+      "endMs": 120100,
+      "words": [
+        {
+          "startMs": 116620,
+          "endMs": 117010,
+          "text": "Hey "
+        },
+        {
+          "startMs": 117060,
+          "endMs": 117450,
+          "text": "hey "
+        },
+        {
+          "startMs": 117540,
+          "endMs": 117840,
+          "text": "can "
+        },
+        {
+          "startMs": 117840,
+          "endMs": 118130,
+          "text": "I "
+        },
+        {
+          "startMs": 118340,
+          "endMs": 118640,
+          "text": "get "
+        },
+        {
+          "startMs": 118640,
+          "endMs": 118880,
+          "text": "you "
+        },
+        {
+          "startMs": 118880,
+          "endMs": 119100,
+          "text": "off "
+        },
+        {
+          "startMs": 119100,
+          "endMs": 119370,
+          "text": "my "
+        },
+        {
+          "startMs": 119370,
+          "endMs": 119650,
+          "text": "mind "
+        },
+        {
+          "startMs": 119700,
+          "endMs": 120100,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 120100,
+      "endMs": 123580,
+      "words": [
+        {
+          "startMs": 120100,
+          "endMs": 120530,
+          "text": "Hey "
+        },
+        {
+          "startMs": 120540,
+          "endMs": 120940,
+          "text": "hey "
+        },
+        {
+          "startMs": 120940,
+          "endMs": 121210,
+          "text": "can "
+        },
+        {
+          "startMs": 121260,
+          "endMs": 121610,
+          "text": "I "
+        },
+        {
+          "startMs": 121820,
+          "endMs": 122120,
+          "text": "get "
+        },
+        {
+          "startMs": 122120,
+          "endMs": 122340,
+          "text": "you "
+        },
+        {
+          "startMs": 122340,
+          "endMs": 122560,
+          "text": "off "
+        },
+        {
+          "startMs": 122560,
+          "endMs": 122830,
+          "text": "my "
+        },
+        {
+          "startMs": 122830,
+          "endMs": 123090,
+          "text": "mind "
+        },
+        {
+          "startMs": 123140,
+          "endMs": 123580,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Hey hey can I get you off my mind now",
+      "startMs": 123580,
+      "endMs": 129050,
+      "words": [
+        {
+          "startMs": 123580,
+          "endMs": 123970,
+          "text": "Hey "
+        },
+        {
+          "startMs": 124020,
+          "endMs": 124380,
+          "text": "hey "
+        },
+        {
+          "startMs": 124380,
+          "endMs": 124690,
+          "text": "can "
+        },
+        {
+          "startMs": 124740,
+          "endMs": 125090,
+          "text": "I "
+        },
+        {
+          "startMs": 125300,
+          "endMs": 125600,
+          "text": "get "
+        },
+        {
+          "startMs": 125600,
+          "endMs": 125840,
+          "text": "you "
+        },
+        {
+          "startMs": 125840,
+          "endMs": 126080,
+          "text": "off "
+        },
+        {
+          "startMs": 126080,
+          "endMs": 126350,
+          "text": "my "
+        },
+        {
+          "startMs": 126350,
+          "endMs": 126610,
+          "text": "mind "
+        },
+        {
+          "startMs": 126700,
+          "endMs": 129050,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Yeah yeah when I get you off my mind now",
+      "startMs": 141420,
+      "endMs": 144500,
+      "words": [
+        {
+          "startMs": 141420,
+          "endMs": 141620,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 141620,
+          "endMs": 141810,
+          "text": "yeah "
+        },
+        {
+          "startMs": 141860,
+          "endMs": 142180,
+          "text": "when "
+        },
+        {
+          "startMs": 142180,
+          "endMs": 142490,
+          "text": "I "
+        },
+        {
+          "startMs": 142700,
+          "endMs": 143000,
+          "text": "get "
+        },
+        {
+          "startMs": 143000,
+          "endMs": 143220,
+          "text": "you "
+        },
+        {
+          "startMs": 143220,
+          "endMs": 143440,
+          "text": "off "
+        },
+        {
+          "startMs": 143440,
+          "endMs": 143730,
+          "text": "my "
+        },
+        {
+          "startMs": 143730,
+          "endMs": 144010,
+          "text": "mind "
+        },
+        {
+          "startMs": 144020,
+          "endMs": 144500,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Yeah yeah when I get you off my mind now",
+      "startMs": 144500,
+      "endMs": 148380,
+      "words": [
+        {
+          "startMs": 144500,
+          "endMs": 144850,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 144900,
+          "endMs": 145250,
+          "text": "yeah "
+        },
+        {
+          "startMs": 145340,
+          "endMs": 145660,
+          "text": "when "
+        },
+        {
+          "startMs": 145660,
+          "endMs": 145970,
+          "text": "I "
+        },
+        {
+          "startMs": 146180,
+          "endMs": 146480,
+          "text": "get "
+        },
+        {
+          "startMs": 146480,
+          "endMs": 146720,
+          "text": "you "
+        },
+        {
+          "startMs": 146720,
+          "endMs": 146960,
+          "text": "off "
+        },
+        {
+          "startMs": 146960,
+          "endMs": 147230,
+          "text": "my "
+        },
+        {
+          "startMs": 147230,
+          "endMs": 147490,
+          "text": "mind "
+        },
+        {
+          "startMs": 147620,
+          "endMs": 148380,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Yeah yeah when I get you off my mind now",
+      "startMs": 148380,
+      "endMs": 151460,
+      "words": [
+        {
+          "startMs": 148380,
+          "endMs": 148580,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 148580,
+          "endMs": 148770,
+          "text": "yeah "
+        },
+        {
+          "startMs": 148820,
+          "endMs": 149140,
+          "text": "when "
+        },
+        {
+          "startMs": 149140,
+          "endMs": 149450,
+          "text": "I "
+        },
+        {
+          "startMs": 149820,
+          "endMs": 150040,
+          "text": "get "
+        },
+        {
+          "startMs": 150040,
+          "endMs": 150180,
+          "text": "you "
+        },
+        {
+          "startMs": 150180,
+          "endMs": 150400,
+          "text": "off "
+        },
+        {
+          "startMs": 150400,
+          "endMs": 150690,
+          "text": "my "
+        },
+        {
+          "startMs": 150690,
+          "endMs": 150970,
+          "text": "mind "
+        },
+        {
+          "startMs": 150980,
+          "endMs": 151460,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Yeah yeah when I get you off my mind now",
+      "startMs": 151460,
+      "endMs": 156890,
+      "words": [
+        {
+          "startMs": 151460,
+          "endMs": 151660,
+          "text": "Yeah "
+        },
+        {
+          "startMs": 151660,
+          "endMs": 151850,
+          "text": "yeah "
+        },
+        {
+          "startMs": 152300,
+          "endMs": 152620,
+          "text": "when "
+        },
+        {
+          "startMs": 152620,
+          "endMs": 152930,
+          "text": "I "
+        },
+        {
+          "startMs": 153180,
+          "endMs": 153460,
+          "text": "get "
+        },
+        {
+          "startMs": 153460,
+          "endMs": 153680,
+          "text": "you "
+        },
+        {
+          "startMs": 153680,
+          "endMs": 153920,
+          "text": "off "
+        },
+        {
+          "startMs": 153920,
+          "endMs": 154190,
+          "text": "my "
+        },
+        {
+          "startMs": 154190,
+          "endMs": 154450,
+          "text": "mind "
+        },
+        {
+          "startMs": 154540,
+          "endMs": 156890,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "text": "Day and night get you off my mind",
+      "startMs": 168820,
+      "endMs": 172140,
+      "words": [
+        {
+          "startMs": 168820,
+          "endMs": 169170,
+          "text": "Day "
+        },
+        {
+          "startMs": 169700,
+          "endMs": 169990,
+          "text": "and "
+        },
+        {
+          "startMs": 169990,
+          "endMs": 170330,
+          "text": "night "
+        },
+        {
+          "startMs": 170540,
+          "endMs": 170840,
+          "text": "get "
+        },
+        {
+          "startMs": 170840,
+          "endMs": 171060,
+          "text": "you "
+        },
+        {
+          "startMs": 171060,
+          "endMs": 171280,
+          "text": "off "
+        },
+        {
+          "startMs": 171280,
+          "endMs": 171570,
+          "text": "my "
+        },
+        {
+          "startMs": 171570,
+          "endMs": 172140,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Oh yeah yeah and I get you off my mind",
+      "startMs": 172140,
+      "endMs": 175460,
+      "words": [
+        {
+          "startMs": 172140,
+          "endMs": 172420,
+          "text": "Oh "
+        },
+        {
+          "startMs": 172420,
+          "endMs": 172690,
+          "text": "yeah "
+        },
+        {
+          "startMs": 172740,
+          "endMs": 173090,
+          "text": "yeah "
+        },
+        {
+          "startMs": 173180,
+          "endMs": 173500,
+          "text": "and "
+        },
+        {
+          "startMs": 173500,
+          "endMs": 173810,
+          "text": "I "
+        },
+        {
+          "startMs": 174020,
+          "endMs": 174320,
+          "text": "get "
+        },
+        {
+          "startMs": 174320,
+          "endMs": 174560,
+          "text": "you "
+        },
+        {
+          "startMs": 174560,
+          "endMs": 174800,
+          "text": "off "
+        },
+        {
+          "startMs": 174800,
+          "endMs": 175070,
+          "text": "my "
+        },
+        {
+          "startMs": 175070,
+          "endMs": 175460,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Oh yeah yeah and I get you off my mind",
+      "startMs": 175460,
+      "endMs": 178800,
+      "words": [
+        {
+          "startMs": 175460,
+          "endMs": 175810,
+          "text": "Oh "
+        },
+        {
+          "startMs": 176220,
+          "endMs": 176420,
+          "text": "yeah "
+        },
+        {
+          "startMs": 176420,
+          "endMs": 176610,
+          "text": "yeah "
+        },
+        {
+          "startMs": 176700,
+          "endMs": 177000,
+          "text": "and "
+        },
+        {
+          "startMs": 177000,
+          "endMs": 177290,
+          "text": "I "
+        },
+        {
+          "startMs": 177500,
+          "endMs": 177800,
+          "text": "get "
+        },
+        {
+          "startMs": 177800,
+          "endMs": 178040,
+          "text": "you "
+        },
+        {
+          "startMs": 178040,
+          "endMs": 178260,
+          "text": "off "
+        },
+        {
+          "startMs": 178260,
+          "endMs": 178530,
+          "text": "my "
+        },
+        {
+          "startMs": 178530,
+          "endMs": 178800,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "text": "Oh why I'm tryna get you off my mind",
+      "startMs": 178800,
+      "endMs": 182320,
+      "words": [
+        {
+          "startMs": 178800,
+          "endMs": 179130,
+          "text": "Oh "
+        },
+        {
+          "startMs": 179140,
+          "endMs": 179490,
+          "text": "why "
+        },
+        {
+          "startMs": 179820,
+          "endMs": 180140,
+          "text": "I'm "
+        },
+        {
+          "startMs": 180140,
+          "endMs": 180450,
+          "text": "tryna "
+        },
+        {
+          "startMs": 180980,
+          "endMs": 181280,
+          "text": "get "
+        },
+        {
+          "startMs": 181280,
+          "endMs": 181520,
+          "text": "you "
+        },
+        {
+          "startMs": 181520,
+          "endMs": 181740,
+          "text": "off "
+        },
+        {
+          "startMs": 181740,
+          "endMs": 182010,
+          "text": "my "
+        },
+        {
+          "startMs": 182010,
+          "endMs": 182320,
+          "text": "mind"
+        }
+      ]
+    },
+    {
+      "startMs": 182320,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：筱🍬",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：筱🍬",
+          "startMs": 182320,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

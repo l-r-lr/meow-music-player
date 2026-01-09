@@ -1,0 +1,638 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 100,
+      "text": "作曲：Eyüp Gögeren",
+      "words": [
+        {
+          "text": "作曲：Eyüp Gögeren",
+          "startMs": 0,
+          "endMs": 100
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 100,
+      "endMs": 200,
+      "text": "作词：Eyüp Gögeren",
+      "words": [
+        {
+          "text": "作词：Eyüp Gögeren",
+          "startMs": 100,
+          "endMs": 200
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "So they protege me",
+      "startMs": 200,
+      "endMs": 2400,
+      "words": [
+        {
+          "startMs": 200,
+          "endMs": 240,
+          "text": "So "
+        },
+        {
+          "startMs": 360,
+          "endMs": 640,
+          "text": "they "
+        },
+        {
+          "startMs": 640,
+          "endMs": 2120,
+          "text": "protege "
+        },
+        {
+          "startMs": 2160,
+          "endMs": 2400,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Lindheede sho pa ra ra",
+      "startMs": 2400,
+      "endMs": 4700,
+      "words": [
+        {
+          "startMs": 2400,
+          "endMs": 2800,
+          "text": "Lindheede "
+        },
+        {
+          "startMs": 2920,
+          "endMs": 3040,
+          "text": "sho "
+        },
+        {
+          "startMs": 3240,
+          "endMs": 3280,
+          "text": "pa "
+        },
+        {
+          "startMs": 3280,
+          "endMs": 3840,
+          "text": "ra "
+        },
+        {
+          "startMs": 4000,
+          "endMs": 4700,
+          "text": "ra"
+        }
+      ]
+    },
+    {
+      "text": "Thinking that you'd mother suffer me",
+      "startMs": 4800,
+      "endMs": 7440,
+      "words": [
+        {
+          "startMs": 4800,
+          "endMs": 5440,
+          "text": "Thinking "
+        },
+        {
+          "startMs": 5440,
+          "endMs": 5720,
+          "text": "that "
+        },
+        {
+          "startMs": 5720,
+          "endMs": 6040,
+          "text": "you'd "
+        },
+        {
+          "startMs": 6040,
+          "endMs": 6560,
+          "text": "mother "
+        },
+        {
+          "startMs": 6720,
+          "endMs": 6960,
+          "text": "suffer "
+        },
+        {
+          "startMs": 7160,
+          "endMs": 7440,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Oh soul survived",
+      "startMs": 7440,
+      "endMs": 9120,
+      "words": [
+        {
+          "startMs": 7440,
+          "endMs": 7560,
+          "text": "Oh "
+        },
+        {
+          "startMs": 7640,
+          "endMs": 8240,
+          "text": "soul "
+        },
+        {
+          "startMs": 8440,
+          "endMs": 9120,
+          "text": "survived"
+        }
+      ]
+    },
+    {
+      "text": "Fighting j no fire",
+      "startMs": 9120,
+      "endMs": 11560,
+      "words": [
+        {
+          "startMs": 9120,
+          "endMs": 9400,
+          "text": "Fighting "
+        },
+        {
+          "startMs": 9520,
+          "endMs": 9920,
+          "text": "j "
+        },
+        {
+          "startMs": 10240,
+          "endMs": 10680,
+          "text": "no "
+        },
+        {
+          "startMs": 10680,
+          "endMs": 11560,
+          "text": "fire"
+        }
+      ]
+    },
+    {
+      "text": "Fighting j no fire",
+      "startMs": 11560,
+      "endMs": 14080,
+      "words": [
+        {
+          "startMs": 11560,
+          "endMs": 11880,
+          "text": "Fighting "
+        },
+        {
+          "startMs": 12000,
+          "endMs": 12160,
+          "text": "j "
+        },
+        {
+          "startMs": 12600,
+          "endMs": 13120,
+          "text": "no "
+        },
+        {
+          "startMs": 13120,
+          "endMs": 14080,
+          "text": "fire"
+        }
+      ]
+    },
+    {
+      "text": "Fighting for magic",
+      "startMs": 14080,
+      "endMs": 15640,
+      "words": [
+        {
+          "startMs": 14080,
+          "endMs": 14520,
+          "text": "Fighting "
+        },
+        {
+          "startMs": 14920,
+          "endMs": 15000,
+          "text": "for "
+        },
+        {
+          "startMs": 15480,
+          "endMs": 15640,
+          "text": "magic"
+        }
+      ]
+    },
+    {
+      "text": "Morsar fe meal",
+      "startMs": 15640,
+      "endMs": 17400,
+      "words": [
+        {
+          "startMs": 15640,
+          "endMs": 16400,
+          "text": "Morsar "
+        },
+        {
+          "startMs": 16800,
+          "endMs": 16880,
+          "text": "fe "
+        },
+        {
+          "startMs": 16880,
+          "endMs": 17400,
+          "text": "meal"
+        }
+      ]
+    },
+    {
+      "text": "Soul survived",
+      "startMs": 17400,
+      "endMs": 18780,
+      "words": [
+        {
+          "startMs": 17400,
+          "endMs": 17760,
+          "text": "Soul "
+        },
+        {
+          "startMs": 18080,
+          "endMs": 18780,
+          "text": "survived"
+        }
+      ]
+    },
+    {
+      "text": "Don't they put your chain",
+      "startMs": 19160,
+      "endMs": 20880,
+      "words": [
+        {
+          "startMs": 19160,
+          "endMs": 19480,
+          "text": "Don't "
+        },
+        {
+          "startMs": 19480,
+          "endMs": 19800,
+          "text": "they "
+        },
+        {
+          "startMs": 19800,
+          "endMs": 20040,
+          "text": "put "
+        },
+        {
+          "startMs": 20040,
+          "endMs": 20320,
+          "text": "your "
+        },
+        {
+          "startMs": 20400,
+          "endMs": 20880,
+          "text": "chain"
+        }
+      ]
+    },
+    {
+      "text": "And you need to shout that I'm thinking that you want",
+      "startMs": 20880,
+      "endMs": 25640,
+      "words": [
+        {
+          "startMs": 20880,
+          "endMs": 21280,
+          "text": "And "
+        },
+        {
+          "startMs": 21280,
+          "endMs": 21560,
+          "text": "you "
+        },
+        {
+          "startMs": 21560,
+          "endMs": 21840,
+          "text": "need "
+        },
+        {
+          "startMs": 21840,
+          "endMs": 22040,
+          "text": "to "
+        },
+        {
+          "startMs": 22120,
+          "endMs": 22440,
+          "text": "shout "
+        },
+        {
+          "startMs": 22440,
+          "endMs": 22720,
+          "text": "that "
+        },
+        {
+          "startMs": 22720,
+          "endMs": 23880,
+          "text": "I'm "
+        },
+        {
+          "startMs": 24000,
+          "endMs": 24560,
+          "text": "thinking "
+        },
+        {
+          "startMs": 24560,
+          "endMs": 24880,
+          "text": "that "
+        },
+        {
+          "startMs": 24880,
+          "endMs": 25160,
+          "text": "you "
+        },
+        {
+          "startMs": 25160,
+          "endMs": 25640,
+          "text": "want"
+        }
+      ]
+    },
+    {
+      "text": "Something feels so so bad",
+      "startMs": 25640,
+      "endMs": 28160,
+      "words": [
+        {
+          "startMs": 25640,
+          "endMs": 26200,
+          "text": "Something "
+        },
+        {
+          "startMs": 26200,
+          "endMs": 26880,
+          "text": "feels "
+        },
+        {
+          "startMs": 26880,
+          "endMs": 26920,
+          "text": "so "
+        },
+        {
+          "startMs": 26920,
+          "endMs": 27600,
+          "text": "so "
+        },
+        {
+          "startMs": 27600,
+          "endMs": 28160,
+          "text": "bad"
+        }
+      ]
+    },
+    {
+      "text": "About to take no matter what you take no matter",
+      "startMs": 28160,
+      "endMs": 33300,
+      "words": [
+        {
+          "startMs": 28160,
+          "endMs": 28320,
+          "text": "About "
+        },
+        {
+          "startMs": 28440,
+          "endMs": 28760,
+          "text": "to "
+        },
+        {
+          "startMs": 28760,
+          "endMs": 29080,
+          "text": "take "
+        },
+        {
+          "startMs": 29320,
+          "endMs": 29880,
+          "text": "no "
+        },
+        {
+          "startMs": 30000,
+          "endMs": 30600,
+          "text": "matter "
+        },
+        {
+          "startMs": 30640,
+          "endMs": 30680,
+          "text": "what "
+        },
+        {
+          "startMs": 30840,
+          "endMs": 31160,
+          "text": "you "
+        },
+        {
+          "startMs": 31160,
+          "endMs": 31440,
+          "text": "take "
+        },
+        {
+          "startMs": 31680,
+          "endMs": 32160,
+          "text": "no "
+        },
+        {
+          "startMs": 32480,
+          "endMs": 33300,
+          "text": "matter"
+        }
+      ]
+    },
+    {
+      "text": "Mimic who made you promise I would feel so survivor",
+      "startMs": 33560,
+      "endMs": 37680,
+      "words": [
+        {
+          "startMs": 33560,
+          "endMs": 33880,
+          "text": "Mimic "
+        },
+        {
+          "startMs": 33880,
+          "endMs": 34160,
+          "text": "who "
+        },
+        {
+          "startMs": 34160,
+          "endMs": 34480,
+          "text": "made "
+        },
+        {
+          "startMs": 34480,
+          "endMs": 34760,
+          "text": "you "
+        },
+        {
+          "startMs": 34760,
+          "endMs": 35120,
+          "text": "promise "
+        },
+        {
+          "startMs": 35360,
+          "endMs": 35680,
+          "text": "I "
+        },
+        {
+          "startMs": 35960,
+          "endMs": 36000,
+          "text": "would "
+        },
+        {
+          "startMs": 36000,
+          "endMs": 36480,
+          "text": "feel "
+        },
+        {
+          "startMs": 36480,
+          "endMs": 36800,
+          "text": "so "
+        },
+        {
+          "startMs": 36800,
+          "endMs": 37680,
+          "text": "survivor"
+        }
+      ]
+    },
+    {
+      "text": "Why did you treat nobody",
+      "startMs": 37680,
+      "endMs": 40080,
+      "words": [
+        {
+          "startMs": 37680,
+          "endMs": 37720,
+          "text": "Why "
+        },
+        {
+          "startMs": 38080,
+          "endMs": 38120,
+          "text": "did "
+        },
+        {
+          "startMs": 38160,
+          "endMs": 38240,
+          "text": "you "
+        },
+        {
+          "startMs": 38520,
+          "endMs": 38640,
+          "text": "treat "
+        },
+        {
+          "startMs": 39000,
+          "endMs": 40080,
+          "text": "nobody"
+        }
+      ]
+    },
+    {
+      "text": "Why did you treat nobody",
+      "startMs": 40080,
+      "endMs": 42820,
+      "words": [
+        {
+          "startMs": 40080,
+          "endMs": 40440,
+          "text": "Why "
+        },
+        {
+          "startMs": 40520,
+          "endMs": 40560,
+          "text": "did "
+        },
+        {
+          "startMs": 40560,
+          "endMs": 40680,
+          "text": "you "
+        },
+        {
+          "startMs": 40840,
+          "endMs": 41040,
+          "text": "treat "
+        },
+        {
+          "startMs": 41400,
+          "endMs": 42820,
+          "text": "nobody"
+        }
+      ]
+    },
+    {
+      "text": "Mimic who made you promise I would feel so survivor",
+      "startMs": 43200,
+      "endMs": 47900,
+      "words": [
+        {
+          "startMs": 43200,
+          "endMs": 43480,
+          "text": "Mimic "
+        },
+        {
+          "startMs": 43480,
+          "endMs": 43720,
+          "text": "who "
+        },
+        {
+          "startMs": 43800,
+          "endMs": 44080,
+          "text": "made "
+        },
+        {
+          "startMs": 44200,
+          "endMs": 44280,
+          "text": "you "
+        },
+        {
+          "startMs": 44520,
+          "endMs": 44840,
+          "text": "promise "
+        },
+        {
+          "startMs": 45120,
+          "endMs": 45280,
+          "text": "I "
+        },
+        {
+          "startMs": 45440,
+          "endMs": 45600,
+          "text": "would "
+        },
+        {
+          "startMs": 45600,
+          "endMs": 46080,
+          "text": "feel "
+        },
+        {
+          "startMs": 46120,
+          "endMs": 46400,
+          "text": "so "
+        },
+        {
+          "startMs": 46400,
+          "endMs": 47900,
+          "text": "survivor"
+        }
+      ]
+    },
+    {
+      "startMs": 47900,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：筱🍬",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：筱🍬",
+          "startMs": 47900,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

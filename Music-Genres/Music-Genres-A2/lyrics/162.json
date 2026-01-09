@@ -1,0 +1,841 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 6000,
+      "text": "作曲：Abner xd",
+      "words": [
+        {
+          "text": "作曲：Abner xd",
+          "startMs": 0,
+          "endMs": 6000
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 6000,
+      "endMs": 12000,
+      "text": "作词：Abner xd",
+      "words": [
+        {
+          "text": "作词：Abner xd",
+          "startMs": 6000,
+          "endMs": 12000
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "I know get through my life gotta makes me cry",
+      "startMs": 12000,
+      "endMs": 18020,
+      "words": [
+        {
+          "startMs": 12000,
+          "endMs": 12880,
+          "text": "I "
+        },
+        {
+          "startMs": 12880,
+          "endMs": 13720,
+          "text": "know "
+        },
+        {
+          "startMs": 13720,
+          "endMs": 14160,
+          "text": "get "
+        },
+        {
+          "startMs": 14160,
+          "endMs": 14480,
+          "text": "through "
+        },
+        {
+          "startMs": 14480,
+          "endMs": 14960,
+          "text": "my "
+        },
+        {
+          "startMs": 14960,
+          "endMs": 15360,
+          "text": "life "
+        },
+        {
+          "startMs": 15680,
+          "endMs": 16080,
+          "text": "gotta "
+        },
+        {
+          "startMs": 16080,
+          "endMs": 16480,
+          "text": "makes "
+        },
+        {
+          "startMs": 16480,
+          "endMs": 16880,
+          "text": "me "
+        },
+        {
+          "startMs": 16880,
+          "endMs": 18020,
+          "text": "cry"
+        }
+      ]
+    },
+    {
+      "text": "Stand up that I wanna see you all the time",
+      "startMs": 18440,
+      "endMs": 24060,
+      "words": [
+        {
+          "startMs": 18440,
+          "endMs": 18840,
+          "text": "Stand "
+        },
+        {
+          "startMs": 19240,
+          "endMs": 19600,
+          "text": "up "
+        },
+        {
+          "startMs": 19840,
+          "endMs": 20400,
+          "text": "that "
+        },
+        {
+          "startMs": 20400,
+          "endMs": 20760,
+          "text": "I "
+        },
+        {
+          "startMs": 21160,
+          "endMs": 21600,
+          "text": "wanna "
+        },
+        {
+          "startMs": 21600,
+          "endMs": 21960,
+          "text": "see "
+        },
+        {
+          "startMs": 21960,
+          "endMs": 22320,
+          "text": "you "
+        },
+        {
+          "startMs": 22320,
+          "endMs": 22720,
+          "text": "all "
+        },
+        {
+          "startMs": 22720,
+          "endMs": 23120,
+          "text": "the "
+        },
+        {
+          "startMs": 23120,
+          "endMs": 24060,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "Why god she all you know she did who that side",
+      "startMs": 24600,
+      "endMs": 30380,
+      "words": [
+        {
+          "startMs": 24600,
+          "endMs": 25160,
+          "text": "Why "
+        },
+        {
+          "startMs": 25400,
+          "endMs": 25840,
+          "text": "god "
+        },
+        {
+          "startMs": 26160,
+          "endMs": 26680,
+          "text": "she "
+        },
+        {
+          "startMs": 26680,
+          "endMs": 27000,
+          "text": "all "
+        },
+        {
+          "startMs": 27000,
+          "endMs": 27440,
+          "text": "you "
+        },
+        {
+          "startMs": 27440,
+          "endMs": 27840,
+          "text": "know "
+        },
+        {
+          "startMs": 27840,
+          "endMs": 28280,
+          "text": "she "
+        },
+        {
+          "startMs": 28280,
+          "endMs": 28640,
+          "text": "did "
+        },
+        {
+          "startMs": 28640,
+          "endMs": 29000,
+          "text": "who "
+        },
+        {
+          "startMs": 29000,
+          "endMs": 29440,
+          "text": "that "
+        },
+        {
+          "startMs": 29440,
+          "endMs": 30380,
+          "text": "side"
+        }
+      ]
+    },
+    {
+      "text": "No say she do my love yeah that's my god",
+      "startMs": 30800,
+      "endMs": 36500,
+      "words": [
+        {
+          "startMs": 30800,
+          "endMs": 31720,
+          "text": "No "
+        },
+        {
+          "startMs": 31720,
+          "endMs": 32200,
+          "text": "say "
+        },
+        {
+          "startMs": 32440,
+          "endMs": 32960,
+          "text": "she "
+        },
+        {
+          "startMs": 32960,
+          "endMs": 33320,
+          "text": "do "
+        },
+        {
+          "startMs": 33320,
+          "endMs": 33760,
+          "text": "my "
+        },
+        {
+          "startMs": 33760,
+          "endMs": 34120,
+          "text": "love "
+        },
+        {
+          "startMs": 34120,
+          "endMs": 34920,
+          "text": "yeah "
+        },
+        {
+          "startMs": 34920,
+          "endMs": 35320,
+          "text": "that's "
+        },
+        {
+          "startMs": 35320,
+          "endMs": 35720,
+          "text": "my "
+        },
+        {
+          "startMs": 35720,
+          "endMs": 36500,
+          "text": "god"
+        }
+      ]
+    },
+    {
+      "text": "Oh why I can't die wanna die",
+      "startMs": 36800,
+      "endMs": 41500,
+      "words": [
+        {
+          "startMs": 36800,
+          "endMs": 37120,
+          "text": "Oh "
+        },
+        {
+          "startMs": 37120,
+          "endMs": 37720,
+          "text": "why "
+        },
+        {
+          "startMs": 38000,
+          "endMs": 38800,
+          "text": "I "
+        },
+        {
+          "startMs": 38800,
+          "endMs": 39240,
+          "text": "can't "
+        },
+        {
+          "startMs": 39240,
+          "endMs": 39600,
+          "text": "die "
+        },
+        {
+          "startMs": 39960,
+          "endMs": 40400,
+          "text": "wanna "
+        },
+        {
+          "startMs": 40400,
+          "endMs": 41500,
+          "text": "die"
+        }
+      ]
+    },
+    {
+      "text": "I use wanna fight me say most your inside",
+      "startMs": 41840,
+      "endMs": 47540,
+      "words": [
+        {
+          "startMs": 41840,
+          "endMs": 42360,
+          "text": "I "
+        },
+        {
+          "startMs": 42360,
+          "endMs": 42760,
+          "text": "use "
+        },
+        {
+          "startMs": 43120,
+          "endMs": 43480,
+          "text": "wanna "
+        },
+        {
+          "startMs": 43520,
+          "endMs": 43880,
+          "text": "fight "
+        },
+        {
+          "startMs": 44720,
+          "endMs": 45120,
+          "text": "me "
+        },
+        {
+          "startMs": 45120,
+          "endMs": 45480,
+          "text": "say "
+        },
+        {
+          "startMs": 45480,
+          "endMs": 45880,
+          "text": "most "
+        },
+        {
+          "startMs": 45880,
+          "endMs": 46320,
+          "text": "your "
+        },
+        {
+          "startMs": 46320,
+          "endMs": 47540,
+          "text": "inside"
+        }
+      ]
+    },
+    {
+      "text": "Oh I got me lord",
+      "startMs": 48120,
+      "endMs": 52180,
+      "words": [
+        {
+          "startMs": 48120,
+          "endMs": 48200,
+          "text": "Oh "
+        },
+        {
+          "startMs": 48240,
+          "endMs": 48640,
+          "text": "I "
+        },
+        {
+          "startMs": 49960,
+          "endMs": 50120,
+          "text": "got "
+        },
+        {
+          "startMs": 51000,
+          "endMs": 51200,
+          "text": "me "
+        },
+        {
+          "startMs": 51600,
+          "endMs": 52180,
+          "text": "lord"
+        }
+      ]
+    },
+    {
+      "text": "Let her say I keep domino",
+      "startMs": 52840,
+      "endMs": 58340,
+      "words": [
+        {
+          "startMs": 52840,
+          "endMs": 53320,
+          "text": "Let "
+        },
+        {
+          "startMs": 53360,
+          "endMs": 53440,
+          "text": "her "
+        },
+        {
+          "startMs": 53640,
+          "endMs": 54000,
+          "text": "say "
+        },
+        {
+          "startMs": 54000,
+          "endMs": 54520,
+          "text": "I "
+        },
+        {
+          "startMs": 54520,
+          "endMs": 54760,
+          "text": "keep "
+        },
+        {
+          "startMs": 55920,
+          "endMs": 58340,
+          "text": "domino"
+        }
+      ]
+    },
+    {
+      "text": "Do I'm more r I p why don't you mention no sign",
+      "startMs": 58800,
+      "endMs": 64580,
+      "words": [
+        {
+          "startMs": 58800,
+          "endMs": 59200,
+          "text": "Do "
+        },
+        {
+          "startMs": 59200,
+          "endMs": 59640,
+          "text": "I'm "
+        },
+        {
+          "startMs": 59640,
+          "endMs": 59960,
+          "text": "more "
+        },
+        {
+          "startMs": 59960,
+          "endMs": 60360,
+          "text": "r "
+        },
+        {
+          "startMs": 60400,
+          "endMs": 60760,
+          "text": "I "
+        },
+        {
+          "startMs": 60840,
+          "endMs": 60880,
+          "text": "p "
+        },
+        {
+          "startMs": 61920,
+          "endMs": 62280,
+          "text": "why "
+        },
+        {
+          "startMs": 62360,
+          "endMs": 62560,
+          "text": "don't "
+        },
+        {
+          "startMs": 62560,
+          "endMs": 62760,
+          "text": "you "
+        },
+        {
+          "startMs": 62800,
+          "endMs": 63480,
+          "text": "mention "
+        },
+        {
+          "startMs": 63520,
+          "endMs": 63880,
+          "text": "no "
+        },
+        {
+          "startMs": 63960,
+          "endMs": 64580,
+          "text": "sign"
+        }
+      ]
+    },
+    {
+      "text": "Two savage chemical is mine",
+      "startMs": 65080,
+      "endMs": 68060,
+      "words": [
+        {
+          "startMs": 65080,
+          "endMs": 65240,
+          "text": "Two "
+        },
+        {
+          "startMs": 65480,
+          "endMs": 65760,
+          "text": "savage "
+        },
+        {
+          "startMs": 66040,
+          "endMs": 66320,
+          "text": "chemical "
+        },
+        {
+          "startMs": 66640,
+          "endMs": 67080,
+          "text": "is "
+        },
+        {
+          "startMs": 67080,
+          "endMs": 68060,
+          "text": "mine"
+        }
+      ]
+    },
+    {
+      "text": "You know give me face",
+      "startMs": 68080,
+      "endMs": 69800,
+      "words": [
+        {
+          "startMs": 68080,
+          "endMs": 68600,
+          "text": "You "
+        },
+        {
+          "startMs": 68600,
+          "endMs": 69000,
+          "text": "know "
+        },
+        {
+          "startMs": 69000,
+          "endMs": 69160,
+          "text": "give "
+        },
+        {
+          "startMs": 69200,
+          "endMs": 69440,
+          "text": "me "
+        },
+        {
+          "startMs": 69440,
+          "endMs": 69800,
+          "text": "face"
+        }
+      ]
+    },
+    {
+      "text": "I buy those simple man has this crime",
+      "startMs": 69800,
+      "endMs": 74260,
+      "words": [
+        {
+          "startMs": 69800,
+          "endMs": 70240,
+          "text": "I "
+        },
+        {
+          "startMs": 70320,
+          "endMs": 70360,
+          "text": "buy "
+        },
+        {
+          "startMs": 71520,
+          "endMs": 71560,
+          "text": "those "
+        },
+        {
+          "startMs": 71800,
+          "endMs": 72080,
+          "text": "simple "
+        },
+        {
+          "startMs": 72200,
+          "endMs": 72560,
+          "text": "man "
+        },
+        {
+          "startMs": 72560,
+          "endMs": 72760,
+          "text": "has "
+        },
+        {
+          "startMs": 72960,
+          "endMs": 73240,
+          "text": "this "
+        },
+        {
+          "startMs": 73360,
+          "endMs": 74260,
+          "text": "crime"
+        }
+      ]
+    },
+    {
+      "text": "I know can't do my love gotta makes me cry",
+      "startMs": 74800,
+      "endMs": 80540,
+      "words": [
+        {
+          "startMs": 74800,
+          "endMs": 75680,
+          "text": "I "
+        },
+        {
+          "startMs": 75680,
+          "endMs": 76240,
+          "text": "know "
+        },
+        {
+          "startMs": 76400,
+          "endMs": 76880,
+          "text": "can't "
+        },
+        {
+          "startMs": 76880,
+          "endMs": 77280,
+          "text": "do "
+        },
+        {
+          "startMs": 77280,
+          "endMs": 77720,
+          "text": "my "
+        },
+        {
+          "startMs": 77720,
+          "endMs": 78040,
+          "text": "love "
+        },
+        {
+          "startMs": 78440,
+          "endMs": 78760,
+          "text": "gotta "
+        },
+        {
+          "startMs": 78760,
+          "endMs": 79240,
+          "text": "makes "
+        },
+        {
+          "startMs": 79240,
+          "endMs": 79640,
+          "text": "me "
+        },
+        {
+          "startMs": 79640,
+          "endMs": 80540,
+          "text": "cry"
+        }
+      ]
+    },
+    {
+      "text": "Can't go that I wanna see you all the time",
+      "startMs": 81040,
+      "endMs": 86820,
+      "words": [
+        {
+          "startMs": 81040,
+          "endMs": 81600,
+          "text": "Can't "
+        },
+        {
+          "startMs": 81880,
+          "endMs": 82320,
+          "text": "go "
+        },
+        {
+          "startMs": 82600,
+          "endMs": 83160,
+          "text": "that "
+        },
+        {
+          "startMs": 83160,
+          "endMs": 83520,
+          "text": "I "
+        },
+        {
+          "startMs": 83880,
+          "endMs": 84320,
+          "text": "wanna "
+        },
+        {
+          "startMs": 84320,
+          "endMs": 84680,
+          "text": "see "
+        },
+        {
+          "startMs": 84680,
+          "endMs": 85080,
+          "text": "you "
+        },
+        {
+          "startMs": 85080,
+          "endMs": 85480,
+          "text": "all "
+        },
+        {
+          "startMs": 85480,
+          "endMs": 85840,
+          "text": "the "
+        },
+        {
+          "startMs": 85840,
+          "endMs": 86820,
+          "text": "time"
+        }
+      ]
+    },
+    {
+      "text": "What that she hold you know she can't hold outside",
+      "startMs": 87360,
+      "endMs": 93060,
+      "words": [
+        {
+          "startMs": 87360,
+          "endMs": 88240,
+          "text": "What "
+        },
+        {
+          "startMs": 88280,
+          "endMs": 88600,
+          "text": "that "
+        },
+        {
+          "startMs": 88920,
+          "endMs": 89480,
+          "text": "she "
+        },
+        {
+          "startMs": 89480,
+          "endMs": 89840,
+          "text": "hold "
+        },
+        {
+          "startMs": 89840,
+          "endMs": 90240,
+          "text": "you "
+        },
+        {
+          "startMs": 90240,
+          "endMs": 90520,
+          "text": "know "
+        },
+        {
+          "startMs": 90520,
+          "endMs": 91040,
+          "text": "she "
+        },
+        {
+          "startMs": 91040,
+          "endMs": 91240,
+          "text": "can't "
+        },
+        {
+          "startMs": 91480,
+          "endMs": 91600,
+          "text": "hold "
+        },
+        {
+          "startMs": 91680,
+          "endMs": 93060,
+          "text": "outside"
+        }
+      ]
+    },
+    {
+      "text": "No say she don't mind that they gotta stop",
+      "startMs": 93520,
+      "endMs": 98820,
+      "words": [
+        {
+          "startMs": 93520,
+          "endMs": 94480,
+          "text": "No "
+        },
+        {
+          "startMs": 94480,
+          "endMs": 95000,
+          "text": "say "
+        },
+        {
+          "startMs": 95600,
+          "endMs": 95720,
+          "text": "she "
+        },
+        {
+          "startMs": 95720,
+          "endMs": 96120,
+          "text": "don't "
+        },
+        {
+          "startMs": 96200,
+          "endMs": 96480,
+          "text": "mind "
+        },
+        {
+          "startMs": 96720,
+          "endMs": 96840,
+          "text": "that "
+        },
+        {
+          "startMs": 96840,
+          "endMs": 97280,
+          "text": "they "
+        },
+        {
+          "startMs": 97640,
+          "endMs": 97760,
+          "text": "gotta "
+        },
+        {
+          "startMs": 98080,
+          "endMs": 98820,
+          "text": "stop"
+        }
+      ]
+    },
+    {
+      "startMs": 98820,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：疯猫本疯",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：疯猫本疯",
+          "startMs": 98820,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

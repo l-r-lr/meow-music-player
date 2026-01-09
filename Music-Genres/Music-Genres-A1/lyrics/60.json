@@ -1,0 +1,897 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 315,
+      "text": "作曲：DLSS",
+      "words": [
+        {
+          "text": "作曲：DLSS",
+          "startMs": 0,
+          "endMs": 315
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 315,
+      "endMs": 630,
+      "text": "作词：DLSS",
+      "words": [
+        {
+          "text": "作词：DLSS",
+          "startMs": 315,
+          "endMs": 630
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Lonely nights in a whisper",
+      "startMs": 630,
+      "endMs": 2680,
+      "words": [
+        {
+          "startMs": 630,
+          "endMs": 1120,
+          "text": "Lonely "
+        },
+        {
+          "startMs": 1470,
+          "endMs": 1880,
+          "text": "nights "
+        },
+        {
+          "startMs": 1910,
+          "endMs": 2160,
+          "text": "in "
+        },
+        {
+          "startMs": 2160,
+          "endMs": 2370,
+          "text": "a "
+        },
+        {
+          "startMs": 2370,
+          "endMs": 2680,
+          "text": "whisper"
+        }
+      ]
+    },
+    {
+      "text": "Echoes of your name still linger",
+      "startMs": 3830,
+      "endMs": 6240,
+      "words": [
+        {
+          "startMs": 3830,
+          "endMs": 4380,
+          "text": "Echoes "
+        },
+        {
+          "startMs": 4380,
+          "endMs": 4560,
+          "text": "of "
+        },
+        {
+          "startMs": 4560,
+          "endMs": 4740,
+          "text": "your "
+        },
+        {
+          "startMs": 4740,
+          "endMs": 5000,
+          "text": "name "
+        },
+        {
+          "startMs": 5150,
+          "endMs": 5480,
+          "text": "still "
+        },
+        {
+          "startMs": 5480,
+          "endMs": 6240,
+          "text": "linger"
+        }
+      ]
+    },
+    {
+      "text": "Heartbeats fade like a shiver",
+      "startMs": 7030,
+      "endMs": 9080,
+      "words": [
+        {
+          "startMs": 7030,
+          "endMs": 7920,
+          "text": "Heartbeats "
+        },
+        {
+          "startMs": 7920,
+          "endMs": 8280,
+          "text": "fade "
+        },
+        {
+          "startMs": 8310,
+          "endMs": 8560,
+          "text": "like "
+        },
+        {
+          "startMs": 8560,
+          "endMs": 8800,
+          "text": "a "
+        },
+        {
+          "startMs": 8800,
+          "endMs": 9080,
+          "text": "shiver"
+        }
+      ]
+    },
+    {
+      "text": "Shadows dance they pull the trigger",
+      "startMs": 10230,
+      "endMs": 12680,
+      "words": [
+        {
+          "startMs": 10230,
+          "endMs": 10820,
+          "text": "Shadows "
+        },
+        {
+          "startMs": 10820,
+          "endMs": 10980,
+          "text": "dance "
+        },
+        {
+          "startMs": 10980,
+          "endMs": 11240,
+          "text": "they "
+        },
+        {
+          "startMs": 11240,
+          "endMs": 11520,
+          "text": "pull "
+        },
+        {
+          "startMs": 11550,
+          "endMs": 11880,
+          "text": "the "
+        },
+        {
+          "startMs": 11880,
+          "endMs": 12680,
+          "text": "trigger"
+        }
+      ]
+    },
+    {
+      "text": "In the rain I find your ghost",
+      "startMs": 13510,
+      "endMs": 16360,
+      "words": [
+        {
+          "startMs": 13510,
+          "endMs": 13840,
+          "text": "In "
+        },
+        {
+          "startMs": 13910,
+          "endMs": 14240,
+          "text": "the "
+        },
+        {
+          "startMs": 14310,
+          "endMs": 14680,
+          "text": "rain "
+        },
+        {
+          "startMs": 14710,
+          "endMs": 15040,
+          "text": "I "
+        },
+        {
+          "startMs": 15070,
+          "endMs": 15400,
+          "text": "find "
+        },
+        {
+          "startMs": 15510,
+          "endMs": 15840,
+          "text": "your "
+        },
+        {
+          "startMs": 15870,
+          "endMs": 16360,
+          "text": "ghost"
+        }
+      ]
+    },
+    {
+      "text": "Holding on to what we lost",
+      "startMs": 16670,
+      "endMs": 19560,
+      "words": [
+        {
+          "startMs": 16670,
+          "endMs": 17480,
+          "text": "Holding "
+        },
+        {
+          "startMs": 17510,
+          "endMs": 17840,
+          "text": "on "
+        },
+        {
+          "startMs": 17870,
+          "endMs": 18200,
+          "text": "to "
+        },
+        {
+          "startMs": 18350,
+          "endMs": 18680,
+          "text": "what "
+        },
+        {
+          "startMs": 18680,
+          "endMs": 19000,
+          "text": "we "
+        },
+        {
+          "startMs": 19070,
+          "endMs": 19560,
+          "text": "lost"
+        }
+      ]
+    },
+    {
+      "text": "Every tear a heavy cost",
+      "startMs": 19950,
+      "endMs": 22760,
+      "words": [
+        {
+          "startMs": 19950,
+          "endMs": 20280,
+          "text": "Every "
+        },
+        {
+          "startMs": 20670,
+          "endMs": 21040,
+          "text": "tear "
+        },
+        {
+          "startMs": 21150,
+          "endMs": 21480,
+          "text": "a "
+        },
+        {
+          "startMs": 21480,
+          "endMs": 21920,
+          "text": "heavy "
+        },
+        {
+          "startMs": 22230,
+          "endMs": 22760,
+          "text": "cost"
+        }
+      ]
+    },
+    {
+      "text": "In this storm I wander lost",
+      "startMs": 23150,
+      "endMs": 25960,
+      "words": [
+        {
+          "startMs": 23150,
+          "endMs": 23480,
+          "text": "In "
+        },
+        {
+          "startMs": 23510,
+          "endMs": 23840,
+          "text": "this "
+        },
+        {
+          "startMs": 23840,
+          "endMs": 24280,
+          "text": "storm "
+        },
+        {
+          "startMs": 24350,
+          "endMs": 24680,
+          "text": "I "
+        },
+        {
+          "startMs": 24710,
+          "endMs": 25200,
+          "text": "wander "
+        },
+        {
+          "startMs": 25470,
+          "endMs": 25960,
+          "text": "lost"
+        }
+      ]
+    },
+    {
+      "text": "Fading light in the distance",
+      "startMs": 29470,
+      "endMs": 31560,
+      "words": [
+        {
+          "startMs": 29470,
+          "endMs": 30320,
+          "text": "Fading "
+        },
+        {
+          "startMs": 30320,
+          "endMs": 30640,
+          "text": "light "
+        },
+        {
+          "startMs": 30750,
+          "endMs": 31000,
+          "text": "in "
+        },
+        {
+          "startMs": 31000,
+          "endMs": 31240,
+          "text": "the "
+        },
+        {
+          "startMs": 31240,
+          "endMs": 31560,
+          "text": "distance"
+        }
+      ]
+    },
+    {
+      "text": "Memories like fog resistance",
+      "startMs": 32630,
+      "endMs": 34720,
+      "words": [
+        {
+          "startMs": 32630,
+          "endMs": 33380,
+          "text": "Memories "
+        },
+        {
+          "startMs": 33380,
+          "endMs": 33630,
+          "text": "like "
+        },
+        {
+          "startMs": 33630,
+          "endMs": 33920,
+          "text": "fog "
+        },
+        {
+          "startMs": 33920,
+          "endMs": 34720,
+          "text": "resistance"
+        }
+      ]
+    },
+    {
+      "text": "Eyes closed tight but still persistent",
+      "startMs": 35790,
+      "endMs": 38240,
+      "words": [
+        {
+          "startMs": 35790,
+          "endMs": 36240,
+          "text": "Eyes "
+        },
+        {
+          "startMs": 36270,
+          "endMs": 36720,
+          "text": "closed "
+        },
+        {
+          "startMs": 36720,
+          "endMs": 36980,
+          "text": "tight "
+        },
+        {
+          "startMs": 36980,
+          "endMs": 37180,
+          "text": "but "
+        },
+        {
+          "startMs": 37180,
+          "endMs": 37430,
+          "text": "still "
+        },
+        {
+          "startMs": 37430,
+          "endMs": 38240,
+          "text": "persistent"
+        }
+      ]
+    },
+    {
+      "text": "Haunting dreams they stay consistent",
+      "startMs": 39030,
+      "endMs": 45160,
+      "words": [
+        {
+          "startMs": 39030,
+          "endMs": 39480,
+          "text": "Haunting "
+        },
+        {
+          "startMs": 39480,
+          "endMs": 39780,
+          "text": "dreams "
+        },
+        {
+          "startMs": 39780,
+          "endMs": 40030,
+          "text": "they "
+        },
+        {
+          "startMs": 40030,
+          "endMs": 40320,
+          "text": "stay "
+        },
+        {
+          "startMs": 40320,
+          "endMs": 45160,
+          "text": "consistent"
+        }
+      ]
+    },
+    {
+      "text": "In the rain I find your ghost",
+      "startMs": 55110,
+      "endMs": 57240,
+      "words": [
+        {
+          "startMs": 55110,
+          "endMs": 55380,
+          "text": "In "
+        },
+        {
+          "startMs": 55380,
+          "endMs": 55640,
+          "text": "the "
+        },
+        {
+          "startMs": 55640,
+          "endMs": 55780,
+          "text": "rain "
+        },
+        {
+          "startMs": 55780,
+          "endMs": 56000,
+          "text": "I "
+        },
+        {
+          "startMs": 56000,
+          "endMs": 56280,
+          "text": "find "
+        },
+        {
+          "startMs": 56390,
+          "endMs": 56720,
+          "text": "your "
+        },
+        {
+          "startMs": 56720,
+          "endMs": 57240,
+          "text": "ghost"
+        }
+      ]
+    },
+    {
+      "text": "Holding on to what we lost",
+      "startMs": 58230,
+      "endMs": 60520,
+      "words": [
+        {
+          "startMs": 58230,
+          "endMs": 58780,
+          "text": "Holding "
+        },
+        {
+          "startMs": 58780,
+          "endMs": 58960,
+          "text": "on "
+        },
+        {
+          "startMs": 58960,
+          "endMs": 59200,
+          "text": "to "
+        },
+        {
+          "startMs": 59230,
+          "endMs": 59560,
+          "text": "what "
+        },
+        {
+          "startMs": 59560,
+          "endMs": 59880,
+          "text": "we "
+        },
+        {
+          "startMs": 59910,
+          "endMs": 60520,
+          "text": "lost"
+        }
+      ]
+    },
+    {
+      "text": "Every tear a heavy cost",
+      "startMs": 61510,
+      "endMs": 63680,
+      "words": [
+        {
+          "startMs": 61510,
+          "endMs": 61840,
+          "text": "Every "
+        },
+        {
+          "startMs": 61870,
+          "endMs": 62180,
+          "text": "tear "
+        },
+        {
+          "startMs": 62180,
+          "endMs": 62430,
+          "text": "a "
+        },
+        {
+          "startMs": 62430,
+          "endMs": 63080,
+          "text": "heavy "
+        },
+        {
+          "startMs": 63080,
+          "endMs": 63680,
+          "text": "cost"
+        }
+      ]
+    },
+    {
+      "text": "In this storm I wander lost",
+      "startMs": 64670,
+      "endMs": 66800,
+      "words": [
+        {
+          "startMs": 64670,
+          "endMs": 64920,
+          "text": "In "
+        },
+        {
+          "startMs": 64920,
+          "endMs": 65150,
+          "text": "this "
+        },
+        {
+          "startMs": 65150,
+          "endMs": 65380,
+          "text": "storm "
+        },
+        {
+          "startMs": 65380,
+          "endMs": 65640,
+          "text": "I "
+        },
+        {
+          "startMs": 65640,
+          "endMs": 66000,
+          "text": "wander "
+        },
+        {
+          "startMs": 66270,
+          "endMs": 66800,
+          "text": "lost"
+        }
+      ]
+    },
+    {
+      "text": "Feel the whispers in the wind",
+      "startMs": 67470,
+      "endMs": 69680,
+      "words": [
+        {
+          "startMs": 67470,
+          "endMs": 67760,
+          "text": "Feel "
+        },
+        {
+          "startMs": 67760,
+          "endMs": 68030,
+          "text": "the "
+        },
+        {
+          "startMs": 68030,
+          "endMs": 68720,
+          "text": "whispers "
+        },
+        {
+          "startMs": 68750,
+          "endMs": 69080,
+          "text": "in "
+        },
+        {
+          "startMs": 69110,
+          "endMs": 69430,
+          "text": "the "
+        },
+        {
+          "startMs": 69430,
+          "endMs": 69680,
+          "text": "wind"
+        }
+      ]
+    },
+    {
+      "text": "Feel the sorrow setting in",
+      "startMs": 70670,
+      "endMs": 72640,
+      "words": [
+        {
+          "startMs": 70670,
+          "endMs": 70960,
+          "text": "Feel "
+        },
+        {
+          "startMs": 70960,
+          "endMs": 71230,
+          "text": "the "
+        },
+        {
+          "startMs": 71230,
+          "endMs": 71840,
+          "text": "sorrow "
+        },
+        {
+          "startMs": 71870,
+          "endMs": 72460,
+          "text": "setting "
+        },
+        {
+          "startMs": 72460,
+          "endMs": 72640,
+          "text": "in"
+        }
+      ]
+    },
+    {
+      "text": "Emotions raw they call again",
+      "startMs": 73710,
+      "endMs": 75800,
+      "words": [
+        {
+          "startMs": 73710,
+          "endMs": 74440,
+          "text": "Emotions "
+        },
+        {
+          "startMs": 74440,
+          "endMs": 74680,
+          "text": "raw "
+        },
+        {
+          "startMs": 74710,
+          "endMs": 75040,
+          "text": "they "
+        },
+        {
+          "startMs": 75070,
+          "endMs": 75480,
+          "text": "call "
+        },
+        {
+          "startMs": 75480,
+          "endMs": 75800,
+          "text": "again"
+        }
+      ]
+    },
+    {
+      "text": "I'm drowning in this moody spin",
+      "startMs": 76830,
+      "endMs": 79280,
+      "words": [
+        {
+          "startMs": 76830,
+          "endMs": 77180,
+          "text": "I'm "
+        },
+        {
+          "startMs": 77180,
+          "endMs": 77600,
+          "text": "drowning "
+        },
+        {
+          "startMs": 77600,
+          "endMs": 77880,
+          "text": "in "
+        },
+        {
+          "startMs": 77910,
+          "endMs": 78240,
+          "text": "this "
+        },
+        {
+          "startMs": 78270,
+          "endMs": 78980,
+          "text": "moody "
+        },
+        {
+          "startMs": 78980,
+          "endMs": 79280,
+          "text": "spin"
+        }
+      ]
+    },
+    {
+      "text": "Moonlight's gone I'm left in pain",
+      "startMs": 79870,
+      "endMs": 82640,
+      "words": [
+        {
+          "startMs": 79870,
+          "endMs": 80860,
+          "text": "Moonlight's "
+        },
+        {
+          "startMs": 80860,
+          "endMs": 81080,
+          "text": "gone "
+        },
+        {
+          "startMs": 81110,
+          "endMs": 81580,
+          "text": "I'm "
+        },
+        {
+          "startMs": 81580,
+          "endMs": 81840,
+          "text": "left "
+        },
+        {
+          "startMs": 81950,
+          "endMs": 82280,
+          "text": "in "
+        },
+        {
+          "startMs": 82280,
+          "endMs": 82640,
+          "text": "pain"
+        }
+      ]
+    },
+    {
+      "text": "Crying out but it's in vain",
+      "startMs": 83070,
+      "endMs": 85880,
+      "words": [
+        {
+          "startMs": 83070,
+          "endMs": 83920,
+          "text": "Crying "
+        },
+        {
+          "startMs": 83950,
+          "endMs": 84280,
+          "text": "out "
+        },
+        {
+          "startMs": 84350,
+          "endMs": 84680,
+          "text": "but "
+        },
+        {
+          "startMs": 84750,
+          "endMs": 85180,
+          "text": "it's "
+        },
+        {
+          "startMs": 85180,
+          "endMs": 85440,
+          "text": "in "
+        },
+        {
+          "startMs": 85470,
+          "endMs": 85880,
+          "text": "vain"
+        }
+      ]
+    },
+    {
+      "text": "Through the dark I seek your lane",
+      "startMs": 86310,
+      "endMs": 89040,
+      "words": [
+        {
+          "startMs": 86310,
+          "endMs": 86640,
+          "text": "Through "
+        },
+        {
+          "startMs": 86750,
+          "endMs": 87080,
+          "text": "the "
+        },
+        {
+          "startMs": 87080,
+          "endMs": 87520,
+          "text": "dark "
+        },
+        {
+          "startMs": 87550,
+          "endMs": 87880,
+          "text": "I "
+        },
+        {
+          "startMs": 87880,
+          "endMs": 88280,
+          "text": "seek "
+        },
+        {
+          "startMs": 88310,
+          "endMs": 88640,
+          "text": "your "
+        },
+        {
+          "startMs": 88670,
+          "endMs": 89040,
+          "text": "lane"
+        }
+      ]
+    },
+    {
+      "text": "All alone in this sad refrain",
+      "startMs": 89830,
+      "endMs": 94240,
+      "words": [
+        {
+          "startMs": 89830,
+          "endMs": 90130,
+          "text": "All "
+        },
+        {
+          "startMs": 90130,
+          "endMs": 90440,
+          "text": "alone "
+        },
+        {
+          "startMs": 90510,
+          "endMs": 90780,
+          "text": "in "
+        },
+        {
+          "startMs": 90780,
+          "endMs": 91040,
+          "text": "this "
+        },
+        {
+          "startMs": 91040,
+          "endMs": 91660,
+          "text": "sad "
+        },
+        {
+          "startMs": 91660,
+          "endMs": 94240,
+          "text": "refrain"
+        }
+      ]
+    },
+    {
+      "startMs": 94240,
+      "endMs": 9007199254740991,
+      "text": "滚动歌词&翻译贡献者：01",
+      "words": [
+        {
+          "text": "滚动歌词&翻译贡献者：01",
+          "startMs": 94240,
+          "endMs": 9007199254740991
+        }
+      ],
+      "type": "lrc"
+    }
+  ]
+}

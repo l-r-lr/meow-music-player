@@ -1,0 +1,1451 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作曲：Варданян Алексей Оганесович",
+      "words": [
+        {
+          "text": "作曲：Варданян Алексей Оганесович",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 0,
+      "endMs": 0,
+      "text": "作词：Абдусалимов Рахимжон Бахтиержон оглы,Dennis Jozef Aerts,Кубашев Сымбат",
+      "words": [
+        {
+          "text": "作词：Абдусалимов Рахимжон Бахтиержон оглы,Dennis Jozef Aerts,Кубашев Сымбат",
+          "startMs": 0,
+          "endMs": 0
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Gucci Prada Louis",
+      "startMs": 0,
+      "endMs": 1450,
+      "words": [
+        {
+          "startMs": 0,
+          "endMs": 340,
+          "text": "Gucci "
+        },
+        {
+          "startMs": 340,
+          "endMs": 900,
+          "text": "Prada "
+        },
+        {
+          "startMs": 930,
+          "endMs": 1450,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "Na mne",
+      "startMs": 1450,
+      "endMs": 1940,
+      "words": [
+        {
+          "startMs": 1450,
+          "endMs": 1660,
+          "text": "Na "
+        },
+        {
+          "startMs": 1660,
+          "endMs": 1940,
+          "text": "mne"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 2290,
+      "endMs": 4050,
+      "words": [
+        {
+          "startMs": 2290,
+          "endMs": 2730,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 2730,
+          "endMs": 3300,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 3300,
+          "endMs": 3750,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 3750,
+          "endMs": 4050,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 4340,
+      "endMs": 6140,
+      "words": [
+        {
+          "startMs": 4340,
+          "endMs": 4860,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 4860,
+          "endMs": 5340,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 5340,
+          "endMs": 5800,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 5800,
+          "endMs": 6140,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 6440,
+      "endMs": 8320,
+      "words": [
+        {
+          "startMs": 6440,
+          "endMs": 6930,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 6930,
+          "endMs": 7410,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 7410,
+          "endMs": 7930,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 7930,
+          "endMs": 8320,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 8550,
+      "endMs": 10430,
+      "words": [
+        {
+          "startMs": 8550,
+          "endMs": 9030,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 9030,
+          "endMs": 9540,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 9540,
+          "endMs": 10060,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 10060,
+          "endMs": 10430,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 10690,
+      "endMs": 12580,
+      "words": [
+        {
+          "startMs": 10690,
+          "endMs": 11130,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 11130,
+          "endMs": 11600,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 11600,
+          "endMs": 12150,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 12150,
+          "endMs": 12580,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 12810,
+      "endMs": 14610,
+      "words": [
+        {
+          "startMs": 12810,
+          "endMs": 13280,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 13280,
+          "endMs": 13740,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 13740,
+          "endMs": 14280,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 14280,
+          "endMs": 14610,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 14850,
+      "endMs": 16780,
+      "words": [
+        {
+          "startMs": 14850,
+          "endMs": 15340,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 15340,
+          "endMs": 15920,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 15920,
+          "endMs": 16370,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 16370,
+          "endMs": 16780,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 17040,
+      "endMs": 18860,
+      "words": [
+        {
+          "startMs": 17040,
+          "endMs": 17510,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 17510,
+          "endMs": 18010,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 18010,
+          "endMs": 18500,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 18500,
+          "endMs": 18860,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Gucci Prada Louis",
+      "startMs": 19180,
+      "endMs": 20580,
+      "words": [
+        {
+          "startMs": 19180,
+          "endMs": 19610,
+          "text": "Gucci "
+        },
+        {
+          "startMs": 19610,
+          "endMs": 20080,
+          "text": "Prada "
+        },
+        {
+          "startMs": 20080,
+          "endMs": 20580,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "I got Gucci",
+      "startMs": 20810,
+      "endMs": 21650,
+      "words": [
+        {
+          "startMs": 20810,
+          "endMs": 21080,
+          "text": "I "
+        },
+        {
+          "startMs": 21080,
+          "endMs": 21300,
+          "text": "got "
+        },
+        {
+          "startMs": 21300,
+          "endMs": 21650,
+          "text": "Gucci"
+        }
+      ]
+    },
+    {
+      "text": "Fendi & Prada",
+      "startMs": 21650,
+      "endMs": 22900,
+      "words": [
+        {
+          "startMs": 21650,
+          "endMs": 22260,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 22260,
+          "endMs": 22260,
+          "text": "& "
+        },
+        {
+          "startMs": 22410,
+          "endMs": 22900,
+          "text": "Prada"
+        }
+      ]
+    },
+    {
+      "text": "I'm a",
+      "startMs": 22900,
+      "endMs": 24050,
+      "words": [
+        {
+          "startMs": 22900,
+          "endMs": 23420,
+          "text": "I'm "
+        },
+        {
+          "startMs": 23810,
+          "endMs": 24050,
+          "text": "a"
+        }
+      ]
+    },
+    {
+      "text": "A Supermodel",
+      "startMs": 24050,
+      "endMs": 25170,
+      "words": [
+        {
+          "startMs": 24050,
+          "endMs": 24220,
+          "text": "A "
+        },
+        {
+          "startMs": 24220,
+          "endMs": 25170,
+          "text": "Supermodel"
+        }
+      ]
+    },
+    {
+      "text": "Commas",
+      "startMs": 25170,
+      "endMs": 26450,
+      "words": [
+        {
+          "startMs": 25170,
+          "endMs": 26450,
+          "text": "Commas"
+        }
+      ]
+    },
+    {
+      "text": "I'm counting Commas",
+      "startMs": 26450,
+      "endMs": 28330,
+      "words": [
+        {
+          "startMs": 26450,
+          "endMs": 26740,
+          "text": "I'm "
+        },
+        {
+          "startMs": 27010,
+          "endMs": 27260,
+          "text": "counting "
+        },
+        {
+          "startMs": 27330,
+          "endMs": 28330,
+          "text": "Commas"
+        }
+      ]
+    },
+    {
+      "text": "I got Gucci",
+      "startMs": 28330,
+      "endMs": 30210,
+      "words": [
+        {
+          "startMs": 28330,
+          "endMs": 28540,
+          "text": "I "
+        },
+        {
+          "startMs": 29130,
+          "endMs": 29340,
+          "text": "got "
+        },
+        {
+          "startMs": 29340,
+          "endMs": 30210,
+          "text": "Gucci"
+        }
+      ]
+    },
+    {
+      "text": "Fendi & Prada",
+      "startMs": 30210,
+      "endMs": 31540,
+      "words": [
+        {
+          "startMs": 30210,
+          "endMs": 31180,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 31180,
+          "endMs": 31180,
+          "text": "& "
+        },
+        {
+          "startMs": 31180,
+          "endMs": 31540,
+          "text": "Prada"
+        }
+      ]
+    },
+    {
+      "text": "Propper",
+      "startMs": 31540,
+      "endMs": 31850,
+      "words": [
+        {
+          "startMs": 31540,
+          "endMs": 31850,
+          "text": "Propper"
+        }
+      ]
+    },
+    {
+      "text": "I'm dressing Propper",
+      "startMs": 31850,
+      "endMs": 33340,
+      "words": [
+        {
+          "startMs": 31850,
+          "endMs": 32580,
+          "text": "I'm "
+        },
+        {
+          "startMs": 32580,
+          "endMs": 33020,
+          "text": "dressing "
+        },
+        {
+          "startMs": 33050,
+          "endMs": 33340,
+          "text": "Propper"
+        }
+      ]
+    },
+    {
+      "text": "Dollars",
+      "startMs": 33340,
+      "endMs": 34890,
+      "words": [
+        {
+          "startMs": 33340,
+          "endMs": 34890,
+          "text": "Dollars"
+        }
+      ]
+    },
+    {
+      "text": "I'm counting Dollars",
+      "startMs": 34890,
+      "endMs": 35700,
+      "words": [
+        {
+          "startMs": 34890,
+          "endMs": 35220,
+          "text": "I'm "
+        },
+        {
+          "startMs": 35220,
+          "endMs": 35380,
+          "text": "counting "
+        },
+        {
+          "startMs": 35410,
+          "endMs": 35700,
+          "text": "Dollars"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 35700,
+      "endMs": 37370,
+      "words": [
+        {
+          "startMs": 35700,
+          "endMs": 35860,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 35860,
+          "endMs": 36060,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 36130,
+          "endMs": 36460,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 36650,
+          "endMs": 37370,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "I got Dior",
+      "startMs": 37370,
+      "endMs": 37980,
+      "words": [
+        {
+          "startMs": 37370,
+          "endMs": 37540,
+          "text": "I "
+        },
+        {
+          "startMs": 37540,
+          "endMs": 37700,
+          "text": "got "
+        },
+        {
+          "startMs": 37700,
+          "endMs": 37980,
+          "text": "Dior"
+        }
+      ]
+    },
+    {
+      "text": "Balenciaga",
+      "startMs": 37980,
+      "endMs": 38580,
+      "words": [
+        {
+          "startMs": 37980,
+          "endMs": 38580,
+          "text": "Balenciaga"
+        }
+      ]
+    },
+    {
+      "text": "Gucci",
+      "startMs": 38580,
+      "endMs": 38860,
+      "words": [
+        {
+          "startMs": 38580,
+          "endMs": 38860,
+          "text": "Gucci"
+        }
+      ]
+    },
+    {
+      "text": "Fendi",
+      "startMs": 38860,
+      "endMs": 39060,
+      "words": [
+        {
+          "startMs": 38860,
+          "endMs": 39060,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Louis",
+      "startMs": 39060,
+      "endMs": 39300,
+      "words": [
+        {
+          "startMs": 39060,
+          "endMs": 39300,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "Prada",
+      "startMs": 39300,
+      "endMs": 39610,
+      "words": [
+        {
+          "startMs": 39300,
+          "endMs": 39610,
+          "text": "Prada"
+        }
+      ]
+    },
+    {
+      "text": "I got Dior",
+      "startMs": 39610,
+      "endMs": 40090,
+      "words": [
+        {
+          "startMs": 39610,
+          "endMs": 39700,
+          "text": "I "
+        },
+        {
+          "startMs": 39700,
+          "endMs": 39820,
+          "text": "got "
+        },
+        {
+          "startMs": 39820,
+          "endMs": 40090,
+          "text": "Dior"
+        }
+      ]
+    },
+    {
+      "text": "Balenciaga",
+      "startMs": 40090,
+      "endMs": 40700,
+      "words": [
+        {
+          "startMs": 40090,
+          "endMs": 40700,
+          "text": "Balenciaga"
+        }
+      ]
+    },
+    {
+      "text": "Gucci",
+      "startMs": 40700,
+      "endMs": 40940,
+      "words": [
+        {
+          "startMs": 40700,
+          "endMs": 40940,
+          "text": "Gucci"
+        }
+      ]
+    },
+    {
+      "text": "Fendi",
+      "startMs": 40940,
+      "endMs": 41140,
+      "words": [
+        {
+          "startMs": 40940,
+          "endMs": 41140,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Louis",
+      "startMs": 41140,
+      "endMs": 41420,
+      "words": [
+        {
+          "startMs": 41140,
+          "endMs": 41420,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "Prada",
+      "startMs": 41420,
+      "endMs": 41610,
+      "words": [
+        {
+          "startMs": 41420,
+          "endMs": 41610,
+          "text": "Prada"
+        }
+      ]
+    },
+    {
+      "text": "I got Dior",
+      "startMs": 41610,
+      "endMs": 42180,
+      "words": [
+        {
+          "startMs": 41610,
+          "endMs": 41740,
+          "text": "I "
+        },
+        {
+          "startMs": 41740,
+          "endMs": 41900,
+          "text": "got "
+        },
+        {
+          "startMs": 41900,
+          "endMs": 42180,
+          "text": "Dior"
+        }
+      ]
+    },
+    {
+      "text": "Balenciaga",
+      "startMs": 42180,
+      "endMs": 42780,
+      "words": [
+        {
+          "startMs": 42180,
+          "endMs": 42780,
+          "text": "Balenciaga"
+        }
+      ]
+    },
+    {
+      "text": "Gucci",
+      "startMs": 42780,
+      "endMs": 43060,
+      "words": [
+        {
+          "startMs": 42780,
+          "endMs": 43060,
+          "text": "Gucci"
+        }
+      ]
+    },
+    {
+      "text": "Fendi",
+      "startMs": 43060,
+      "endMs": 43260,
+      "words": [
+        {
+          "startMs": 43060,
+          "endMs": 43260,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Louis",
+      "startMs": 43260,
+      "endMs": 43540,
+      "words": [
+        {
+          "startMs": 43260,
+          "endMs": 43540,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "Prada",
+      "startMs": 43540,
+      "endMs": 43850,
+      "words": [
+        {
+          "startMs": 43540,
+          "endMs": 43850,
+          "text": "Prada"
+        }
+      ]
+    },
+    {
+      "text": "I got Dior",
+      "startMs": 43850,
+      "endMs": 45770,
+      "words": [
+        {
+          "startMs": 43850,
+          "endMs": 43980,
+          "text": "I "
+        },
+        {
+          "startMs": 43980,
+          "endMs": 44100,
+          "text": "got "
+        },
+        {
+          "startMs": 44100,
+          "endMs": 45770,
+          "text": "Dior"
+        }
+      ]
+    },
+    {
+      "text": "I got Dior",
+      "startMs": 45770,
+      "endMs": 46410,
+      "words": [
+        {
+          "startMs": 45770,
+          "endMs": 45940,
+          "text": "I "
+        },
+        {
+          "startMs": 45940,
+          "endMs": 46100,
+          "text": "got "
+        },
+        {
+          "startMs": 46100,
+          "endMs": 46410,
+          "text": "Dior"
+        }
+      ]
+    },
+    {
+      "text": "Balenciaga",
+      "startMs": 46410,
+      "endMs": 47020,
+      "words": [
+        {
+          "startMs": 46410,
+          "endMs": 47020,
+          "text": "Balenciaga"
+        }
+      ]
+    },
+    {
+      "text": "Gucci",
+      "startMs": 47020,
+      "endMs": 47260,
+      "words": [
+        {
+          "startMs": 47020,
+          "endMs": 47260,
+          "text": "Gucci"
+        }
+      ]
+    },
+    {
+      "text": "Fendi",
+      "startMs": 47260,
+      "endMs": 47460,
+      "words": [
+        {
+          "startMs": 47260,
+          "endMs": 47460,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Louis",
+      "startMs": 47460,
+      "endMs": 47740,
+      "words": [
+        {
+          "startMs": 47460,
+          "endMs": 47740,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "Prada",
+      "startMs": 47740,
+      "endMs": 47930,
+      "words": [
+        {
+          "startMs": 47740,
+          "endMs": 47930,
+          "text": "Prada"
+        }
+      ]
+    },
+    {
+      "text": "I got Dior",
+      "startMs": 47930,
+      "endMs": 48500,
+      "words": [
+        {
+          "startMs": 47930,
+          "endMs": 48060,
+          "text": "I "
+        },
+        {
+          "startMs": 48060,
+          "endMs": 48220,
+          "text": "got "
+        },
+        {
+          "startMs": 48220,
+          "endMs": 48500,
+          "text": "Dior"
+        }
+      ]
+    },
+    {
+      "text": "Balenciaga",
+      "startMs": 48500,
+      "endMs": 49100,
+      "words": [
+        {
+          "startMs": 48500,
+          "endMs": 49100,
+          "text": "Balenciaga"
+        }
+      ]
+    },
+    {
+      "text": "Gucci",
+      "startMs": 49100,
+      "endMs": 49380,
+      "words": [
+        {
+          "startMs": 49100,
+          "endMs": 49380,
+          "text": "Gucci"
+        }
+      ]
+    },
+    {
+      "text": "Fendi",
+      "startMs": 49380,
+      "endMs": 49580,
+      "words": [
+        {
+          "startMs": 49380,
+          "endMs": 49580,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Louis",
+      "startMs": 49580,
+      "endMs": 49860,
+      "words": [
+        {
+          "startMs": 49580,
+          "endMs": 49860,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "Prada",
+      "startMs": 49860,
+      "endMs": 50050,
+      "words": [
+        {
+          "startMs": 49860,
+          "endMs": 50050,
+          "text": "Prada"
+        }
+      ]
+    },
+    {
+      "text": "I got Dior",
+      "startMs": 50050,
+      "endMs": 50620,
+      "words": [
+        {
+          "startMs": 50050,
+          "endMs": 50180,
+          "text": "I "
+        },
+        {
+          "startMs": 50180,
+          "endMs": 50340,
+          "text": "got "
+        },
+        {
+          "startMs": 50340,
+          "endMs": 50620,
+          "text": "Dior"
+        }
+      ]
+    },
+    {
+      "text": "Balenciaga",
+      "startMs": 50620,
+      "endMs": 51180,
+      "words": [
+        {
+          "startMs": 50620,
+          "endMs": 51180,
+          "text": "Balenciaga"
+        }
+      ]
+    },
+    {
+      "text": "Gucci",
+      "startMs": 51180,
+      "endMs": 51460,
+      "words": [
+        {
+          "startMs": 51180,
+          "endMs": 51460,
+          "text": "Gucci"
+        }
+      ]
+    },
+    {
+      "text": "Fendi",
+      "startMs": 51460,
+      "endMs": 51660,
+      "words": [
+        {
+          "startMs": 51460,
+          "endMs": 51660,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Louis",
+      "startMs": 51660,
+      "endMs": 51940,
+      "words": [
+        {
+          "startMs": 51660,
+          "endMs": 51940,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "Prada",
+      "startMs": 51940,
+      "endMs": 52250,
+      "words": [
+        {
+          "startMs": 51940,
+          "endMs": 52250,
+          "text": "Prada"
+        }
+      ]
+    },
+    {
+      "text": "I got Dior ior ior ior",
+      "startMs": 52250,
+      "endMs": 54130,
+      "words": [
+        {
+          "startMs": 52250,
+          "endMs": 52380,
+          "text": "I "
+        },
+        {
+          "startMs": 52380,
+          "endMs": 52500,
+          "text": "got "
+        },
+        {
+          "startMs": 52500,
+          "endMs": 52620,
+          "text": "Dior "
+        },
+        {
+          "startMs": 52620,
+          "endMs": 52700,
+          "text": "ior "
+        },
+        {
+          "startMs": 52700,
+          "endMs": 52780,
+          "text": "ior "
+        },
+        {
+          "startMs": 52780,
+          "endMs": 54130,
+          "text": "ior"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 54850,
+      "endMs": 56680,
+      "words": [
+        {
+          "startMs": 54850,
+          "endMs": 55340,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 55340,
+          "endMs": 55780,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 55780,
+          "endMs": 56330,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 56330,
+          "endMs": 56680,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 56930,
+      "endMs": 58750,
+      "words": [
+        {
+          "startMs": 56930,
+          "endMs": 57400,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 57400,
+          "endMs": 57940,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 57940,
+          "endMs": 58440,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 58440,
+          "endMs": 58750,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 59060,
+      "endMs": 60930,
+      "words": [
+        {
+          "startMs": 59060,
+          "endMs": 59570,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 59570,
+          "endMs": 60120,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 60120,
+          "endMs": 60590,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 60590,
+          "endMs": 60930,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Gucci Prada Louis Na mne",
+      "startMs": 61190,
+      "endMs": 63160,
+      "words": [
+        {
+          "startMs": 61190,
+          "endMs": 61630,
+          "text": "Gucci "
+        },
+        {
+          "startMs": 61630,
+          "endMs": 62170,
+          "text": "Prada "
+        },
+        {
+          "startMs": 62170,
+          "endMs": 62490,
+          "text": "Louis "
+        },
+        {
+          "startMs": 62490,
+          "endMs": 62910,
+          "text": "Na "
+        },
+        {
+          "startMs": 62910,
+          "endMs": 63160,
+          "text": "mne"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 63390,
+      "endMs": 65100,
+      "words": [
+        {
+          "startMs": 63390,
+          "endMs": 63600,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 63600,
+          "endMs": 64240,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 64240,
+          "endMs": 64790,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 64790,
+          "endMs": 65100,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 65440,
+      "endMs": 67160,
+      "words": [
+        {
+          "startMs": 65440,
+          "endMs": 65870,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 65870,
+          "endMs": 66410,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 66410,
+          "endMs": 66860,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 66860,
+          "endMs": 67160,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 67420,
+      "endMs": 69240,
+      "words": [
+        {
+          "startMs": 67420,
+          "endMs": 67930,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 67930,
+          "endMs": 68430,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 68430,
+          "endMs": 68980,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 68980,
+          "endMs": 69240,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 69470,
+      "endMs": 71390,
+      "words": [
+        {
+          "startMs": 69470,
+          "endMs": 70030,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 70030,
+          "endMs": 70590,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 70590,
+          "endMs": 71100,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 71100,
+          "endMs": 71390,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 71650,
+      "endMs": 73500,
+      "words": [
+        {
+          "startMs": 71650,
+          "endMs": 72160,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 72160,
+          "endMs": 72630,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 72630,
+          "endMs": 73180,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 73180,
+          "endMs": 73500,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 73750,
+      "endMs": 75620,
+      "words": [
+        {
+          "startMs": 73750,
+          "endMs": 74250,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 74250,
+          "endMs": 74730,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 74730,
+          "endMs": 75270,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 75270,
+          "endMs": 75620,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Fendi Fendi Fendi Fendi",
+      "startMs": 75890,
+      "endMs": 77660,
+      "words": [
+        {
+          "startMs": 75890,
+          "endMs": 76410,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 76410,
+          "endMs": 76810,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 76810,
+          "endMs": 77360,
+          "text": "Fendi "
+        },
+        {
+          "startMs": 77360,
+          "endMs": 77660,
+          "text": "Fendi"
+        }
+      ]
+    },
+    {
+      "text": "Gucci Prada Louis",
+      "startMs": 77920,
+      "endMs": 79240,
+      "words": [
+        {
+          "startMs": 77920,
+          "endMs": 78450,
+          "text": "Gucci "
+        },
+        {
+          "startMs": 78450,
+          "endMs": 78950,
+          "text": "Prada "
+        },
+        {
+          "startMs": 78950,
+          "endMs": 79240,
+          "text": "Louis"
+        }
+      ]
+    },
+    {
+      "text": "Na mne",
+      "startMs": 79670,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 79670,
+          "endMs": 79870,
+          "text": "Na "
+        },
+        {
+          "startMs": 79870,
+          "endMs": 80220,
+          "text": "mne"
+        }
+      ]
+    }
+  ]
+}

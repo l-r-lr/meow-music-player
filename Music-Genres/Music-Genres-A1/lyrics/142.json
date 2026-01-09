@@ -1,0 +1,1032 @@
+{
+  "lyricType": "krc",
+  "sentences": [
+    {
+      "startMs": 0,
+      "endMs": 432,
+      "text": "作曲：TRA$H",
+      "words": [
+        {
+          "text": "作曲：TRA$H",
+          "startMs": 0,
+          "endMs": 432
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "startMs": 432,
+      "endMs": 864,
+      "text": "作词：无",
+      "words": [
+        {
+          "text": "作词：无",
+          "startMs": 432,
+          "endMs": 864
+        }
+      ],
+      "type": "lrc"
+    },
+    {
+      "text": "Tell me why I'm waiting for someone",
+      "startMs": 864,
+      "endMs": 6843,
+      "words": [
+        {
+          "startMs": 864,
+          "endMs": 1218,
+          "text": "Tell "
+        },
+        {
+          "startMs": 1218,
+          "endMs": 1725,
+          "text": "me "
+        },
+        {
+          "startMs": 1725,
+          "endMs": 2639,
+          "text": "why "
+        },
+        {
+          "startMs": 2639,
+          "endMs": 3452,
+          "text": "I'm "
+        },
+        {
+          "startMs": 3452,
+          "endMs": 5376,
+          "text": "waiting "
+        },
+        {
+          "startMs": 5376,
+          "endMs": 6137,
+          "text": "for "
+        },
+        {
+          "startMs": 6137,
+          "endMs": 6843,
+          "text": "someone"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 8506,
+      "endMs": 12034,
+      "words": [
+        {
+          "startMs": 8506,
+          "endMs": 8682,
+          "text": "You "
+        },
+        {
+          "startMs": 8682,
+          "endMs": 9098,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 9098,
+          "endMs": 9289,
+          "text": "give "
+        },
+        {
+          "startMs": 9289,
+          "endMs": 9530,
+          "text": "a "
+        },
+        {
+          "startMs": 9530,
+          "endMs": 9882,
+          "text": "f**k "
+        },
+        {
+          "startMs": 9882,
+          "endMs": 10378,
+          "text": "about "
+        },
+        {
+          "startMs": 10378,
+          "endMs": 10593,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 12034,
+      "endMs": 13363,
+      "words": [
+        {
+          "startMs": 12034,
+          "endMs": 13363,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna tell me why I'm waiting for so long",
+      "startMs": 13363,
+      "endMs": 22135,
+      "words": [
+        {
+          "startMs": 13363,
+          "endMs": 13539,
+          "text": "You "
+        },
+        {
+          "startMs": 13539,
+          "endMs": 13779,
+          "text": "wanna "
+        },
+        {
+          "startMs": 13779,
+          "endMs": 14675,
+          "text": "tell "
+        },
+        {
+          "startMs": 14675,
+          "endMs": 15491,
+          "text": "me "
+        },
+        {
+          "startMs": 15491,
+          "endMs": 16356,
+          "text": "why "
+        },
+        {
+          "startMs": 16356,
+          "endMs": 17235,
+          "text": "I'm "
+        },
+        {
+          "startMs": 17235,
+          "endMs": 18563,
+          "text": "waiting "
+        },
+        {
+          "startMs": 18915,
+          "endMs": 19779,
+          "text": "for "
+        },
+        {
+          "startMs": 19779,
+          "endMs": 20275,
+          "text": "so "
+        },
+        {
+          "startMs": 20275,
+          "endMs": 21112,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 22135,
+      "endMs": 25806,
+      "words": [
+        {
+          "startMs": 22135,
+          "endMs": 22390,
+          "text": "You "
+        },
+        {
+          "startMs": 22390,
+          "endMs": 22807,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 22807,
+          "endMs": 23143,
+          "text": "give "
+        },
+        {
+          "startMs": 23143,
+          "endMs": 23319,
+          "text": "a "
+        },
+        {
+          "startMs": 23319,
+          "endMs": 23638,
+          "text": "f**k "
+        },
+        {
+          "startMs": 23638,
+          "endMs": 24103,
+          "text": "about "
+        },
+        {
+          "startMs": 24103,
+          "endMs": 24334,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 25806,
+      "endMs": 27024,
+      "words": [
+        {
+          "startMs": 25806,
+          "endMs": 26980,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna tell me why I'm waiting for so long",
+      "startMs": 27024,
+      "endMs": 35884,
+      "words": [
+        {
+          "startMs": 27024,
+          "endMs": 27167,
+          "text": "You "
+        },
+        {
+          "startMs": 27167,
+          "endMs": 27487,
+          "text": "wanna "
+        },
+        {
+          "startMs": 27487,
+          "endMs": 28383,
+          "text": "tell "
+        },
+        {
+          "startMs": 28383,
+          "endMs": 29215,
+          "text": "me "
+        },
+        {
+          "startMs": 29215,
+          "endMs": 30095,
+          "text": "why "
+        },
+        {
+          "startMs": 30095,
+          "endMs": 30944,
+          "text": "I'm "
+        },
+        {
+          "startMs": 30944,
+          "endMs": 32255,
+          "text": "waiting "
+        },
+        {
+          "startMs": 32656,
+          "endMs": 33535,
+          "text": "for "
+        },
+        {
+          "startMs": 33535,
+          "endMs": 34001,
+          "text": "so "
+        },
+        {
+          "startMs": 34001,
+          "endMs": 34956,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 35884,
+      "endMs": 39500,
+      "words": [
+        {
+          "startMs": 35884,
+          "endMs": 36092,
+          "text": "You "
+        },
+        {
+          "startMs": 36092,
+          "endMs": 36540,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 36540,
+          "endMs": 36748,
+          "text": "give "
+        },
+        {
+          "startMs": 36748,
+          "endMs": 36988,
+          "text": "a "
+        },
+        {
+          "startMs": 36988,
+          "endMs": 37372,
+          "text": "f**k "
+        },
+        {
+          "startMs": 37372,
+          "endMs": 37820,
+          "text": "about "
+        },
+        {
+          "startMs": 37820,
+          "endMs": 38141,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 39500,
+      "endMs": 40764,
+      "words": [
+        {
+          "startMs": 39500,
+          "endMs": 40764,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna tell me why I'm waiting for so long",
+      "startMs": 40764,
+      "endMs": 49676,
+      "words": [
+        {
+          "startMs": 40764,
+          "endMs": 40939,
+          "text": "You "
+        },
+        {
+          "startMs": 40939,
+          "endMs": 41228,
+          "text": "wanna "
+        },
+        {
+          "startMs": 41228,
+          "endMs": 42075,
+          "text": "tell "
+        },
+        {
+          "startMs": 42075,
+          "endMs": 42908,
+          "text": "me "
+        },
+        {
+          "startMs": 42908,
+          "endMs": 43819,
+          "text": "why "
+        },
+        {
+          "startMs": 43819,
+          "endMs": 44667,
+          "text": "I'm "
+        },
+        {
+          "startMs": 44667,
+          "endMs": 45995,
+          "text": "waiting "
+        },
+        {
+          "startMs": 46411,
+          "endMs": 47275,
+          "text": "for "
+        },
+        {
+          "startMs": 47275,
+          "endMs": 47724,
+          "text": "so "
+        },
+        {
+          "startMs": 47724,
+          "endMs": 48604,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 49676,
+      "endMs": 53228,
+      "words": [
+        {
+          "startMs": 49676,
+          "endMs": 49852,
+          "text": "You "
+        },
+        {
+          "startMs": 49852,
+          "endMs": 50267,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 50267,
+          "endMs": 50460,
+          "text": "give "
+        },
+        {
+          "startMs": 50460,
+          "endMs": 50700,
+          "text": "a "
+        },
+        {
+          "startMs": 50700,
+          "endMs": 51020,
+          "text": "f**k "
+        },
+        {
+          "startMs": 51020,
+          "endMs": 51515,
+          "text": "about "
+        },
+        {
+          "startMs": 51515,
+          "endMs": 51932,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 53228,
+      "endMs": 54493,
+      "words": [
+        {
+          "startMs": 53228,
+          "endMs": 54493,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna tell me why I'm waiting for so long",
+      "startMs": 54493,
+      "endMs": 63324,
+      "words": [
+        {
+          "startMs": 54493,
+          "endMs": 54652,
+          "text": "You "
+        },
+        {
+          "startMs": 54652,
+          "endMs": 54908,
+          "text": "wanna "
+        },
+        {
+          "startMs": 54908,
+          "endMs": 55822,
+          "text": "tell "
+        },
+        {
+          "startMs": 55822,
+          "endMs": 56668,
+          "text": "me "
+        },
+        {
+          "startMs": 56668,
+          "endMs": 57564,
+          "text": "why "
+        },
+        {
+          "startMs": 57564,
+          "endMs": 58380,
+          "text": "I'm "
+        },
+        {
+          "startMs": 58380,
+          "endMs": 59692,
+          "text": "waiting "
+        },
+        {
+          "startMs": 60124,
+          "endMs": 60956,
+          "text": "for "
+        },
+        {
+          "startMs": 60956,
+          "endMs": 61436,
+          "text": "so "
+        },
+        {
+          "startMs": 61436,
+          "endMs": 62380,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 63324,
+      "endMs": 66924,
+      "words": [
+        {
+          "startMs": 63324,
+          "endMs": 63548,
+          "text": "You "
+        },
+        {
+          "startMs": 63548,
+          "endMs": 63964,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 63964,
+          "endMs": 64172,
+          "text": "give "
+        },
+        {
+          "startMs": 64172,
+          "endMs": 64396,
+          "text": "a "
+        },
+        {
+          "startMs": 64396,
+          "endMs": 64716,
+          "text": "f**k "
+        },
+        {
+          "startMs": 64716,
+          "endMs": 65244,
+          "text": "about "
+        },
+        {
+          "startMs": 65244,
+          "endMs": 65548,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 66924,
+      "endMs": 68172,
+      "words": [
+        {
+          "startMs": 66924,
+          "endMs": 68172,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna tell me why I'm waiting for so long",
+      "startMs": 68172,
+      "endMs": 77052,
+      "words": [
+        {
+          "startMs": 68172,
+          "endMs": 68332,
+          "text": "You "
+        },
+        {
+          "startMs": 68332,
+          "endMs": 68636,
+          "text": "wanna "
+        },
+        {
+          "startMs": 68636,
+          "endMs": 69533,
+          "text": "tell "
+        },
+        {
+          "startMs": 69533,
+          "endMs": 70380,
+          "text": "me "
+        },
+        {
+          "startMs": 70380,
+          "endMs": 71260,
+          "text": "why "
+        },
+        {
+          "startMs": 71260,
+          "endMs": 72076,
+          "text": "I'm "
+        },
+        {
+          "startMs": 72076,
+          "endMs": 73404,
+          "text": "waiting "
+        },
+        {
+          "startMs": 73804,
+          "endMs": 74700,
+          "text": "for "
+        },
+        {
+          "startMs": 74700,
+          "endMs": 75132,
+          "text": "so "
+        },
+        {
+          "startMs": 75132,
+          "endMs": 75980,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 77052,
+      "endMs": 80620,
+      "words": [
+        {
+          "startMs": 77052,
+          "endMs": 77260,
+          "text": "You "
+        },
+        {
+          "startMs": 77260,
+          "endMs": 77692,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 77692,
+          "endMs": 77900,
+          "text": "give "
+        },
+        {
+          "startMs": 77900,
+          "endMs": 78124,
+          "text": "a "
+        },
+        {
+          "startMs": 78124,
+          "endMs": 78444,
+          "text": "f**k "
+        },
+        {
+          "startMs": 78444,
+          "endMs": 78940,
+          "text": "about "
+        },
+        {
+          "startMs": 78940,
+          "endMs": 79228,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 80620,
+      "endMs": 81884,
+      "words": [
+        {
+          "startMs": 80620,
+          "endMs": 81884,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna tell me why I'm waiting for so long",
+      "startMs": 81884,
+      "endMs": 90780,
+      "words": [
+        {
+          "startMs": 81884,
+          "endMs": 82044,
+          "text": "You "
+        },
+        {
+          "startMs": 82044,
+          "endMs": 82332,
+          "text": "wanna "
+        },
+        {
+          "startMs": 82332,
+          "endMs": 83228,
+          "text": "tell "
+        },
+        {
+          "startMs": 83228,
+          "endMs": 84124,
+          "text": "me "
+        },
+        {
+          "startMs": 84124,
+          "endMs": 84940,
+          "text": "why "
+        },
+        {
+          "startMs": 84940,
+          "endMs": 85821,
+          "text": "I'm "
+        },
+        {
+          "startMs": 85821,
+          "endMs": 87132,
+          "text": "waiting "
+        },
+        {
+          "startMs": 87500,
+          "endMs": 88380,
+          "text": "for "
+        },
+        {
+          "startMs": 88380,
+          "endMs": 88844,
+          "text": "so "
+        },
+        {
+          "startMs": 88844,
+          "endMs": 89724,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 90780,
+      "endMs": 94332,
+      "words": [
+        {
+          "startMs": 90780,
+          "endMs": 90972,
+          "text": "You "
+        },
+        {
+          "startMs": 90972,
+          "endMs": 91388,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 91388,
+          "endMs": 91595,
+          "text": "give "
+        },
+        {
+          "startMs": 91595,
+          "endMs": 91821,
+          "text": "a "
+        },
+        {
+          "startMs": 91821,
+          "endMs": 92187,
+          "text": "f**k "
+        },
+        {
+          "startMs": 92187,
+          "endMs": 92668,
+          "text": "about "
+        },
+        {
+          "startMs": 92668,
+          "endMs": 92892,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 94332,
+      "endMs": 95532,
+      "words": [
+        {
+          "startMs": 94332,
+          "endMs": 95532,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna tell me why I'm waiting for so long",
+      "startMs": 95532,
+      "endMs": 104497,
+      "words": [
+        {
+          "startMs": 95532,
+          "endMs": 95707,
+          "text": "You "
+        },
+        {
+          "startMs": 95707,
+          "endMs": 96044,
+          "text": "wanna "
+        },
+        {
+          "startMs": 96044,
+          "endMs": 96955,
+          "text": "tell "
+        },
+        {
+          "startMs": 96955,
+          "endMs": 97810,
+          "text": "me "
+        },
+        {
+          "startMs": 97810,
+          "endMs": 98642,
+          "text": "why "
+        },
+        {
+          "startMs": 98642,
+          "endMs": 99522,
+          "text": "I'm "
+        },
+        {
+          "startMs": 99522,
+          "endMs": 100770,
+          "text": "waiting "
+        },
+        {
+          "startMs": 101220,
+          "endMs": 102114,
+          "text": "for "
+        },
+        {
+          "startMs": 102114,
+          "endMs": 102561,
+          "text": "so "
+        },
+        {
+          "startMs": 102561,
+          "endMs": 103442,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 104497,
+      "endMs": 108067,
+      "words": [
+        {
+          "startMs": 104497,
+          "endMs": 104690,
+          "text": "You "
+        },
+        {
+          "startMs": 104690,
+          "endMs": 105106,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 105106,
+          "endMs": 105314,
+          "text": "give "
+        },
+        {
+          "startMs": 105314,
+          "endMs": 105539,
+          "text": "a "
+        },
+        {
+          "startMs": 105539,
+          "endMs": 105874,
+          "text": "f**k "
+        },
+        {
+          "startMs": 105874,
+          "endMs": 106386,
+          "text": "about "
+        },
+        {
+          "startMs": 106386,
+          "endMs": 106657,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 108067,
+      "endMs": 109234,
+      "words": [
+        {
+          "startMs": 108067,
+          "endMs": 109234,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna tell me why I'm waiting for so long",
+      "startMs": 109234,
+      "endMs": 118242,
+      "words": [
+        {
+          "startMs": 109234,
+          "endMs": 109426,
+          "text": "You "
+        },
+        {
+          "startMs": 109426,
+          "endMs": 109778,
+          "text": "wanna "
+        },
+        {
+          "startMs": 109778,
+          "endMs": 110595,
+          "text": "tell "
+        },
+        {
+          "startMs": 110595,
+          "endMs": 111490,
+          "text": "me "
+        },
+        {
+          "startMs": 111490,
+          "endMs": 112386,
+          "text": "why "
+        },
+        {
+          "startMs": 112386,
+          "endMs": 113266,
+          "text": "I'm "
+        },
+        {
+          "startMs": 113266,
+          "endMs": 114561,
+          "text": "waiting "
+        },
+        {
+          "startMs": 114977,
+          "endMs": 115873,
+          "text": "for "
+        },
+        {
+          "startMs": 115873,
+          "endMs": 116322,
+          "text": "so "
+        },
+        {
+          "startMs": 116322,
+          "endMs": 117201,
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "text": "You couldn't give a f**k about me",
+      "startMs": 118242,
+      "endMs": 121810,
+      "words": [
+        {
+          "startMs": 118242,
+          "endMs": 118418,
+          "text": "You "
+        },
+        {
+          "startMs": 118418,
+          "endMs": 118850,
+          "text": "couldn't "
+        },
+        {
+          "startMs": 118850,
+          "endMs": 119042,
+          "text": "give "
+        },
+        {
+          "startMs": 119042,
+          "endMs": 119283,
+          "text": "a "
+        },
+        {
+          "startMs": 119283,
+          "endMs": 119666,
+          "text": "f**k "
+        },
+        {
+          "startMs": 119666,
+          "endMs": 120146,
+          "text": "about "
+        },
+        {
+          "startMs": 120146,
+          "endMs": 120370,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "text": "Noo",
+      "startMs": 121810,
+      "endMs": 122815,
+      "words": [
+        {
+          "startMs": 121810,
+          "endMs": 122815,
+          "text": "Noo"
+        }
+      ]
+    },
+    {
+      "text": "You wanna",
+      "startMs": 122815,
+      "endMs": 9007199254740991,
+      "words": [
+        {
+          "startMs": 122815,
+          "endMs": 123023,
+          "text": "You "
+        },
+        {
+          "startMs": 123023,
+          "endMs": 123183,
+          "text": "wanna"
+        }
+      ]
+    }
+  ]
+}

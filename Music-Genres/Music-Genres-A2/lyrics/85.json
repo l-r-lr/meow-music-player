@@ -1,0 +1,35 @@
+{
+  "lyricType": "lrc",
+  "sentences": [
+    {
+      "start": 0,
+      "end": null,
+      "text": "作曲：Maxim Cherkassky"
+    },
+    {
+      "start": 0.08,
+      "end": 4.51,
+      "text": "Very very fine grained as you get close to it\n"
+    },
+    {
+      "start": 4.51,
+      "end": 5.92,
+      "text": "It's almost like a powder\n"
+    },
+    {
+      "start": 5.92,
+      "end": 8.94,
+      "text": "I'm going to step off the LM now\n"
+    },
+    {
+      "start": 8.94,
+      "end": 13.15,
+      "text": "That's one small step for a man\n"
+    },
+    {
+      "start": 13.15,
+      "end": 9007199254740991,
+      "text": "One giant leap for mankind"
+    }
+  ]
+}

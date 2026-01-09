@@ -1,0 +1,70 @@
+{
+  "lyricType": "plain",
+  "text": "作曲：Kina,Adriana Proenza\n作词：Kina,Adriana Proenza\nI tried to reach you\nI can't hide\nHow strong's the feeling when we dive\nI crossed the ocean of my mind\nMy wounds are healing with the salt\nAll my senses intensified\nWhenever you and I we dive\nI crossed the ocean of my mind\nBut in the end I drown\nYou push me down down\nAll the shame\nWhen you called my name\nI felt pain\nWhen you came",
+  "sentences": [
+    {
+      "text": "作曲：Kina,Adriana Proenza",
+      "startMs": 0
+    },
+    {
+      "text": "作词：Kina,Adriana Proenza",
+      "startMs": 5000
+    },
+    {
+      "text": "I tried to reach you",
+      "startMs": 10000
+    },
+    {
+      "text": "I can't hide",
+      "startMs": 15000
+    },
+    {
+      "text": "How strong's the feeling when we dive",
+      "startMs": 20000
+    },
+    {
+      "text": "I crossed the ocean of my mind",
+      "startMs": 25000
+    },
+    {
+      "text": "My wounds are healing with the salt",
+      "startMs": 30000
+    },
+    {
+      "text": "All my senses intensified",
+      "startMs": 35000
+    },
+    {
+      "text": "Whenever you and I we dive",
+      "startMs": 40000
+    },
+    {
+      "text": "I crossed the ocean of my mind",
+      "startMs": 45000
+    },
+    {
+      "text": "But in the end I drown",
+      "startMs": 50000
+    },
+    {
+      "text": "You push me down down",
+      "startMs": 55000
+    },
+    {
+      "text": "All the shame",
+      "startMs": 60000
+    },
+    {
+      "text": "When you called my name",
+      "startMs": 65000
+    },
+    {
+      "text": "I felt pain",
+      "startMs": 70000
+    },
+    {
+      "text": "When you came",
+      "startMs": 75000
+    }
+  ]
+}
